@@ -677,6 +677,13 @@ initStore().then(async user=>{
 
 if('serviceWorker' in navigator && (window.isSecureContext||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Offline worker:',e.message)));
+ // V19.1: after a deploy the new worker takes control, but an already open tab would keep the
+ // OLD code in memory (e.g. an old Supabase address). Reload once so every tab runs one version.
+ const hadController=!!navigator.serviceWorker.controller;let reloadingForUpdate=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{
+  if(!hadController||reloadingForUpdate)return;
+  reloadingForUpdate=true;location.reload();
+ });
 }
 
 document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAcousticCapture().catch(()=>{})});

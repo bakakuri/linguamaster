@@ -2,7 +2,7 @@
 // No frameworks, build step or localStorage; the public publishable key is safe
 // to ship. RLS policies are the actual server-side authorization boundary.
 export const SUPABASE_URL='https://ezqyjcfngcpfeikzdqcu.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_2ey5iQiT-bSGJyyvVt6n4w_-qzUblBb';
+export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_gzugaeifjx3KWqJbtccWhw_MOyicjhV';
 const DB='linguamaster-auth-v14';
 let session=null;
 let user=null;

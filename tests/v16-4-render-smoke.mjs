@@ -1,0 +1,35 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+globalThis.fetch=async target=>{
+ const rel=String(target).replace(/^\.\//,'');
+ const buffer=await fs.readFile(path.join(root,rel));
+ return {ok:true,json:async()=>JSON.parse(buffer.toString())};
+};
+const course=await import('../js/data/german-course.js');
+for(const level of course.cefrLevels)await course.ensureGermanLevel(level);
+const lessonUi=await import('../js/pages/lesson-player.js');
+const vocabUi=await import('../js/pages/vocabulary.js');
+const fromWord=(lv,id)=>{
+ const item=course.germanVocabulary(lv).find(w=>w.id===id);
+ assert(item,id);
+ return course.germanLesson(lv,1) && Array.from({length:course.germanLessonCount(lv)},(_,i)=>course.germanLesson(lv,i+1)).find(x=>x.wordIds.includes(id)).number;
+};
+const draft=course.germanVocabulary('B1').find(w=>w.id==='de-b1-0035');
+assert(draft.v164ExampleStatus);
+const firstEdited=lessonUi.renderLessonPlayer({level:'B1',lessonNumber:fromWord('B1','de-b1-0035')});
+assert(firstEdited.includes(draft.example));
+assert(firstEdited.includes('V16.4'));
+const template=course.germanVocabulary('B1').find(w=>w.example.startsWith('Wir sprechen heute über'));
+assert(template,'a legacy unedited template must remain available to test hiding');
+const num=fromWord('B1',template.id);
+const html=lessonUi.renderLessonPlayer({level:'B1',lessonNumber:num});
+assert(html.includes('ძველი მაგალითი შაბლონურია'));
+assert(!html.includes(template.example),'generic template must not be displayed as natural lesson example');
+assert(html.includes(template.term));
+const v=await vocabUi.renderVocabulary();
+assert(v.includes('v164-quality-note'));
+assert(v.includes('vocab-speak-sentence'));
+console.log('PASS V16.4 rendered lesson: curated example visible; unedited template hidden; cards render without DOM');

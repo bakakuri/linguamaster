@@ -1,0 +1,3826 @@
+{
+  "version": "16.1",
+  "base": "16.0",
+  "policy": "high-confidence targeted edits only; human-authored bilingual example drafts, independent native review outstanding; no bulk IPA/CEFR relabeling",
+  "exampleEdits": 207,
+  "countryArticleEdits": 14,
+  "glossEdits": 1,
+  "levelCounts": {
+    "A1": 43,
+    "A2": 32,
+    "B1": 31,
+    "B2": 28,
+    "C1": 30,
+    "C2": 43
+  },
+  "changes": [
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-family-01",
+      "term": "Mutter",
+      "before": {
+        "example": "Meine Mutter ist hier.",
+        "exampleKa": "ჩემი დედა აქ არის.",
+        "examplePhonetic": "/mˌa‍ɪnə mˈʊtɜ ɪst hˈiːɾ/"
+      },
+      "after": {
+        "example": "Meine Mutter arbeitet heute zu Hause.",
+        "exampleKa": "დედაჩემი დღეს სახლში მუშაობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-people-01",
+      "term": "Freund",
+      "before": {
+        "example": "Mein Freund ist hier.",
+        "exampleKa": "ჩემი მეგობარი აქ არის.",
+        "examplePhonetic": "/ma‍ɪn frˈɔ‍ønt ɪst hˈiːɾ/"
+      },
+      "after": {
+        "example": "Mein Freund besucht mich am Wochenende.",
+        "exampleKa": "ჩემი მეგობარი შაბათ-კვირას მესტუმრება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0002",
+      "term": "das Abendessen",
+      "before": {
+        "example": "Das Abendessen ist hier.",
+        "exampleKa": "ვახშამი აქ არის.",
+        "examplePhonetic": "დას აბენდესენ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Das Abendessen beginnt heute um sieben Uhr.",
+        "exampleKa": "ვახშამი დღეს შვიდ საათზე იწყება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0003",
+      "term": "die Abfahrt",
+      "before": {
+        "example": "Die Abfahrt ist hier.",
+        "exampleKa": "გამგზავრება აქ არის.",
+        "examplePhonetic": "დი აპფარტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Abfahrt des Zuges ist um acht Uhr.",
+        "exampleKa": "მატარებელი რვა საათზე გადის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0004",
+      "term": "der Abfall",
+      "before": {
+        "example": "Der Abfall ist hier.",
+        "exampleKa": "ნარჩენი აქ არის.",
+        "examplePhonetic": "დერ აპფალ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Bitte wirf den Abfall in den Mülleimer.",
+        "exampleKa": "გთხოვ, ნარჩენი სანაგვე ურნაში ჩააგდე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0005",
+      "term": "der Abflug",
+      "before": {
+        "example": "Der Abflug ist hier.",
+        "exampleKa": "გამოფრენა აქ არის.",
+        "examplePhonetic": "დერ აპფლუკ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Unser Abflug ist morgen früh.",
+        "exampleKa": "ჩვენი რეისის გაფრენა ხვალ დილითაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0006",
+      "term": "der Absender",
+      "before": {
+        "example": "Der Absender ist hier.",
+        "exampleKa": "გამგზავნი აქ არის.",
+        "examplePhonetic": "დერ აპზენდე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Auf dem Brief steht der Name des Absenders.",
+        "exampleKa": "წერილზე გამგზავნის სახელი წერია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0008",
+      "term": "die Adresse",
+      "before": {
+        "example": "Die Adresse ist hier.",
+        "exampleKa": "მისამართი აქ არის.",
+        "examplePhonetic": "დი ადრესე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Wie lautet deine neue Adresse?",
+        "exampleKa": "რა არის შენი ახალი მისამართი?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0009",
+      "term": "der Affe",
+      "before": {
+        "example": "Der Affe ist hier.",
+        "exampleKa": "მაიმუნი აქ არის.",
+        "examplePhonetic": "დერ აფე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Der Affe klettert auf einen Baum.",
+        "exampleKa": "მაიმუნი ხეზე ადის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0010",
+      "term": "die Allergie",
+      "before": {
+        "example": "Die Allergie ist hier.",
+        "exampleKa": "ალერგია აქ არის.",
+        "examplePhonetic": "დი ალეგი ისტ ჰირ"
+      },
+      "after": {
+        "example": "Sie hat eine Allergie gegen Nüsse.",
+        "exampleKa": "მას თხილეულზე ალერგია აქვს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0011",
+      "term": "das Alphabet",
+      "before": {
+        "example": "Das Alphabet ist hier.",
+        "exampleKa": "ანბანი აქ არის.",
+        "examplePhonetic": "დას ალფაბეტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Kinder lernen das Alphabet.",
+        "exampleKa": "ბავშვები ანბანს სწავლობენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0012",
+      "term": "das Alter",
+      "before": {
+        "example": "Das Alter ist hier.",
+        "exampleKa": "ასაკი აქ არის.",
+        "examplePhonetic": "დას ალტე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Sein Alter kenne ich nicht.",
+        "exampleKa": "მისი ასაკი არ ვიცი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0013",
+      "term": "die Ameise",
+      "before": {
+        "example": "Die Ameise ist hier.",
+        "exampleKa": "ჭიანჭველა აქ არის.",
+        "examplePhonetic": "დი ამაიზე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Eine Ameise läuft über den Tisch.",
+        "exampleKa": "ჭიანჭველა მაგიდაზე მიდის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0014",
+      "before": {
+        "term": "das Amerika",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ˈɑmeːrˌiːkɑː/",
+        "phoneticKa": "დას ამერიკა",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Amerika; Dativ: dem Amerika. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Amerika",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ˈɑmeːrˌiːkɑː/",
+        "phoneticKa": "ამერიკა",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Amerika). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0015",
+      "term": "die Ampel",
+      "before": {
+        "example": "Die Ampel ist hier.",
+        "exampleKa": "შუქნიშანი აქ არის.",
+        "examplePhonetic": "დი ამპელ ისტ ჰირ"
+      },
+      "after": {
+        "example": "An der Ampel müssen wir warten.",
+        "exampleKa": "შუქნიშანთან უნდა დავიცადოთ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0016",
+      "term": "das Amt",
+      "before": {
+        "example": "Das Amt ist hier.",
+        "exampleKa": "უწყება აქ არის.",
+        "examplePhonetic": "დას ამტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Ich habe morgen einen Termin beim Amt.",
+        "exampleKa": "ხვალ სახელმწიფო უწყებაში შეხვედრა მაქვს დანიშნული.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0017",
+      "term": "die Ananas",
+      "before": {
+        "example": "Die Ananas ist hier.",
+        "exampleKa": "ანანასი აქ არის.",
+        "examplePhonetic": "დი ანანას ისტ ჰირ"
+      },
+      "after": {
+        "example": "Zum Frühstück esse ich eine Ananas.",
+        "exampleKa": "საუზმეზე ანანასს ვჭამ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0019",
+      "term": "der Anfänger",
+      "before": {
+        "example": "Der Anfänger ist hier.",
+        "exampleKa": "დამწყები აქ არის.",
+        "examplePhonetic": "დერ ანფენგე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Dieser Kurs ist gut für Anfänger.",
+        "exampleKa": "ეს კურსი დამწყებთათვის კარგია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0020",
+      "term": "das Angebot",
+      "before": {
+        "example": "Das Angebot ist hier.",
+        "exampleKa": "შეთავაზება აქ არის.",
+        "examplePhonetic": "დას ანგებოტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Das Angebot gilt nur bis Freitag.",
+        "exampleKa": "ეს შეთავაზება მხოლოდ პარასკევამდე მოქმედებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0022",
+      "term": "der Anhang",
+      "before": {
+        "example": "Der Anhang ist hier.",
+        "exampleKa": "დანართი აქ არის.",
+        "examplePhonetic": "დერ ანჰანგ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Fotos findest du im Anhang der E-Mail.",
+        "exampleKa": "ფოტოებს ელფოსტის დანართში ნახავ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0023",
+      "term": "die Ankunft",
+      "before": {
+        "example": "Die Ankunft ist hier.",
+        "exampleKa": "ჩამოსვლა აქ არის.",
+        "examplePhonetic": "დი ანკუნფტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Ankunft des Busses ist für neun Uhr geplant.",
+        "exampleKa": "ავტობუსის ჩამოსვლა ცხრა საათზეა დაგეგმილი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0025",
+      "term": "die Anrede",
+      "before": {
+        "example": "Die Anrede ist hier.",
+        "exampleKa": "მიმართვის ფორმა აქ არის.",
+        "examplePhonetic": "დი ანრედე ისტ ჰირ"
+      },
+      "after": {
+        "example": "In einer formellen E-Mail ist die richtige Anrede wichtig.",
+        "exampleKa": "ოფიციალურ ელფოსტაში სწორი მიმართვა მნიშვნელოვანია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0026",
+      "term": "der Anruf",
+      "before": {
+        "example": "Der Anruf ist hier.",
+        "exampleKa": "სატელეფონო ზარი აქ არის.",
+        "examplePhonetic": "დერ ანრუფ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Ich habe deinen Anruf leider verpasst.",
+        "exampleKa": "სამწუხაროდ, შენი ზარი გამომრჩა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0027",
+      "term": "der Anrufbeantworter",
+      "before": {
+        "example": "Der Anrufbeantworter ist hier.",
+        "exampleKa": "ავტომოპასუხე აქ არის.",
+        "examplePhonetic": "დერ ანრუფბეანტვორტე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Auf dem Anrufbeantworter ist eine Nachricht.",
+        "exampleKa": "ავტომოპასუხეზე შეტყობინებაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0028",
+      "term": "der Antrag",
+      "before": {
+        "example": "Der Antrag ist hier.",
+        "exampleKa": "განაცხადი აქ არის.",
+        "examplePhonetic": "დერ ანტრაკ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Sie füllt den Antrag online aus.",
+        "exampleKa": "ის განაცხადს ინტერნეტში ავსებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0030",
+      "term": "der Antwortbogen",
+      "before": {
+        "example": "Der Antwortbogen ist hier.",
+        "exampleKa": "პასუხების ფურცელი აქ არის.",
+        "examplePhonetic": "დერ ანტვორტბოგენ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Schreib deine Antworten bitte auf den Antwortbogen.",
+        "exampleKa": "გთხოვ, პასუხები პასუხების ფურცელზე ჩაწერე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0031",
+      "term": "die Anzeige",
+      "before": {
+        "example": "Die Anzeige ist hier.",
+        "exampleKa": "განცხადება ან რეკლამა აქ არის.",
+        "examplePhonetic": "დი ანცაიგე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Ich habe eine Anzeige für eine Wohnung gelesen.",
+        "exampleKa": "ბინის შესახებ განცხადება წავიკითხე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0032",
+      "term": "der Anzug",
+      "before": {
+        "example": "Der Anzug ist hier.",
+        "exampleKa": "კოსტიუმი აქ არის.",
+        "examplePhonetic": "დერ ანცუკ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Zur Hochzeit trägt er einen dunklen Anzug.",
+        "exampleKa": "ქორწილში მას მუქი კოსტიუმი აცვია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0033",
+      "term": "das Apartment",
+      "before": {
+        "example": "Das Apartment ist hier.",
+        "exampleKa": "აპარტამენტი აქ არის.",
+        "examplePhonetic": "დას აპარტმენტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Das Apartment hat zwei Zimmer.",
+        "exampleKa": "აპარტამენტს ორი ოთახი აქვს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0034",
+      "term": "der Apfel",
+      "before": {
+        "example": "Der Apfel ist hier.",
+        "exampleKa": "ვაშლი აქ არის.",
+        "examplePhonetic": "დერ აპფელ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Ich esse jeden Morgen einen Apfel.",
+        "exampleKa": "ყოველ დილით ერთ ვაშლს ვჭამ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0035",
+      "term": "der Apfelsaft",
+      "before": {
+        "example": "Der Apfelsaft ist hier.",
+        "exampleKa": "ვაშლის წვენი აქ არის.",
+        "examplePhonetic": "დერ აპფელზაფტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Möchtest du ein Glas Apfelsaft?",
+        "exampleKa": "ერთი ჭიქა ვაშლის წვენი ხომ არ გინდა?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0036",
+      "term": "die Apotheke",
+      "before": {
+        "example": "Die Apotheke ist hier.",
+        "exampleKa": "აფთიაქი აქ არის.",
+        "examplePhonetic": "დი აპოტჰეკე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Apotheke ist gleich um die Ecke.",
+        "exampleKa": "აფთიაქი აქვე, კუთხეშია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0037",
+      "term": "die App",
+      "before": {
+        "example": "Die App ist hier.",
+        "exampleKa": "აპლიკაცია აქ არის.",
+        "examplePhonetic": "დი აპ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Diese App hilft mir beim Deutschlernen.",
+        "exampleKa": "ეს აპლიკაცია გერმანულის სწავლაში მეხმარება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0038",
+      "term": "der Appetit",
+      "before": {
+        "example": "Der Appetit ist hier.",
+        "exampleKa": "მადა აქ არის.",
+        "examplePhonetic": "დერ აპეტიტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Nach dem Spaziergang habe ich großen Appetit.",
+        "exampleKa": "გასეირნების შემდეგ ძალიან მომშივდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0041",
+      "term": "der Arbeiter",
+      "before": {
+        "example": "Der Arbeiter ist hier.",
+        "exampleKa": "მუშა კაცი აქ არის.",
+        "examplePhonetic": "დერ არბაიტე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Der Arbeiter trägt einen Schutzhelm.",
+        "exampleKa": "მუშას დამცავი ჩაფხუტი ახურავს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0042",
+      "term": "die Arbeiterin",
+      "before": {
+        "example": "Die Arbeiterin ist hier.",
+        "exampleKa": "მუშა ქალი აქ არის.",
+        "examplePhonetic": "დი არბაიტერინ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Arbeiterin beginnt um sieben Uhr.",
+        "exampleKa": "მუშა ქალი შვიდ საათზე იწყებს მუშაობას.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0043",
+      "term": "der Arbeitsplatz",
+      "before": {
+        "example": "Der Arbeitsplatz ist hier.",
+        "exampleKa": "სამუშაო ადგილი აქ არის.",
+        "examplePhonetic": "დერ არბაიცპლაც ისტ ჰირ"
+      },
+      "after": {
+        "example": "Mein Arbeitsplatz ist am Fenster.",
+        "exampleKa": "ჩემი სამუშაო ადგილი ფანჯარასთანაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0044",
+      "term": "das Arbeitszimmer",
+      "before": {
+        "example": "Das Arbeitszimmer ist hier.",
+        "exampleKa": "სამუშაო ოთახი აქ არის.",
+        "examplePhonetic": "დას არბაიცციმე ისტ ჰირ"
+      },
+      "after": {
+        "example": "Im Arbeitszimmer steht ein großer Schreibtisch.",
+        "exampleKa": "სამუშაო ოთახში დიდი საწერი მაგიდა დგას.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0045",
+      "term": "der Arm",
+      "before": {
+        "example": "Der Arm ist hier.",
+        "exampleKa": "მკლავი აქ არის.",
+        "examplePhonetic": "დერ არმ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Mein rechter Arm tut weh.",
+        "exampleKa": "მარჯვენა მკლავი მტკივა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0046",
+      "term": "das Armband",
+      "before": {
+        "example": "Das Armband ist hier.",
+        "exampleKa": "სამაჯური აქ არის.",
+        "examplePhonetic": "დას არმბანტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Sie trägt ein silbernes Armband.",
+        "exampleKa": "მას ვერცხლის სამაჯური უკეთია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0047",
+      "term": "der Arzt",
+      "before": {
+        "example": "Der Arzt ist hier.",
+        "exampleKa": "ექიმი კაცი აქ არის.",
+        "examplePhonetic": "დერ არცტ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Der Arzt untersucht den Patienten.",
+        "exampleKa": "ექიმი პაციენტს სინჯავს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0048",
+      "term": "der Arztbesuch",
+      "before": {
+        "example": "Der Arztbesuch ist hier.",
+        "exampleKa": "ექიმთან ვიზიტი აქ არის.",
+        "examplePhonetic": "დერ არცტბეზუხ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Wegen meiner Erkältung habe ich einen Arztbesuch geplant.",
+        "exampleKa": "გაციების გამო ექიმთან ვიზიტი დავგეგმე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0049",
+      "term": "die Ärztin",
+      "before": {
+        "example": "Die Ärztin ist hier.",
+        "exampleKa": "ექიმი ქალი აქ არის.",
+        "examplePhonetic": "დი ერცტინ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Die Ärztin arbeitet im Krankenhaus.",
+        "exampleKa": "ექიმი ქალი საავადმყოფოში მუშაობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A1",
+      "id": "de-n-0050",
+      "term": "der Arzttermin",
+      "before": {
+        "example": "Der Arzttermin ist hier.",
+        "exampleKa": "ექიმთან დანიშნული დრო აქ არის.",
+        "examplePhonetic": "დერ არცტემინ ისტ ჰირ"
+      },
+      "after": {
+        "example": "Ich habe am Montag einen Arzttermin.",
+        "exampleKa": "ორშაბათს ექიმთან შეხვედრა მაქვს დანიშნული.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0160",
+      "before": {
+        "term": "das China",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das çˈiːnɑː/",
+        "phoneticKa": "დას ხინა",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das China; Dativ: dem China. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "China",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/çˈiːnɑː/",
+        "phoneticKa": "ხინა",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in China). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0179",
+      "before": {
+        "term": "das Deutschland",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das dˈɔøtʃlant/",
+        "phoneticKa": "დას დოიჩლანტ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Deutschland; Dativ: dem Deutschland. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Deutschland",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/dˈɔøtʃlant/",
+        "phoneticKa": "დოიჩლანტ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Deutschland). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0222",
+      "before": {
+        "term": "das England",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ˈɛŋlant/",
+        "phoneticKa": "დას ენგლანტ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das England; Dativ: dem England. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "England",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ˈɛŋlant/",
+        "phoneticKa": "ენგლანტ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in England). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0292",
+      "before": {
+        "term": "das Frankreich",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das frˈaŋkɾaɪç/",
+        "phoneticKa": "დას ფრანგკრაიხ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Frankreich; Dativ: dem Frankreich. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Frankreich",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/frˈaŋkɾaɪç/",
+        "phoneticKa": "ფრანგკრაიხ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Frankreich). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0336",
+      "before": {
+        "term": "das Georgien",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ɡeːɔɾɡˈiːən/",
+        "phoneticKa": "დას გეორგიენ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Georgien; Dativ: dem Georgien. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Georgien",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ɡeːɔɾɡˈiːən/",
+        "phoneticKa": "გეორგიენ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Georgien). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0421",
+      "before": {
+        "term": "das Indien",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ˈɪndɪən/",
+        "phoneticKa": "დას ინდიენ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Indien; Dativ: dem Indien. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Indien",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ˈɪndɪən/",
+        "phoneticKa": "ინდიენ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Indien). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0428",
+      "before": {
+        "term": "das Italien",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ˌiːtalɪˈeːn/",
+        "phoneticKa": "დას იტალიენ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Italien; Dativ: dem Italien. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Italien",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ˌiːtalɪˈeːn/",
+        "phoneticKa": "იტალიენ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Italien). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0436",
+      "before": {
+        "term": "das Japan",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das japˈɑːn/",
+        "phoneticKa": "დას იაპან",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Japan; Dativ: dem Japan. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Japan",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/japˈɑːn/",
+        "phoneticKa": "იაპან",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Japan). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0649",
+      "before": {
+        "term": "das Österreich",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ˈœstɜrˌaɪç/",
+        "phoneticKa": "დას იოსტერაიხ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Österreich; Dativ: dem Österreich. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Österreich",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ˈœstɜrˌaɪç/",
+        "phoneticKa": "იოსტერაიხ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Österreich). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0681",
+      "before": {
+        "term": "das Polen",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das pˈoːlən/",
+        "phoneticKa": "დას პოლენ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Polen; Dativ: dem Polen. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Polen",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/pˈoːlən/",
+        "phoneticKa": "პოლენ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Polen). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0688",
+      "before": {
+        "term": "das Portugal",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das pˌɔɾtuːɡˈɑːl/",
+        "phoneticKa": "დას პორტუგალ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Portugal; Dativ: dem Portugal. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Portugal",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/pˌɔɾtuːɡˈɑːl/",
+        "phoneticKa": "პორტუგალ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Portugal). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0733",
+      "before": {
+        "term": "das Russland",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das rˈʊslant/",
+        "phoneticKa": "დას რუსლანტ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Russland; Dativ: dem Russland. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Russland",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/rˈʊslant/",
+        "phoneticKa": "რუსლანტ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Russland). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "country_article",
+      "level": "A1",
+      "id": "de-n-0804",
+      "before": {
+        "term": "das Spanien",
+        "partOfSpeech": "არსებითი სახელი",
+        "phonetic": "/das ʃpˈɑnɪən/",
+        "phoneticKa": "დას შპანიენ",
+        "grammarTip": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: das (საშუალო); Akkusativ: das Spanien; Dativ: dem Spanien. მრავლობითი ფორმა არ არის მითითებული ან ამ მნიშვნელობით ჩვეულებრივ არ იხმარება."
+      },
+      "after": {
+        "term": "Spanien",
+        "partOfSpeech": "გეოგრაფიული საკუთარი სახელი",
+        "phonetic": "/ʃpˈɑnɪən/",
+        "phoneticKa": "შპანიენ",
+        "grammarTip": "ქვეყნის ეს სახელი ჩვეულებრივ არტიკლის გარეშე იხმარება (მაგ.: in Spanien). სხვა ქვეყნების სახელებთან არტიკლი შეიძლება სავალდებულო იყოს."
+      },
+      "status": "removed_ungrammatical_definite_article_from_standard_country_name"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0005",
+      "term": "abfliegen",
+      "before": {
+        "example": "Ich möchte das Verb „abfliegen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „abfliegen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აპფლიგენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Unser Flugzeug wird voraussichtlich pünktlich abfliegen.",
+        "exampleKa": "სავარაუდოდ, ჩვენი თვითმფრინავი დროულად გაფრინდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0011",
+      "term": "abschließen",
+      "before": {
+        "example": "Ich möchte das Verb „abschließen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „abschließen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აპშლისენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Bitte schließ die Tür ab, bevor du gehst.",
+        "exampleKa": "გთხოვ, წასვლამდე კარი ჩაკეტე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0012",
+      "term": "der Abschluss",
+      "before": {
+        "example": "Was bedeutet das Wort „Abschluss“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Abschluss“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპშლუს"
+      },
+      "after": {
+        "example": "Nach dem Abschluss möchte sie eine Ausbildung beginnen.",
+        "exampleKa": "სწავლის დასრულების შემდეგ მას პროფესიული განათლების დაწყება სურს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0013",
+      "term": "der Abschnitt",
+      "before": {
+        "example": "Was bedeutet das Wort „Abschnitt“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Abschnitt“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპშნიტ"
+      },
+      "after": {
+        "example": "Lies bitte den ersten Abschnitt des Textes.",
+        "exampleKa": "გთხოვ, ტექსტის პირველი მონაკვეთი წაიკითხე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0015",
+      "term": "die Absicht",
+      "before": {
+        "example": "Was bedeutet das Wort „Absicht“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Absicht“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპზიხტ"
+      },
+      "after": {
+        "example": "Ich habe nicht die Absicht, heute auszugehen.",
+        "exampleKa": "დღეს გარეთ გასვლას არ ვაპირებ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0016",
+      "term": "der Abstand",
+      "before": {
+        "example": "Was bedeutet das Wort „Abstand“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Abstand“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპშტანტ"
+      },
+      "after": {
+        "example": "Halte bitte genügend Abstand zum Fahrradfahrer.",
+        "exampleKa": "გთხოვ, ველოსიპედისტთან საკმარისი დისტანცია დაიცავი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0017",
+      "term": "abstellen",
+      "before": {
+        "example": "Ich möchte das Verb „abstellen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „abstellen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აპშტელენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Du kannst dein Fahrrad hier abstellen.",
+        "exampleKa": "შეგიძლია ველოსიპედი აქ დატოვო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0020",
+      "term": "die Abweichung",
+      "before": {
+        "example": "Was bedeutet das Wort „Abweichung“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Abweichung“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპვაიხუნგ"
+      },
+      "after": {
+        "example": "Es gibt eine kleine Abweichung vom ursprünglichen Plan.",
+        "exampleKa": "საწყისი გეგმისგან მცირე გადახრაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0021",
+      "term": "die Ahnung",
+      "before": {
+        "example": "Was bedeutet das Wort „Ahnung“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Ahnung“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ანუნგ"
+      },
+      "after": {
+        "example": "Ich habe keine Ahnung, wo meine Schlüssel sind.",
+        "exampleKa": "წარმოდგენა არ მაქვს, სად არის ჩემი გასაღებები.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0022",
+      "term": "aktiv",
+      "before": {
+        "example": "Was bedeutet „aktiv“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „aktiv“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ აკტიფ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Er bleibt auch im Winter körperlich aktiv.",
+        "exampleKa": "ის ზამთარშიც ფიზიკურად აქტიურია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0023",
+      "term": "aktuell",
+      "before": {
+        "example": "Was bedeutet „aktuell“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „aktuell“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ აკტუელ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Hast du die aktuellen Nachrichten gelesen?",
+        "exampleKa": "ბოლო სიახლეები წაიკითხე?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0025",
+      "term": "der Alltag",
+      "before": {
+        "example": "Was bedeutet das Wort „Alltag“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Alltag“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ალტაკ"
+      },
+      "after": {
+        "example": "Im Alltag fahre ich meist mit dem Fahrrad.",
+        "exampleKa": "ყოველდღიურ ცხოვრებაში ძირითადად ველოსიპედით დავდივარ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0026",
+      "term": "alltäglich",
+      "before": {
+        "example": "Was bedeutet „alltäglich“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „alltäglich“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ ალტეკლიხ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Der Weg zur Arbeit gehört zu meinem alltäglichen Leben.",
+        "exampleKa": "სამსახურისკენ გზა ჩემი ყოველდღიური ცხოვრების ნაწილია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0029",
+      "term": "alternativ",
+      "before": {
+        "example": "Was bedeutet „alternativ“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „alternativ“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ ალტენატიფ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Wir suchen eine alternative Lösung.",
+        "exampleKa": "ჩვენ ალტერნატიულ გამოსავალს ვეძებთ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0030",
+      "term": "die Alternative",
+      "before": {
+        "example": "Was bedeutet das Wort „Alternative“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Alternative“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ალტენატივე"
+      },
+      "after": {
+        "example": "Gibt es eine Alternative zum Auto?",
+        "exampleKa": "არსებობს ავტომობილის ალტერნატივა?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0043",
+      "term": "die Anlage",
+      "before": {
+        "example": "Was bedeutet das Wort „Anlage“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Anlage“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ანლაგე"
+      },
+      "after": {
+        "example": "Im Anhang findest du die Anlage zum Vertrag.",
+        "exampleKa": "დანართში ხელშეკრულების დამატებით დოკუმენტს იპოვი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0044",
+      "term": "die Anleitung",
+      "before": {
+        "example": "Was bedeutet das Wort „Anleitung“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Anleitung“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ანლაიტუნგ"
+      },
+      "after": {
+        "example": "Lies zuerst die Anleitung für das Gerät.",
+        "exampleKa": "ჯერ მოწყობილობის ინსტრუქცია წაიკითხე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0048",
+      "term": "annehmen",
+      "before": {
+        "example": "Ich möchte das Verb „annehmen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „annehmen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ ანემენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Ich nehme deine Einladung gern an.",
+        "exampleKa": "შენს მოწვევას სიამოვნებით ვიღებ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0049",
+      "term": "anpassen",
+      "before": {
+        "example": "Ich möchte das Verb „anpassen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „anpassen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ ანპასენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Wir müssen den Plan an die neue Situation anpassen.",
+        "exampleKa": "გეგმა ახალ სიტუაციას უნდა მოვარგოთ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0052",
+      "term": "anschließen",
+      "before": {
+        "example": "Ich möchte das Verb „anschließen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „anschließen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ ანშლისენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Kannst du den Drucker an den Computer anschließen?",
+        "exampleKa": "შეგიძლია პრინტერი კომპიუტერს შეუერთო?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0053",
+      "term": "anschließend",
+      "before": {
+        "example": "Was bedeutet „anschließend“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „anschließend“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ ანშლისენტ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Zuerst essen wir, anschließend gehen wir spazieren.",
+        "exampleKa": "ჯერ ვჭამთ, შემდეგ კი სასეირნოდ გავდივართ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0056",
+      "term": "anstrengend",
+      "before": {
+        "example": "Was bedeutet „anstrengend“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „anstrengend“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ ანშტრენგენტ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Die lange Wanderung war ziemlich anstrengend.",
+        "exampleKa": "ხანგრძლივი ლაშქრობა საკმაოდ დამღლელი იყო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0060",
+      "term": "die Anweisung",
+      "before": {
+        "example": "Was bedeutet das Wort „Anweisung“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Anweisung“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ ანვაიზუნგ"
+      },
+      "after": {
+        "example": "Bitte befolge die Anweisungen des Lehrers.",
+        "exampleKa": "გთხოვ, მასწავლებლის მითითებებს მიჰყევი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0061",
+      "term": "anwesend",
+      "before": {
+        "example": "Was bedeutet „anwesend“ auf Georgisch?",
+        "exampleKa": "რას ნიშნავს „anwesend“ ქართულად?",
+        "examplePhonetic": "ვას ბედოიტეტ ანვეზენტ აუფ გეორგიშ"
+      },
+      "after": {
+        "example": "Bei der Besprechung waren alle Kollegen anwesend.",
+        "exampleKa": "შეხვედრას ყველა კოლეგა ესწრებოდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0065",
+      "term": "der Apfelkuchen",
+      "before": {
+        "example": "Was bedeutet das Wort „Apfelkuchen“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Apfelkuchen“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ აპფელკუხენ"
+      },
+      "after": {
+        "example": "Meine Großmutter backt einen Apfelkuchen.",
+        "exampleKa": "ბებიაჩემი ვაშლის ნამცხვარს აცხობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0072",
+      "term": "der Arbeitgeber",
+      "before": {
+        "example": "Was bedeutet das Wort „Arbeitgeber“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Arbeitgeber“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ არბაიტგებე"
+      },
+      "after": {
+        "example": "Mein Arbeitgeber bietet flexible Arbeitszeiten an.",
+        "exampleKa": "ჩემი დამსაქმებელი მოქნილ სამუშაო საათებს გვთავაზობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0073",
+      "term": "der Arbeitnehmer",
+      "before": {
+        "example": "Was bedeutet das Wort „Arbeitnehmer“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Arbeitnehmer“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ არბაიტნემე"
+      },
+      "after": {
+        "example": "Der Arbeitnehmer unterschreibt den Vertrag.",
+        "exampleKa": "დასაქმებული ხელშეკრულებას ხელს აწერს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0074",
+      "term": "die Arbeitslosigkeit",
+      "before": {
+        "example": "Was bedeutet das Wort „Arbeitslosigkeit“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Arbeitslosigkeit“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ არბაიცლოზიხკაიტ"
+      },
+      "after": {
+        "example": "Nach der Schließung der Fabrik stieg die Arbeitslosigkeit.",
+        "exampleKa": "ქარხნის დახურვის შემდეგ უმუშევრობა გაიზარდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0076",
+      "term": "die Arbeitszeit",
+      "before": {
+        "example": "Was bedeutet das Wort „Arbeitszeit“?",
+        "exampleKa": "რას ნიშნავს სიტყვა „Arbeitszeit“?",
+        "examplePhonetic": "ვას ბედოიტეტ დას ვორტ არბაიცცაიტ"
+      },
+      "after": {
+        "example": "Meine Arbeitszeit beginnt um neun Uhr.",
+        "exampleKa": "ჩემი სამუშაო დრო ცხრა საათზე იწყება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0084",
+      "term": "auffallen",
+      "before": {
+        "example": "Ich möchte das Verb „auffallen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „auffallen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აუფფალენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Ihr neues Kleid fällt sofort auf.",
+        "exampleKa": "მისი ახალი კაბა მაშინვე თვალში გვხვდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0086",
+      "term": "aufheben",
+      "before": {
+        "example": "Ich möchte das Verb „aufheben“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „aufheben“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აუფჰებენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Heb bitte den Brief für mich auf.",
+        "exampleKa": "გთხოვ, წერილი შემინახე.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "A2",
+      "id": "de-a2-0088",
+      "term": "aufladen",
+      "before": {
+        "example": "Ich möchte das Verb „aufladen“ richtig verwenden.",
+        "exampleKa": "მინდა ზმნა „aufladen“ სწორად გამოვიყენო.",
+        "examplePhonetic": "იხ მოხტე დას ფერპ აუფლადენ რიხტიხ ფერვენდენ"
+      },
+      "after": {
+        "example": "Ich muss mein Handy aufladen.",
+        "exampleKa": "ტელეფონი უნდა დავმუხტო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0001",
+      "term": "der Abbau",
+      "before": {
+        "example": "Wir sprechen heute über den Abbau.",
+        "exampleKa": "დღეს საუბრის თემაა: შემცირება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აბაუ"
+      },
+      "after": {
+        "example": "Der Abbau von Bürokratie soll die Verwaltung vereinfachen.",
+        "exampleKa": "ბიუროკრატიის შემცირებამ ადმინისტრაციული მუშაობა უნდა გაამარტივოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0002",
+      "term": "der Abbruch",
+      "before": {
+        "example": "Wir sprechen heute über den Abbruch.",
+        "exampleKa": "დღეს საუბრის თემაა: შეწყვეტა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აპბრუხ"
+      },
+      "after": {
+        "example": "Der Abbruch der Gespräche überraschte alle Beteiligten.",
+        "exampleKa": "მოლაპარაკებების შეწყვეტამ ყველა მონაწილე გააკვირვა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0003",
+      "term": "der Ablauf",
+      "before": {
+        "example": "Wir sprechen heute über den Ablauf.",
+        "exampleKa": "დღეს საუბრის თემაა: მიმდინარეობა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აპლაუფ"
+      },
+      "after": {
+        "example": "Der genaue Ablauf der Prüfung wird vorher erklärt.",
+        "exampleKa": "გამოცდის ზუსტ მიმდინარეობას წინასწარ განმარტავენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0004",
+      "term": "der Absatz",
+      "before": {
+        "example": "Wir sprechen heute über den Absatz.",
+        "exampleKa": "დღეს საუბრის თემაა: პარაგრაფი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აპზატს"
+      },
+      "after": {
+        "example": "Im zweiten Absatz beschreibt der Autor das Problem.",
+        "exampleKa": "მეორე აბზაცში ავტორი პრობლემას აღწერს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0005",
+      "term": "der Abzug",
+      "before": {
+        "example": "Wir sprechen heute über den Abzug.",
+        "exampleKa": "დღეს საუბრის თემაა: დაკლება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აპტსუკ"
+      },
+      "after": {
+        "example": "Vom Rechnungsbetrag wird ein kleiner Abzug gemacht.",
+        "exampleKa": "ანგარიშის თანხიდან მცირე დაკლება ხდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0006",
+      "term": "der Akku",
+      "before": {
+        "example": "Wir sprechen heute über den Akku.",
+        "exampleKa": "დღეს საუბრის თემაა: აკუმულატორი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აკუ"
+      },
+      "after": {
+        "example": "Der Akku meines Handys ist fast leer.",
+        "exampleKa": "ჩემი ტელეფონის ბატარეა თითქმის დაცლილია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0007",
+      "term": "der Anbieter",
+      "before": {
+        "example": "Wir sprechen heute über den Anbieter.",
+        "exampleKa": "დღეს საუბრის თემაა: მომწოდებელი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ანბიტე"
+      },
+      "after": {
+        "example": "Dieser Anbieter verkauft Strom aus erneuerbaren Quellen.",
+        "exampleKa": "ეს მიმწოდებელი განახლებადი წყაროებიდან მიღებულ ელექტროენერგიას ყიდის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0008",
+      "term": "der Anteil",
+      "before": {
+        "example": "Wir sprechen heute über den Anteil.",
+        "exampleKa": "დღეს საუბრის თემაა: წილი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ანტაილ"
+      },
+      "after": {
+        "example": "Ein großer Anteil der Kosten entfällt auf die Miete.",
+        "exampleKa": "ხარჯების დიდი წილი ქირაზე მოდის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0009",
+      "term": "der Antragsteller",
+      "before": {
+        "example": "Wir sprechen heute über den Antragsteller.",
+        "exampleKa": "დღეს საუბრის თემაა: განმცხადებელი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ანტრაკშტელე"
+      },
+      "after": {
+        "example": "Der Antragsteller muss seinen Ausweis vorlegen.",
+        "exampleKa": "განმცხადებელმა პირადობის მოწმობა უნდა წარადგინოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0010",
+      "term": "der Anwalt",
+      "before": {
+        "example": "Wir sprechen heute über den Anwalt.",
+        "exampleKa": "დღეს საუბრის თემაა: ადვოკატი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ანვალტ"
+      },
+      "after": {
+        "example": "Der Anwalt empfiehlt ihm, die Unterlagen aufzubewahren.",
+        "exampleKa": "ადვოკატი მას ურჩევს, დოკუმენტები შეინახოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0011",
+      "term": "der Arbeitseinsatz",
+      "before": {
+        "example": "Wir sprechen heute über den Arbeitseinsatz.",
+        "exampleKa": "დღეს საუბრის თემაა: სამუშაო ძალისხმევა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ არბაიტზაინზატს"
+      },
+      "after": {
+        "example": "Der Arbeitseinsatz am Wochenende wurde zusätzlich vergütet.",
+        "exampleKa": "შაბათ-კვირის სამუშაო ძალისხმევა დამატებით ანაზღაურდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0014",
+      "term": "der Aufbau",
+      "before": {
+        "example": "Wir sprechen heute über den Aufbau.",
+        "exampleKa": "დღეს საუბრის თემაა: აგება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუფბაუ"
+      },
+      "after": {
+        "example": "Der Aufbau der neuen Brücke dauert zwei Jahre.",
+        "exampleKa": "ახალი ხიდის მშენებლობა ორ წელს გასტანს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0015",
+      "term": "der Aufenthaltstitel",
+      "before": {
+        "example": "Wir sprechen heute über den Aufenthaltstitel.",
+        "exampleKa": "დღეს საუბრის თემაა: ბინადრობის ნებართვა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუფენტჰალტსტიტელ"
+      },
+      "after": {
+        "example": "Für die Anmeldung muss sie ihren Aufenthaltstitel zeigen.",
+        "exampleKa": "რეგისტრაციისთვის მან ბინადრობის ნებართვა უნდა აჩვენოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0016",
+      "term": "der Auftraggeber",
+      "before": {
+        "example": "Wir sprechen heute über den Auftraggeber.",
+        "exampleKa": "დღეს საუბრის თემაა: დამკვეთი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუფტრაგებე"
+      },
+      "after": {
+        "example": "Der Auftraggeber hat die Frist verlängert.",
+        "exampleKa": "დამკვეთმა ვადა გაახანგრძლივა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0017",
+      "term": "der Ausdruck",
+      "before": {
+        "example": "Wir sprechen heute über den Ausdruck.",
+        "exampleKa": "დღეს საუბრის თემაა: გამოთქმა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუსდრუკ"
+      },
+      "after": {
+        "example": "Dieser Ausdruck hat in der Umgangssprache eine andere Bedeutung.",
+        "exampleKa": "ამ გამოთქმას სასაუბრო ენაში სხვა მნიშვნელობა აქვს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0018",
+      "term": "der Austausch",
+      "before": {
+        "example": "Wir sprechen heute über den Austausch.",
+        "exampleKa": "დღეს საუბრის თემაა: გაცვლა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუსტაუშ"
+      },
+      "after": {
+        "example": "Der Austausch von Erfahrungen hilft dem ganzen Team.",
+        "exampleKa": "გამოცდილების გაცვლა მთელ გუნდს ეხმარება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0019",
+      "term": "der Auszubildende",
+      "before": {
+        "example": "Wir sprechen heute über den Auszubildenden.",
+        "exampleKa": "დღეს საუბრის თემაა: პროფესიული განათლების მოსწავლე.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ აუსტსუბილდენდენ"
+      },
+      "after": {
+        "example": "Der Auszubildende lernt im Betrieb und in der Berufsschule.",
+        "exampleKa": "პროფესიული განათლების მოსწავლე საწარმოშიც და პროფესიულ სკოლაშიც სწავლობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0020",
+      "term": "der Bedarf",
+      "before": {
+        "example": "Wir sprechen heute über den Bedarf.",
+        "exampleKa": "დღეს საუბრის თემაა: საჭიროება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბედარფ"
+      },
+      "after": {
+        "example": "Vor der Reise besteht kein weiterer Informationsbedarf.",
+        "exampleKa": "მგზავრობამდე დამატებითი ინფორმაციის საჭიროება არ არსებობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0021",
+      "term": "der Begriff",
+      "before": {
+        "example": "Wir sprechen heute über den Begriff.",
+        "exampleKa": "დღეს საუბრის თემაა: ცნება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბეგრიფ"
+      },
+      "after": {
+        "example": "Kannst du diesen Begriff mit einem Beispiel erklären?",
+        "exampleKa": "შეგიძლია ეს ცნება მაგალითით განმარტო?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0022",
+      "term": "der Beitrag",
+      "before": {
+        "example": "Wir sprechen heute über den Beitrag.",
+        "exampleKa": "დღეს საუბრის თემაა: შენატანი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბაიტრაკ"
+      },
+      "after": {
+        "example": "Jeder Teilnehmende zahlt einen kleinen Beitrag.",
+        "exampleKa": "ყოველი მონაწილე მცირე შენატანს იხდის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0024",
+      "term": "der Benutzer",
+      "before": {
+        "example": "Wir sprechen heute über den Benutzer.",
+        "exampleKa": "დღეს საუბრის თემაა: მომხმარებელი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბენუტსე"
+      },
+      "after": {
+        "example": "Jeder Benutzer erhält ein eigenes Passwort.",
+        "exampleKa": "თითოეული მომხმარებელი საკუთარ პაროლს იღებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0025",
+      "term": "der Berater",
+      "before": {
+        "example": "Wir sprechen heute über den Berater.",
+        "exampleKa": "დღეს საუბრის თემაა: კონსულტანტი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბერატე"
+      },
+      "after": {
+        "example": "Der Berater hilft ihr bei der Auswahl des Kurses.",
+        "exampleKa": "კონსულტანტი მას კურსის არჩევაში ეხმარება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0026",
+      "term": "der Bergbau",
+      "before": {
+        "example": "Wir sprechen heute über den Bergbau.",
+        "exampleKa": "დღეს საუბრის თემაა: სამთო მრეწველობა.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბერგბაუ"
+      },
+      "after": {
+        "example": "Der Bergbau ist für die Region wirtschaftlich wichtig.",
+        "exampleKa": "სამთო მრეწველობა რეგიონის ეკონომიკისთვის მნიშვნელოვანია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0027",
+      "term": "der Bericht",
+      "before": {
+        "example": "Wir sprechen heute über den Bericht.",
+        "exampleKa": "დღეს საუბრის თემაა: ანგარიში.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბერიხტ"
+      },
+      "after": {
+        "example": "Der Bericht enthält die wichtigsten Ergebnisse.",
+        "exampleKa": "ანგარიშში ყველაზე მნიშვნელოვანი შედეგებია წარმოდგენილი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0028",
+      "term": "der Beschluss",
+      "before": {
+        "example": "Wir sprechen heute über den Beschluss.",
+        "exampleKa": "დღეს საუბრის თემაა: გადაწყვეტილება (ოფიციალური).",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბეშლუს"
+      },
+      "after": {
+        "example": "Der Beschluss tritt am ersten Januar in Kraft.",
+        "exampleKa": "გადაწყვეტილება პირველ იანვარს შედის ძალაში.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0029",
+      "term": "der Beschwerdeführer",
+      "before": {
+        "example": "Wir sprechen heute über den Beschwerdeführer.",
+        "exampleKa": "დღეს საუბრის თემაა: საჩივრის შემტანი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბეშვერდეფიურე"
+      },
+      "after": {
+        "example": "Der Beschwerdeführer schilderte den Vorfall ausführlich.",
+        "exampleKa": "საჩივრის შემტანმა ინციდენტი დეტალურად აღწერა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0030",
+      "term": "der Besitz",
+      "before": {
+        "example": "Wir sprechen heute über den Besitz.",
+        "exampleKa": "დღეს საუბრის თემაა: საკუთრება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბეზიტს"
+      },
+      "after": {
+        "example": "Die Polizei stellte den Besitz der gestohlenen Ware fest.",
+        "exampleKa": "პოლიციამ მოპარული ნივთის ფლობის ფაქტი დაადგინა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0031",
+      "term": "der Bevölkerungsanteil",
+      "before": {
+        "example": "Wir sprechen heute über den Bevölkerungsanteil.",
+        "exampleKa": "დღეს საუბრის თემაა: მოსახლეობის წილი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბეფოლკერუნგსანტაილ"
+      },
+      "after": {
+        "example": "Der Bevölkerungsanteil älterer Menschen nimmt zu.",
+        "exampleKa": "ხანდაზმულთა წილი მოსახლეობაში იზრდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0032",
+      "term": "der Blickwinkel",
+      "before": {
+        "example": "Wir sprechen heute über den Blickwinkel.",
+        "exampleKa": "დღეს საუბრის თემაა: ხედვის კუთხე.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბლიკვინკელ"
+      },
+      "after": {
+        "example": "Aus diesem Blickwinkel sieht die Situation anders aus.",
+        "exampleKa": "ამ ხედვის კუთხიდან სიტუაცია სხვაგვარად ჩანს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0033",
+      "term": "der Bodenbelag",
+      "before": {
+        "example": "Wir sprechen heute über den Bodenbelag.",
+        "exampleKa": "დღეს საუბრის თემაა: იატაკის საფარი.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბოდენბელაკ"
+      },
+      "after": {
+        "example": "Der Bodenbelag muss vor dem Einzug erneuert werden.",
+        "exampleKa": "შესახლებამდე იატაკის საფარი უნდა შეიცვალოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B1",
+      "id": "de-b1-0034",
+      "term": "der Brauch",
+      "before": {
+        "example": "Wir sprechen heute über den Brauch.",
+        "exampleKa": "დღეს საუბრის თემაა: ჩვეულება.",
+        "examplePhonetic": "ვირ შპრეხენ ჰოოტე იუბე დენ ბრაუხ"
+      },
+      "after": {
+        "example": "In dieser Region gibt es einen alten Hochzeitsbrauch.",
+        "exampleKa": "ამ რეგიონში ძველი საქორწინო ჩვეულება არსებობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0035",
+      "term": "der Bewohner",
+      "before": {
+        "example": "Der Bewohner wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მაცხოვრებელი.",
+        "examplePhonetic": "დერ ბევონე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Bewohner des Hauses beschwerten sich über den Lärm.",
+        "exampleKa": "სახლის მაცხოვრებლები ხმაურს უჩიოდნენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0036",
+      "term": "der Bezug",
+      "before": {
+        "example": "Der Bezug wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: კავშირი.",
+        "examplePhonetic": "დერ ბეტსუკ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "In Bezug auf Ihre Anfrage benötigen wir weitere Angaben.",
+        "exampleKa": "თქვენს მოთხოვნასთან დაკავშირებით დამატებითი მონაცემები გვჭირდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0037",
+      "term": "der Blickfang",
+      "before": {
+        "example": "Der Blickfang wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ყურადღების მიმპყრობი ელემენტი.",
+        "examplePhonetic": "დერ ბლიკფანგ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Das auffällige Plakat ist ein echter Blickfang.",
+        "exampleKa": "თვალშისაცემი პლაკატი ნამდვილად იპყრობს ყურადღებას.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0038",
+      "term": "der Börsenkurs",
+      "before": {
+        "example": "Der Börsenkurs wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: საბირჟო კურსი.",
+        "examplePhonetic": "დერ ბორზენკურს ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Börsenkurs der Aktie ist heute deutlich gefallen.",
+        "exampleKa": "აქციის საბირჟო კურსი დღეს საგრძნობლად დაეცა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0039",
+      "term": "der Datenschutzbeauftragte",
+      "before": {
+        "example": "Der Datenschutzbeauftragte wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მონაცემთა დაცვის პასუხისმგებელი პირი.",
+        "examplePhonetic": "დერ დატენშუტსბეაუფტრაკტე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Datenschutzbeauftragte prüft die Verarbeitung der Daten.",
+        "exampleKa": "მონაცემთა დაცვის პასუხისმგებელი პირი მონაცემების დამუშავებას ამოწმებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0040",
+      "term": "der Denkansatz",
+      "before": {
+        "example": "Der Denkansatz wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: სააზროვნო მიდგომა.",
+        "examplePhonetic": "დერ დენკანზატს ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Dieser Denkansatz eröffnet neue Möglichkeiten.",
+        "exampleKa": "აზროვნების ეს მიდგომა ახალ შესაძლებლობებს ხსნის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0041",
+      "term": "der Denkfehler",
+      "before": {
+        "example": "Der Denkfehler wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: აზროვნების შეცდომა.",
+        "examplePhonetic": "დერ დენგკფელე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Bei der Berechnung ist uns ein Denkfehler unterlaufen.",
+        "exampleKa": "გამოთვლისას აზროვნების შეცდომა დავუშვით.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0042",
+      "term": "der Diskussionsbedarf",
+      "before": {
+        "example": "Der Diskussionsbedarf wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: განხილვის საჭიროება.",
+        "examplePhonetic": "დერ დისკუსიონსბედარფ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Nach dem Vorfall besteht erheblicher Diskussionsbedarf.",
+        "exampleKa": "ინციდენტის შემდეგ განხილვის მნიშვნელოვანი საჭიროებაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0043",
+      "term": "der Drehpunkt",
+      "before": {
+        "example": "Der Drehpunkt wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: საყრდენი წერტილი.",
+        "examplePhonetic": "დერ დრეპუნგკტ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Tür bewegt sich um einen festen Drehpunkt.",
+        "exampleKa": "კარი უძრავი საყრდენი წერტილის გარშემო მოძრაობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0045",
+      "term": "der Einstieg",
+      "before": {
+        "example": "Der Einstieg wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: დასაწყისი.",
+        "examplePhonetic": "დერ აინშტიკ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Einstieg in den Beruf fällt vielen nicht leicht.",
+        "exampleKa": "პროფესიაში პირველი ნაბიჯების გადადგმა ბევრისთვის მარტივი არ არის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0046",
+      "term": "der Einzelfall",
+      "before": {
+        "example": "Der Einzelfall wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ცალკეული შემთხვევა.",
+        "examplePhonetic": "დერ აინტსელფალ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Jeder Einzelfall muss sorgfältig geprüft werden.",
+        "exampleKa": "ყოველი ცალკეული შემთხვევა გულდასმით უნდა შემოწმდეს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0049",
+      "term": "der Entzug",
+      "before": {
+        "example": "Der Entzug wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ჩამორთმევა.",
+        "examplePhonetic": "დერ ენტტსუკ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Entzug der Fahrerlaubnis war für ihn eine schwere Folge.",
+        "exampleKa": "მართვის უფლების ჩამორთმევას მისთვის მძიმე შედეგი მოჰყვა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0050",
+      "term": "der Erlass",
+      "before": {
+        "example": "Der Erlass wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: დადგენილება.",
+        "examplePhonetic": "დერ ერლას ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der neue Erlass regelt die Zuständigkeiten der Behörden.",
+        "exampleKa": "ახალი დადგენილება უწყებების უფლებამოსილებებს არეგულირებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0051",
+      "term": "der Ermittler",
+      "before": {
+        "example": "Der Ermittler wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გამომძიებელი.",
+        "examplePhonetic": "დერ ერმიტლე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Ermittler befragte mehrere Zeugen.",
+        "exampleKa": "გამომძიებელმა რამდენიმე მოწმე გამოკითხა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0052",
+      "term": "der Erwerb",
+      "before": {
+        "example": "Der Erwerb wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: შეძენა.",
+        "examplePhonetic": "დერ ერვერპ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Erwerb der Immobilie wurde notariell beurkundet.",
+        "exampleKa": "უძრავი ქონების შეძენა ნოტარიულად გაფორმდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0053",
+      "term": "der Fachkräftemangel",
+      "before": {
+        "example": "Der Fachkräftemangel wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: კვალიფიციური კადრების დეფიციტი.",
+        "examplePhonetic": "დერ ფახკრეფტემანგელ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Fachkräftemangel erschwert die Personalplanung.",
+        "exampleKa": "კვალიფიციური კადრების დეფიციტი პერსონალის დაგეგმვას ართულებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0055",
+      "term": "der Fehlgriff",
+      "before": {
+        "example": "Der Fehlgriff wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: წარუმატებელი არჩევანი.",
+        "examplePhonetic": "დერ ფელგრიფ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Entscheidung erwies sich als Fehlgriff.",
+        "exampleKa": "გადაწყვეტილება წარუმატებელი არჩევანი აღმოჩნდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0056",
+      "term": "der Fehltritt",
+      "before": {
+        "example": "Der Fehltritt wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: შეცდომა.",
+        "examplePhonetic": "დერ ფელტრიტ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Er entschuldigte sich für seinen Fehltritt.",
+        "exampleKa": "მან თავისი შეცდომის გამო ბოდიში მოიხადა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0057",
+      "term": "der Fernverkehr",
+      "before": {
+        "example": "Der Fernverkehr wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: საქალაქთაშორისო ტრანსპორტი.",
+        "examplePhonetic": "დერ ფერნფეკერ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Im Fernverkehr gibt es heute mehrere Verspätungen.",
+        "exampleKa": "საქალაქთაშორისო ტრანსპორტში დღეს რამდენიმე დაგვიანებაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0058",
+      "term": "der Fortbestand",
+      "before": {
+        "example": "Der Fortbestand wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: არსებობის გაგრძელება.",
+        "examplePhonetic": "დერ ფორტბესტანტ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Fortbestand des Vereins ist derzeit gesichert.",
+        "exampleKa": "გაერთიანების არსებობის გაგრძელება ამჟამად უზრუნველყოფილია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0059",
+      "term": "der Fortgang",
+      "before": {
+        "example": "Der Fortgang wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: განვითარების მსვლელობა.",
+        "examplePhonetic": "დერ ფორტგანგ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Über den Fortgang der Verhandlungen wurde regelmäßig berichtet.",
+        "exampleKa": "მოლაპარაკებების მიმდინარეობის შესახებ რეგულარულად იუწყებოდნენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0061",
+      "term": "der Fristablauf",
+      "before": {
+        "example": "Der Fristablauf wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ვადის გასვლა.",
+        "examplePhonetic": "დერ ფრისტაბლაუფ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Nach Fristablauf werden keine Anträge mehr angenommen.",
+        "exampleKa": "ვადის გასვლის შემდეგ განაცხადებს აღარ მიიღებენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0062",
+      "term": "der Gebrauch",
+      "before": {
+        "example": "Der Gebrauch wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გამოყენება.",
+        "examplePhonetic": "დერ გებრაუხ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Anleitung erklärt den sicheren Gebrauch des Geräts.",
+        "exampleKa": "ინსტრუქცია მოწყობილობის უსაფრთხო გამოყენებას განმარტავს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0063",
+      "term": "der Gegenspieler",
+      "before": {
+        "example": "Der Gegenspieler wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მოწინააღმდეგე.",
+        "examplePhonetic": "დერ გეგენშპილე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Sein Gegenspieler nutzte die Gelegenheit sofort.",
+        "exampleKa": "მისმა მოწინააღმდეგემ შესაძლებლობა მაშინვე გამოიყენა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0064",
+      "term": "der Geltungsbereich",
+      "before": {
+        "example": "Der Geltungsbereich wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მოქმედების სფერო.",
+        "examplePhonetic": "დერ გელტუნგსბერაიხ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Geltungsbereich der Regelung ist klar festgelegt.",
+        "exampleKa": "რეგულაციის მოქმედების სფერო მკაფიოდაა განსაზღვრული.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0065",
+      "term": "der Gesetzgeber",
+      "before": {
+        "example": "Der Gesetzgeber wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: კანონმდებელი.",
+        "examplePhonetic": "დერ გეზეტსგებე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Gesetzgeber hat die Vorschriften überarbeitet.",
+        "exampleKa": "კანონმდებელმა წესები გადაამუშავა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0066",
+      "term": "der Gesundheitszustand",
+      "before": {
+        "example": "Der Gesundheitszustand wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ჯანმრთელობის მდგომარეობა.",
+        "examplePhonetic": "დერ გეზუნტჰაიტსტსუსტანტ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Gesundheitszustand des Patienten hat sich verbessert.",
+        "exampleKa": "პაციენტის ჯანმრთელობის მდგომარეობა გაუმჯობესდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "B2",
+      "id": "de-b2-0070",
+      "term": "der Grundstein",
+      "before": {
+        "example": "Der Grundstein wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: საფუძვლის ქვა.",
+        "examplePhonetic": "დერ გრუნტსტაინ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Mit dieser Reform wurde der Grundstein für weitere Änderungen gelegt.",
+        "exampleKa": "ამ რეფორმით შემდგომ ცვლილებებს საფუძველი ჩაეყარა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0011",
+      "term": "der Anachronismus",
+      "before": {
+        "example": "Im Text wird der Begriff „Anachronismus“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anachronismus“ — ანაქრონიზმი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Rückkehr zu diesem überholten Modell wäre ein Anachronismus.",
+        "exampleKa": "ამ მოძველებულ მოდელთან დაბრუნება ანაქრონიზმი იქნებოდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0012",
+      "term": "der Anfangsverdacht",
+      "before": {
+        "example": "Im Text wird der Begriff „Anfangsverdacht“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anfangsverdacht“ — პირველადი ეჭვი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Für einen Anfangsverdacht reichen bloße Gerüchte nicht aus.",
+        "exampleKa": "პირველადი ეჭვისთვის მხოლოდ ჭორები საკმარისი არ არის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0013",
+      "term": "der Anhalt",
+      "before": {
+        "example": "Im Text wird der Begriff „Anhalt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anhalt“ — დასაყრდენი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Für seine Behauptung gibt es bislang keinen konkreten Anhalt.",
+        "exampleKa": "მისი მტკიცებისთვის ჯერ კონკრეტული საფუძველი არ არსებობს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0014",
+      "term": "der Anknüpfungspunkt",
+      "before": {
+        "example": "Im Text wird der Begriff „Anknüpfungspunkt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anknüpfungspunkt“ — საკავშირებელი საწყისი წერტილი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Das Gespräch bot einen Anknüpfungspunkt für die weitere Zusammenarbeit.",
+        "exampleKa": "საუბარმა შემდგომი თანამშრომლობისთვის საწყისი წერტილი შექმნა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0016",
+      "term": "der Ansatzpunkt",
+      "before": {
+        "example": "Im Text wird der Begriff „Ansatzpunkt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Ansatzpunkt“ — საწყისი მიდგომა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Studie liefert einen wichtigen Ansatzpunkt für weitere Forschung.",
+        "exampleKa": "კვლევა შემდგომი კვლევისთვის მნიშვნელოვან საწყის მიმართულებას გვაძლევს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0017",
+      "term": "der Anspruchsteller",
+      "before": {
+        "example": "Im Text wird der Begriff „Anspruchsteller“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anspruchsteller“ — მომთხოვნი მხარე.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Anspruchsteller muss die notwendigen Nachweise vorlegen.",
+        "exampleKa": "მომთხოვნმა მხარემ აუცილებელი მტკიცებულებები უნდა წარადგინოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0018",
+      "term": "der Anteilseigner",
+      "before": {
+        "example": "Im Text wird der Begriff „Anteilseigner“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Anteilseigner“ — წილის მფლობელი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Anteilseigner stimmten über den Vorschlag ab.",
+        "exampleKa": "წილის მფლობელებმა წინადადებას უყარეს კენჭი.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0020",
+      "term": "der Arbeitsaufwand",
+      "before": {
+        "example": "Im Text wird der Begriff „Arbeitsaufwand“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Arbeitsaufwand“ — შრომის დანახარჯი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Arbeitsaufwand wurde zunächst deutlich unterschätzt.",
+        "exampleKa": "სამუშაოს მოცულობა თავდაპირველად მნიშვნელოვნად შეაფასეს ნაკლებად.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0021",
+      "term": "der Arbeitsentwurf",
+      "before": {
+        "example": "Im Text wird der Begriff „Arbeitsentwurf“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Arbeitsentwurf“ — სამუშაო მონახაზი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Arbeitsentwurf wird vor der Sitzung überarbeitet.",
+        "exampleKa": "სამუშაო მონახაზი სხდომამდე გადაიხედება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0022",
+      "term": "der Arbeitskräftemangel",
+      "before": {
+        "example": "Im Text wird der Begriff „Arbeitskräftemangel“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Arbeitskräftemangel“ — მუშახელის დეფიციტი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Arbeitskräftemangel verschärft sich in mehreren Branchen.",
+        "exampleKa": "რამდენიმე სექტორში მუშახელის დეფიციტი მწვავდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0024",
+      "term": "der Aufbruch",
+      "before": {
+        "example": "Im Text wird der Begriff „Aufbruch“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aufbruch“ — გზის დაწყება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Aufbruch in ein neues Leben fiel ihr nicht leicht.",
+        "exampleKa": "ახალი ცხოვრებისკენ პირველი ნაბიჯის გადადგმა მისთვის მარტივი არ იყო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0026",
+      "term": "der Aufhänger",
+      "before": {
+        "example": "Im Text wird der Begriff „Aufhänger“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aufhänger“ — მთავარი საბაბი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Streit diente lediglich als Aufhänger für eine größere Debatte.",
+        "exampleKa": "კამათი უფრო ფართო დებატების წამოსაწყებად მხოლოდ საბაბი იყო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0027",
+      "term": "der Aufklärungsbedarf",
+      "before": {
+        "example": "Im Text wird der Begriff „Aufklärungsbedarf“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aufklärungsbedarf“ — დაზუსტების საჭიროება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Bei den widersprüchlichen Angaben besteht weiterer Aufklärungsbedarf.",
+        "exampleKa": "ურთიერთსაწინააღმდეგო მონაცემების გამო საკითხის დამატებითი გარკვევაა საჭირო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0028",
+      "term": "der Aufschrei",
+      "before": {
+        "example": "Im Text wird der Begriff „Aufschrei“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aufschrei“ — აღშფოთების გამოძახილი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Entscheidung löste einen öffentlichen Aufschrei aus.",
+        "exampleKa": "გადაწყვეტილებამ საზოგადოებაში ძლიერი აღშფოთება გამოიწვია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0029",
+      "term": "der Ausgangspunkt",
+      "before": {
+        "example": "Im Text wird der Begriff „Ausgangspunkt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Ausgangspunkt“ — ამოსავალი წერტილი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Ausgangspunkt der Analyse sind die Ergebnisse der Befragung.",
+        "exampleKa": "ანალიზის ამოსავალი წერტილი გამოკითხვის შედეგებია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0030",
+      "term": "der Aussagewert",
+      "before": {
+        "example": "Im Text wird der Begriff „Aussagewert“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aussagewert“ — ინფორმაციული ღირებულება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Aussagewert dieser kleinen Stichprobe ist begrenzt.",
+        "exampleKa": "ამ მცირე შერჩევის ინფორმაციული ღირებულება შეზღუდულია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0031",
+      "term": "der Autonomieverlust",
+      "before": {
+        "example": "Im Text wird der Begriff „Autonomieverlust“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Autonomieverlust“ — ავტონომიის დაკარგვა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Reform führte zu einem spürbaren Autonomieverlust.",
+        "exampleKa": "რეფორმამ ავტონომიის შესამჩნევი შემცირება გამოიწვია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0032",
+      "term": "der Befangenheitsgrund",
+      "before": {
+        "example": "Im Text wird der Begriff „Befangenheitsgrund“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Befangenheitsgrund“ — მიკერძოების საფუძველი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Ein persönliches Interesse kann einen Befangenheitsgrund darstellen.",
+        "exampleKa": "პირადი ინტერესი შეიძლება მიკერძოების საფუძველი გახდეს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0033",
+      "term": "der Befürworter",
+      "before": {
+        "example": "Im Text wird der Begriff „Befürworter“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Befürworter“ — მომხრე.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Befürworter der Reform verweisen auf langfristige Vorteile.",
+        "exampleKa": "რეფორმის მომხრეები გრძელვადიან სარგებელზე მიუთითებენ.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0035",
+      "term": "der Beispielfall",
+      "before": {
+        "example": "Im Text wird der Begriff „Beispielfall“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Beispielfall“ — საჩვენებელი შემთხვევა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Dieser Beispielfall macht die Schwierigkeiten deutlich.",
+        "exampleKa": "ეს მაგალითის შემთხვევა სირთულეებს ნათლად აჩვენებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0036",
+      "term": "der Belastungsfaktor",
+      "before": {
+        "example": "Im Text wird der Begriff „Belastungsfaktor“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Belastungsfaktor“ — დამტვირთავი ფაქტორი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Zeitdruck ist ein erheblicher Belastungsfaktor.",
+        "exampleKa": "დროის სიმცირე მნიშვნელოვანი დამტვირთავი ფაქტორია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0037",
+      "term": "der Bemessungszeitraum",
+      "before": {
+        "example": "Im Text wird der Begriff „Bemessungszeitraum“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Bemessungszeitraum“ — გამოთვლის პერიოდი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Bemessungszeitraum umfasst die letzten zwölf Monate.",
+        "exampleKa": "გამოთვლის პერიოდი ბოლო თორმეტ თვეს მოიცავს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0038",
+      "term": "der Benachteiligte",
+      "before": {
+        "example": "Im Text wird der Begriff „Benachteiligte“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Benachteiligte“ — არახელსაყრელ მდგომარეობაში მყოფი პირი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Benachteiligte kann eine Überprüfung verlangen.",
+        "exampleKa": "არახელსაყრელ მდგომარეობაში მყოფ პირს გადამოწმების მოთხოვნა შეუძლია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0039",
+      "term": "der Beratungsbedarf",
+      "before": {
+        "example": "Im Text wird der Begriff „Beratungsbedarf“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Beratungsbedarf“ — კონსულტაციის საჭიროება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Bei komplizierten Anträgen besteht oft Beratungsbedarf.",
+        "exampleKa": "რთული განაცხადების შემთხვევაში ხშირად კონსულტაციის საჭიროება ჩნდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0040",
+      "term": "der Berichterstatter",
+      "before": {
+        "example": "Im Text wird der Begriff „Berichterstatter“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Berichterstatter“ — მომხსენებელი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Berichterstatter fasste die wichtigsten Punkte zusammen.",
+        "exampleKa": "მომხსენებელმა ძირითადი საკითხები შეაჯამა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0041",
+      "term": "der Beschlussantrag",
+      "before": {
+        "example": "Im Text wird der Begriff „Beschlussantrag“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Beschlussantrag“ — გადაწყვეტილების წინადადება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Beschlussantrag wurde nach langer Debatte angenommen.",
+        "exampleKa": "ხანგრძლივი დებატების შემდეგ გადაწყვეტილების პროექტი მიიღეს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0042",
+      "term": "der Bestandsschutz",
+      "before": {
+        "example": "Im Text wird der Begriff „Bestandsschutz“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Bestandsschutz“ — არსებული სამართლებრივი მდგომარეობის დაცვა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Übergangsregelung soll den Bestandsschutz gewährleisten.",
+        "exampleKa": "გარდამავალმა წესმა არსებული სამართლებრივი მდგომარეობის დაცვა უნდა უზრუნველყოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0043",
+      "term": "der Beteiligungsgrad",
+      "before": {
+        "example": "Im Text wird der Begriff „Beteiligungsgrad“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Beteiligungsgrad“ — მონაწილეობის ხარისხი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Beteiligungsgrad hängt von der Aufgabenverteilung ab.",
+        "exampleKa": "მონაწილეობის ხარისხი ამოცანების განაწილებაზეა დამოკიდებული.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0044",
+      "term": "der Betriebsrat",
+      "before": {
+        "example": "Im Text wird der Begriff „Betriebsrat“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Betriebsrat“ — საწარმოს მუშაკთა საბჭო.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Betriebsrat vertritt die Interessen der Beschäftigten.",
+        "exampleKa": "საწარმოს მუშაკთა საბჭო დასაქმებულთა ინტერესებს წარმოადგენს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C1",
+      "id": "de-c1-0046",
+      "term": "der Beweggrund",
+      "before": {
+        "example": "Im Text wird der Begriff „Beweggrund“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Beweggrund“ — მოტივი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Aus welchen Beweggründen hat sie so gehandelt?",
+        "exampleKa": "რა მოტივებით მოიქცა ის ასე?",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0048",
+      "term": "das Korrelat",
+      "before": {
+        "example": "Der Bericht behandelt das Korrelat.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: შესაბამისი ელემენტი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "In diesem Modell dient die Variable als Korrelat des untersuchten Merkmals.",
+        "exampleKa": "ამ მოდელში ცვლადი შესწავლილი მახასიათებლის შესაბამის ელემენტად გამოიყენება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0049",
+      "term": "die Latenz",
+      "before": {
+        "example": "Der Bericht behandelt die Latenz.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ფარული მდგომარეობა, ლატენტურობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Latenz zwischen Ursache und Wirkung kann erheblich sein.",
+        "exampleKa": "მიზეზსა და შედეგს შორის ფარული პერიოდი შეიძლება მნიშვნელოვანი იყოს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "translation_clarification",
+      "level": "C2",
+      "id": "de-c2-0049",
+      "term": "die Latenz",
+      "before": "ფარული მდგომარეობა",
+      "after": "ლატენტურობა; გამოვლენამდე დაყოვნება",
+      "status": "editorial_contextual_clarification_needs_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0052",
+      "term": "die Metonymie",
+      "before": {
+        "example": "Der Bericht behandelt die Metonymie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მეტონიმია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Bezeichnung „Krone“ für die Monarchie ist eine Metonymie.",
+        "exampleKa": "მონარქიის აღსანიშნავად სიტყვა „გვირგვინის“ გამოყენება მეტონიმიაა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0053",
+      "term": "die Nuancierung",
+      "before": {
+        "example": "Der Bericht behandelt die Nuancierung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ნიუანსების გამოყოფა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die sorgfältige Nuancierung verhindert vorschnelle Urteile.",
+        "exampleKa": "ნიუანსების გულდასმით გამოყოფა ნაჩქარევ შეფასებებს გვარიდებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0054",
+      "term": "das Narrativ",
+      "before": {
+        "example": "Der Bericht behandelt das Narrativ.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ნარატივი, მოვლენათა ახსნის გამაერთიანებელი ამბავი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Das politische Narrativ veränderte sich im Laufe der Debatte.",
+        "exampleKa": "პოლიტიკური ნარატივი დებატების განმავლობაში შეიცვალა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0055",
+      "term": "die Objektivierung",
+      "before": {
+        "example": "Der Bericht behandelt die Objektivierung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ობიექტივაცია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Objektivierung subjektiver Erfahrungen ist methodisch anspruchsvoll.",
+        "exampleKa": "სუბიექტური გამოცდილების ობიექტივაცია მეთოდოლოგიურად რთულია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0056",
+      "term": "die Operationalisierung",
+      "before": {
+        "example": "Der Bericht behandelt die Operationalisierung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ცნების გაზომვად მაჩვენებლებში გადაყვანა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Operationalisierung des Begriffs erfolgt anhand messbarer Kriterien.",
+        "exampleKa": "ცნების ოპერაციონალიზაცია გაზომვადი კრიტერიუმების მიხედვით ხდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0057",
+      "term": "das Paradigma",
+      "before": {
+        "example": "Der Bericht behandelt das Paradigma.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: პარადიგმა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der neue Befund stellt das bisherige Paradigma infrage.",
+        "exampleKa": "ახალი აღმოჩენა აქამდე არსებულ პარადიგმას ეჭვქვეშ აყენებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0058",
+      "term": "das Paradoxon",
+      "before": {
+        "example": "Der Bericht behandelt das Paradoxon.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: პარადოქსი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Das Paradoxon entsteht aus zwei scheinbar widersprüchlichen Aussagen.",
+        "exampleKa": "პარადოქსი ორი თითქოს ურთიერთსაწინააღმდეგო მტკიცებიდან წარმოიშობა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0062",
+      "term": "die Prädiktion",
+      "before": {
+        "example": "Der Bericht behandelt die Prädiktion.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: წინასწარმეტყველება, პროგნოზი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Prädiktion beruht auf einem statistischen Modell.",
+        "exampleKa": "პროგნოზი სტატისტიკურ მოდელს ეფუძნება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0063",
+      "term": "die Redundanz",
+      "before": {
+        "example": "Der Bericht behandelt die Redundanz.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ჭარბობა, ზედმეტი გამეორება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Redundanz im Text erschwert das Verständnis.",
+        "exampleKa": "ტექსტში ჭარბი გამეორება გაგებას ართულებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0065",
+      "term": "die Reflexivität",
+      "before": {
+        "example": "Der Bericht behandelt die Reflexivität.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: რეფლექსიურობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Reflexivität der Forschenden beeinflusst die Interpretation.",
+        "exampleKa": "მკვლევართა რეფლექსიურობა ინტერპრეტაციაზე ახდენს გავლენას.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0067",
+      "term": "die Repräsentativität",
+      "before": {
+        "example": "Der Bericht behandelt die Repräsentativität.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: წარმომადგენლობითობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Repräsentativität der Stichprobe wurde kritisch geprüft.",
+        "exampleKa": "შერჩევის წარმომადგენლობითობა კრიტიკულად შემოწმდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0070",
+      "term": "die Semantik",
+      "before": {
+        "example": "Der Bericht behandelt die Semantik.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სემანტიკა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Semantik eines Ausdrucks hängt oft vom Kontext ab.",
+        "exampleKa": "გამოთქმის სემანტიკა ხშირად კონტექსტზეა დამოკიდებული.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0071",
+      "term": "die Signifikanz",
+      "before": {
+        "example": "Der Bericht behandelt die Signifikanz.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სტატისტიკური ან არსებითი მნიშვნელობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die statistische Signifikanz allein belegt noch keine Kausalität.",
+        "exampleKa": "მხოლოდ სტატისტიკური მნიშვნელოვნების არსებობა მიზეზობრივ კავშირს არ ამტკიცებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0072",
+      "term": "die Sinnzuschreibung",
+      "before": {
+        "example": "Der Bericht behandelt die Sinnzuschreibung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მნიშვნელობის მინიჭება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Sinnzuschreibung erfolgt häufig erst im Rückblick.",
+        "exampleKa": "მნიშვნელობის მინიჭება ხშირად მხოლოდ მოგვიანებით ხდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0074",
+      "term": "die Subsumtion",
+      "before": {
+        "example": "Der Bericht behandelt die Subsumtion.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: კონკრეტული შემთხვევის ზოგად ნორმაში მოქცევა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Subsumtion des Sachverhalts unter die Norm ist umstritten.",
+        "exampleKa": "ფაქტობრივი გარემოებების ნორმის ქვეშ მოქცევა სადავოა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0075",
+      "term": "die Synthese",
+      "before": {
+        "example": "Der Bericht behandelt die Synthese.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სინთეზი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Synthese der unterschiedlichen Ansätze führte zu einem neuen Modell.",
+        "exampleKa": "განსხვავებული მიდგომების სინთეზმა ახალი მოდელი შექმნა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0076",
+      "term": "die Terminologie",
+      "before": {
+        "example": "Der Bericht behandelt die Terminologie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ტერმინოლოგია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Fachterminologie sollte im Bericht einheitlich verwendet werden.",
+        "exampleKa": "ანგარიშში დარგობრივი ტერმინოლოგია ერთგვაროვნად უნდა გამოიყენებოდეს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0078",
+      "term": "die Unschärfe",
+      "before": {
+        "example": "Der Bericht behandelt die Unschärfe.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ბუნდოვანება, არაზუსტობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Unschärfe der Definition erschwert eine eindeutige Bewertung.",
+        "exampleKa": "განმარტების ბუნდოვანება ერთმნიშვნელოვან შეფასებას ართულებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0084",
+      "term": "die Vorannahme",
+      "before": {
+        "example": "Der Bericht behandelt die Vorannahme.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: წინასწარი დაშვება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Diese Vorannahme beeinflusst die Interpretation der Ergebnisse.",
+        "exampleKa": "ეს წინასწარი დაშვება შედეგების ინტერპრეტაციაზე მოქმედებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0086",
+      "term": "die Zirkularität",
+      "before": {
+        "example": "Der Bericht behandelt die Zirkularität.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: წრიულობა მსჯელობაში.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Zirkularität des Arguments schwächt die Begründung.",
+        "exampleKa": "არგუმენტის წრიულობა დასაბუთებას ასუსტებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0087",
+      "term": "die Zuspitzung",
+      "before": {
+        "example": "Der Bericht behandelt die Zuspitzung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: გამწვავება, მკვეთრად ჩამოყალიბება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Zuspitzung der Lage machte Verhandlungen schwieriger.",
+        "exampleKa": "ვითარების გამწვავებამ მოლაპარაკებები გაართულა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0088",
+      "term": "die Abhängigkeitsspirale",
+      "before": {
+        "example": "Der Bericht behandelt die Abhängigkeitsspirale.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: დამოკიდებულების მანკიერი წრე.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Abhängigkeitsspirale lässt sich nur schwer durchbrechen.",
+        "exampleKa": "დამოკიდებულების მანკიერი წრის გარღვევა რთულია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0089",
+      "term": "die Absurdität",
+      "before": {
+        "example": "Der Bericht behandelt die Absurdität.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: აბსურდულობა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Absurdität des Vorschlags wurde schnell deutlich.",
+        "exampleKa": "წინადადების აბსურდულობა მალე აშკარა გახდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0091",
+      "term": "die Aneignung",
+      "before": {
+        "example": "Der Bericht behandelt die Aneignung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მითვისება, ათვისება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Aneignung fremden Eigentums ist rechtlich problematisch.",
+        "exampleKa": "სხვისი საკუთრების მითვისება სამართლებრივად პრობლემურია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0092",
+      "term": "die Anfeindung",
+      "before": {
+        "example": "Der Bericht behandelt die Anfeindung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მტრული თავდასხმა, შეურაცხყოფა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die öffentlichen Anfeindungen belasteten die Diskussion.",
+        "exampleKa": "საჯარო მტრულმა თავდასხმებმა დისკუსია დაამძიმა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0093",
+      "term": "der Antagonismus",
+      "before": {
+        "example": "Der Bericht behandelt den Antagonismus.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: დაპირისპირება, ანტაგონიზმი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Antagonismus zwischen den Gruppen verschärfte sich.",
+        "exampleKa": "ჯგუფებს შორის დაპირისპირება გამწვავდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0094",
+      "term": "die Assimilation",
+      "before": {
+        "example": "Der Bericht behandelt die Assimilation.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ასიმილაცია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Assimilation verläuft je nach Kontext sehr unterschiedlich.",
+        "exampleKa": "ასიმილაციის პროცესი კონტექსტის მიხედვით ძალიან განსხვავდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0095",
+      "term": "die Ausgrenzung",
+      "before": {
+        "example": "Der Bericht behandelt die Ausgrenzung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: გარიყვა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Ausgrenzung einzelner Gruppen gefährdet den sozialen Zusammenhalt.",
+        "exampleKa": "ცალკეული ჯგუფების გარიყვა საზოგადოებრივ ერთიანობას საფრთხეს უქმნის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0096",
+      "term": "die Bevormundung",
+      "before": {
+        "example": "Der Bericht behandelt die Bevormundung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მეურვეობრივი კონტროლი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Sie empfand die ständigen Vorgaben als Bevormundung.",
+        "exampleKa": "იგი მუდმივ მითითებებს ზედმეტ მეურვეობრივ კონტროლად აღიქვამდა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0097",
+      "term": "das Bonmot",
+      "before": {
+        "example": "Der Bericht behandelt das Bonmot.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მახვილგონივრული მოკლე გამონათქვამი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Mit einem treffenden Bonmot beendete er die Rede.",
+        "exampleKa": "მოხდენილი მახვილგონივრული გამონათქვამით მან სიტყვა დაასრულა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0099",
+      "term": "der Chauvinismus",
+      "before": {
+        "example": "Der Bericht behandelt den Chauvinismus.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: შოვინიზმი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Chauvinismus widerspricht dem Grundsatz der Gleichberechtigung.",
+        "exampleKa": "შოვინიზმი თანასწორუფლებიანობის პრინციპს ეწინააღმდეგება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0102",
+      "term": "die Entrechtung",
+      "before": {
+        "example": "Der Bericht behandelt die Entrechtung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: უფლებების ჩამორთმევა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Entrechtung bestimmter Bevölkerungsgruppen löste Proteste aus.",
+        "exampleKa": "მოსახლეობის გარკვეული ჯგუფებისთვის უფლებების ჩამორთმევამ პროტესტი გამოიწვია.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0103",
+      "term": "die Eskalationsspirale",
+      "before": {
+        "example": "Der Bericht behandelt die Eskalationsspirale.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ესკალაციის სპირალი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Eskalationsspirale muss frühzeitig unterbrochen werden.",
+        "exampleKa": "ესკალაციის სპირალი დროულად უნდა შეწყდეს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0104",
+      "term": "die Fremdbestimmung",
+      "before": {
+        "example": "Der Bericht behandelt die Fremdbestimmung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სხვის მიერ განსაზღვრა, დამოკიდებული არჩევანი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Er lehnte jede Form der Fremdbestimmung ab.",
+        "exampleKa": "მან სხვის მიერ განსაზღვრის ყველა ფორმა უარყო.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0106",
+      "term": "die Gleichschaltung",
+      "before": {
+        "example": "Der Bericht behandelt die Gleichschaltung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ერთგვაროვნების იძულებითი დამყარება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Gleichschaltung unabhängiger Institutionen bedroht die Vielfalt.",
+        "exampleKa": "დამოუკიდებელი ინსტიტუტების იძულებითი ერთგვაროვნება მრავალფეროვნებას საფრთხეს უქმნის.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0107",
+      "term": "die Hegemonie",
+      "before": {
+        "example": "Der Bericht behandelt die Hegemonie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ჰეგემონია, დომინირება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Hegemonie einer einzigen Macht blieb umstritten.",
+        "exampleKa": "ერთი ძალის ჰეგემონია სადავოდ დარჩა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0108",
+      "term": "die Hoheitsgewalt",
+      "before": {
+        "example": "Der Bericht behandelt die Hoheitsgewalt.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სახელმწიფოებრივი სუვერენული ხელისუფლება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Ausübung staatlicher Hoheitsgewalt ist rechtlich geregelt.",
+        "exampleKa": "სახელმწიფოებრივი სუვერენული უფლებამოსილების განხორციელება კანონით რეგულირდება.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0109",
+      "term": "das Hoheitsgebiet",
+      "before": {
+        "example": "Der Bericht behandelt das Hoheitsgebiet.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: სახელმწიფოს იურისდიქციის ტერიტორია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Das Hoheitsgebiet eines Staates umfasst seine gesetzlich bestimmten Gebiete.",
+        "exampleKa": "სახელმწიფოს იურისდიქციის ტერიტორია კანონით განსაზღვრულ ტერიტორიებს მოიცავს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0110",
+      "term": "die Ideologisierung",
+      "before": {
+        "example": "Der Bericht behandelt die Ideologisierung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: იდეოლოგიზაცია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Ideologisierung der Debatte verdrängte sachliche Argumente.",
+        "exampleKa": "დებატების იდეოლოგიზაციამ ფაქტებზე დაფუძნებული არგუმენტები უკანა პლანზე გადაიტანა.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0111",
+      "term": "die Instrumentalisierung",
+      "before": {
+        "example": "Der Bericht behandelt die Instrumentalisierung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: საკუთარი მიზნისთვის გამოყენება.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Instrumentalisierung von Ängsten kann das Vertrauen zerstören.",
+        "exampleKa": "შიშების საკუთარი მიზნებისთვის გამოყენებამ შეიძლება ნდობა გაანადგუროს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    },
+    {
+      "type": "natural_example",
+      "level": "C2",
+      "id": "de-c2-0112",
+      "term": "die Interessenverflechtung",
+      "before": {
+        "example": "Der Bericht behandelt die Interessenverflechtung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ინტერესთა გადახლართვა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Interessenverflechtung erschwert eine unabhängige Entscheidung.",
+        "exampleKa": "ინტერესების გადახლართვა დამოუკიდებელ გადაწყვეტილებას ართულებს.",
+        "examplePhonetic": ""
+      },
+      "status": "editorial_draft_needs_independent_language_review"
+    }
+  ]
+}

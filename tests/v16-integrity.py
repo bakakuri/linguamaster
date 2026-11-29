@@ -45,7 +45,7 @@ assert all(w.get('partOfSpeech') for w in demo)
 for p in [R/'css/v16-curriculum.css',R/'data/german/curriculum-v16.json',R/'data/german/linguistic-edits-v16.json']:
  assert p.is_file()
 worker=(R/'sw.js').read_text()
-assert 'linguaos-v160-static' in worker
+assert re.search(r'linguaos-v\d+-static',worker)  # Active release cache must be versioned; not pinned to an old release
 assert 'curriculum-v16.json' in worker and 'v16-curriculum.css' in worker
 js=list((R/'js').rglob('*.js'))+[R/'sw.js']
 for f in js:

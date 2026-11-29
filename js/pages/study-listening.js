@@ -1,56 +1,61 @@
 import {logStudyEvent} from '../core/supabase.js';
-import {h,icon,heading,card,studyLang,read,save,say,motionClass} from './study-shared.js';
-import {phrases} from './study-content.js';
-const base={index:0,plays:0,rate:1,mode:'listen'};
-const get=()=>read('listening',base);
-const list=()=>phrases[studyLang()]||phrases.de;
-const bars=[18,33,26,42,23,36,29,46,20,31,44,27,39,25,46,32,20,37,27,41];
+import {h,icon,heading,card,studyLang,read,save,say,motionClass,normalize} from './study-shared.js';
+import {practiceDeck,practiceLevel,listeningChoices} from '../data/practice-deck-v17.js';
+import {matchesAnswer} from '../core/practice-engine-v17.js';
+const base={index:0,plays:0,rate:1,mode:'listen',correct:0,attempts:0};
+const section=()=>`listening-v17-${practiceLevel(studyLang())}`;
+const get=()=>read(section(),base);
+const list=()=>practiceDeck(studyLang(),'listening');
+const safeIndex=(s,a)=>((Number(s.index)||0)%a.length+a.length)%a.length;
 function workspace(){
- const s=get(),a=list(),p=a[s.index%a.length];
- const waveform=bars.map((n,i)=>`<i style="--wave-h:${n}px;--wave-delay:${i*45}ms"></i>`).join('');
- const modes=[['listen','სიტყვების მოსმენა','სწორი პასუხი','headphones','yellow'],['dictate','კარნახი','მოისმინე და დაწერე','notepad','violet'],['dialog','დიალოგები','მოისმინე საუბარი','mic','cyan'],['quiz','აუდიო ტესტი','მინი გამოწვევა','gamepad','pink']];
- return `${heading('მოსმენის ცენტრი','სიტყვები, დიალოგები და კარნახი','headphones','A1 · '+studyLang().toUpperCase())}
- <div class="study-mini-stats"><div>${icon('headphones')}<b>${s.plays}</b><small>მოსმენა</small></div><div>${icon('target')}<b>${s.index+1}/${a.length}</b><small>ფრაზა</small></div><div>${icon('correct')}<b>${Math.min(100,Math.round(s.plays/a.length*100))}%</b><small>მიზანი</small></div></div>
- ${card(`<div class="study-card-title"><h3>მოისმინე და გაიმეორე</h3><span>${String(s.index+1).padStart(2,'0')} / ${String(a.length).padStart(2,'0')}</span></div>
- <div class="listen-player"><strong>${h(p[0])}</strong><p>${h(p[1])}</p><button class="listen-main-play" data-action="study-listen-play" type="button" aria-label="ფრაზის დაკვრა">▶</button><div class="listen-wave" aria-hidden="true">${waveform}</div></div>
- <div class="listen-controls"><button data-action="study-listen-rate" data-rate="0.75" class="${s.rate===.75?'chosen':''}">0.75×</button><button data-action="study-listen-rate" data-rate="1" class="${s.rate===1?'chosen':''}">1× ნორმა</button><button data-action="study-listen-play">გამეორება</button><button data-action="study-listen-next" aria-label="შემდეგი ფრაზა">➜</button></div><p class="study-action-status" role="status"></p>`, 'listen-work')}
- <h3 class="study-section-title">აირჩიე ვარჯიშის ტიპი</h3><div class="study-tiles">${modes.map(([id,title,desc,ico,color])=>`<button type="button" data-action="study-listen-mode" data-mode="${id}" class="study-tile ${color} ${s.mode===id?'selected':''}">${icon(ico)}<span><b>${title}</b><small>${desc}</small></span><span class="tile-chevron">›</span></button>`).join('')}</div>
- ${s.mode==='dictate'?card(`<label for="listen-dictation">მოისმინე ფრაზა და ჩაწერე მოსმენილი ტექსტი</label><input type="text" id="listen-dictation" placeholder="შეიყვანე ფრაზა"><button class="study-primary" data-action="study-listen-check">შემოწმება</button><p class="study-action-status" role="status"></p>`,'study-practice'):''}
- ${s.mode==='quiz'?card(`<p>რას ნიშნავს მოსმენილი ფრაზა?</p><div class="study-choice-row">${[p[1],'ნახვამდის!','მადლობა!'].map(x=>`<button data-action="study-listen-quiz" data-value="${h(x)}">${h(x)}</button>`).join('')}</div><p class="study-action-status" role="status"></p>`,'study-practice'):''}
- ${s.mode==='dialog'?card(`<p>დიალოგისათვის მოისმინე ფრაზა და გაიმეორე ხმამაღლა.</p><p><b>${h(p[0])}</b> — ${h(p[1])}</p>`,'study-practice'):''}
- ${card(`<b>დღის მოსმენის მიზანი</b><div class="study-meter"><i style="width:${Math.min(100,Math.round(s.plays/8*100))}%"></i></div><small>${Math.min(s.plays,8)} / 8 მოსმენა · სინთეზირებული ხმა (თუ ბრაუზერი მხარს უჭერს)</small>`,'listen-goal')}`;
+ const s=get(),a=list(),idx=safeIndex(s,a),p=a[idx],hidden=s.mode==='dictate'||s.mode==='quiz';
+ const modes=[['listen','თავისუფალი მოსმენა','headphones'],['dictate','კარნახი','notepad'],['quiz','აუდიო ტესტი','gamepad'],['dialog','დიალოგის პრაქტიკა','mic']];
+ const rate=s.rate===.75?.75:1;
+ return `${heading('მოსმენის ცენტრი','შენი არჩეული CEFR დონის რეალური წინადადებები','headphones',practiceLevel(studyLang())+' · '+studyLang().toUpperCase())}
+ <div class="study-mini-stats"><div>${icon('headphones')}<b>${s.plays}</b><small>მოსმენა</small></div><div>${icon('target')}<b>${idx+1}/${a.length}</b><small>ფრაზა</small></div><div>${icon('correct')}<b>${s.correct||0}/${s.attempts||0}</b><small>სწორი პასუხი</small></div></div>
+ ${card(`<div class="study-card-title"><h3>${hidden?'მოუსმინე და უპასუხე':'მოისმინე და გაიმეორე'}</h3><span>${idx+1} / ${a.length}</span></div>
+  <div class="listen-player"><strong>${hidden?'🔊 მოსმენის დავალება':h(p.text)}</strong><p>${hidden?'სწორი წინადადება შემოწმების შემდეგ გამოჩნდება':h(p.translation)}</p>
+  <button class="listen-main-play" type="button" data-action="study-listen-play" aria-label="მოსმენა">▶</button></div>
+  <div class="listen-controls"><button type="button" data-action="study-listen-rate" data-rate="0.75" class="${rate===.75?'chosen':''}">0.75× ნელა</button><button type="button" data-action="study-listen-rate" data-rate="1" class="${rate===1?'chosen':''}">1×</button><button type="button" data-action="study-listen-next">შემდეგი ›</button></div>
+  <p class="study-action-status" role="status" aria-live="polite">დაკვრისთვის გამოიყენება ბრაუზერის TTS ხმა.</p>`,'listen-work')}
+ <h3 class="study-section-title">მოსმენის რეჟიმები</h3><div class="study-tiles v170-listen-modes">${modes.map(([mode,name,ico])=>`<button type="button" class="study-tile ${s.mode===mode?'selected':''}" data-action="study-listen-mode" data-mode="${mode}">${icon(ico)}<span><b>${name}</b></span></button>`).join('')}</div>
+ ${s.mode==='dictate'?card(`<label for="listen-dictation">დაწერე ზუსტად ის, რაც მოისმინე</label><input type="text" id="listen-dictation" autocomplete="off" lang="${studyLang()}" placeholder="მოსმენილი წინადადება"><button class="study-primary" type="button" data-action="study-listen-check">შეამოწმე</button><p class="study-action-status" role="status" aria-live="polite"></p>`,'study-practice'):''}
+ ${s.mode==='quiz'?card(`<p>რას ნიშნავს მოსმენილი წინადადება?</p><div class="study-choice-row">${listeningChoices(a,idx).map(value=>`<button type="button" data-action="study-listen-quiz" data-value="${h(value)}">${h(value)}</button>`).join('')}</div><p class="study-action-status" role="status" aria-live="polite"></p>`,'study-practice'):''}
+ ${s.mode==='dialog'?card(`<p>მოისმინე და ხმამაღლა გაიმეორე.</p><b>${h(p.text)}</b><p>${h(p.translation)}</p><button type="button" class="study-primary" data-action="study-listen-play">დიალოგის ფრაზის დაკვრა</button>`,'study-practice'):''}
+ ${card(`<b>🎯 დღის მოსმენის მიზანი</b><div class="study-meter"><i style="width:${Math.min(100,Math.round(s.plays/8*100))}%"></i></div><small>${Math.min(8,s.plays)} / 8 დაკვრა · სტატისტიკა სესიაში ინახება</small>`,'listen-goal')}
+ <p class="study-note">აუდიო სინთეზირებულია მოწყობილობაზე ან ბრაუზერის TTS სერვისში. ხარისხი დამოკიდებულია დაყენებულ ხმებზე. ხმის ფაილი LinguaOS-ის სერვერზე არ იტვირთება.</p>`;
 }
 export function renderListening(){return `<div class="study-pane study-listening ${motionClass()}">${workspace()}</div>`}
 export function listeningAction(action,d,root){
  const pane=root.querySelector('.study-listening');if(!pane)return false;
- const s=get();
+ const s=get(),a=list(),idx=safeIndex(s,a),p=a[idx];
  if(action==='study-listen-play'){
-  const p=list()[s.index%list().length];
-  const status=pane.querySelector('.listen-work .study-action-status');
-  if(!say(p[0],{rate:s.rate,onStart:()=>pane.classList.add('is-speaking'),onEnd:()=>pane.classList.remove('is-speaking')})){
-   if(status)status.textContent='ამ ბრაუზერში ხმოვანი სინთეზი არ არის ხელმისაწვდომი.';
-   return true;
-  }
-  s.plays++;save('listening',s);
-  const goal=pane.querySelector('.listen-goal .study-meter i');if(goal)goal.style.width=Math.min(100,s.plays/8*100)+'%';
-  if(status)status.textContent='დაკვრაშია: '+p[0];return true;
+  const msg=pane.querySelector('.listen-work .study-action-status');
+  if(say(p.text,{rate:s.rate,onStart:()=>pane.isConnected&&pane.classList.add('is-speaking'),onEnd:()=>pane.isConnected&&pane.classList.remove('is-speaking')})){
+   s.plays=(s.plays||0)+1;save(section(),s);
+   if(msg)msg.textContent='დაკვრა მიმდინარეობს · '+(s.rate===.75?'ნელი':'ჩვეულებრივი')+' ტემპი';
+   const progress=pane.querySelector('.listen-goal i');if(progress)progress.style.width=Math.min(100,s.plays/8*100)+'%';
+  }else if(msg)msg.textContent='ამ ბრაუზერში TTS მიუწვდომელია';
+  return true;
  }
- if(action==='study-listen-next'){s.index=(s.index+1)%list().length;}
+ if(action==='study-listen-check'||action==='study-listen-quiz'){
+  if((action==='study-listen-check'&&s.mode!=='dictate')||(action==='study-listen-quiz'&&s.mode!=='quiz'))return true;
+  const value=action==='study-listen-check'?pane.querySelector('#listen-dictation')?.value||'':d.value||'';
+  if(!String(value).trim())return true;
+  const correct=action==='study-listen-check'?matchesAnswer(value,p.text):normalize(value)===normalize(p.translation);
+  const status=pane.querySelector('.study-practice .study-action-status');
+  if(status)status.textContent=(correct?'✅ სწორია!':'❌ სცადე კიდევ ერთხელ.')+' ნიმუში: '+p.text+' — '+p.translation;
+  if(s.lastRecorded!==`${s.mode}:${p.id}`){
+   s.attempts=(s.attempts||0)+1;if(correct)s.correct=(s.correct||0)+1;
+   s.lastRecorded=`${s.mode}:${p.id}`;save(section(),s);
+   logStudyEvent('exercise_completed',studyLang(),correct?100:0,{mode:'listening',source:s.mode,level:practiceLevel(studyLang()),word_id:p.id}).catch(()=>{});
+  }
+  return true;
+ }
+ if(action==='study-listen-next'){s.index=(idx+1)%a.length;s.lastRecorded='';}
  else if(action==='study-listen-rate'){s.rate=Number(d.rate)===.75?.75:1;}
- else if(action==='study-listen-mode'){s.mode=d.mode;}
- else if(action==='study-listen-check'){
-  const input=pane.querySelector('#listen-dictation')?.value||'',value=list()[s.index%list().length][0];
-  const correct=input.trim().toLocaleLowerCase().replace(/[.!?¡¿]/g,'')===value.toLocaleLowerCase().replace(/[.!?¡¿]/g,'');
-  pane.querySelector('.study-practice .study-action-status').textContent=correct?'სწორია! ✓':`სწორი ფრაზა: ${value}`;
-  if(correct&&s.lastRecorded!==`dictate:${s.index}`){s.lastRecorded=`dictate:${s.index}`;save('listening',s);logStudyEvent('exercise_completed',studyLang(),100,{mode:'listening',source:'dictation'}).catch(console.warn)}
-  return true;
- }else if(action==='study-listen-quiz'){
-  const correct=d.value===list()[s.index%list().length][1];
-  pane.querySelector('.study-practice .study-action-status').textContent=correct?'სწორია! ✓':'სცადე კიდევ ერთხელ';
-  if(correct&&s.lastRecorded!==`quiz:${s.index}`){s.lastRecorded=`quiz:${s.index}`;save('listening',s);logStudyEvent('exercise_completed',studyLang(),100,{mode:'listening',source:'audio-quiz'}).catch(console.warn)}
-  return true;
- }else return false;
- save('listening',s);pane.innerHTML=workspace();
- if(action==='study-listen-next'&&read('settings',{autoAudio:true}).autoAudio){const phrase=list()[s.index%list().length][0];if(say(phrase,{rate:s.rate})){s.plays++;save('listening',s);pane.querySelector('.listen-work .study-action-status').textContent='დაკვრაშია: '+phrase;}}
+ else if(action==='study-listen-mode'&&['listen','dictate','quiz','dialog'].includes(d.mode)){s.mode=d.mode;s.lastRecorded='';}
+ else return false;
+ save(section(),s);pane.innerHTML=workspace();
  return true;
 }

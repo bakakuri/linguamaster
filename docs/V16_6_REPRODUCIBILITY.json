@@ -1,0 +1,46 @@
+{
+  "baseline": "LinguaOS_V16_5_B1_C2_EDITORIAL.zip",
+  "freshBuildMatched": true,
+  "files": [
+    {
+      "file": "A1.json",
+      "sha256": "bd9113e8b60b3d1b0c038f17b7238c49e7b4c90d09299eee5d5cd48b5600f1d9",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "A2.json",
+      "sha256": "639e83f15a996594a37fcedc27813edd90c544b7e4ccdf47c51e4dfb8b7094cb",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "B1.json",
+      "sha256": "f59e198bb5be81c4e9a2ed3c4d26a2d47b7ff652d4c182467e39ce70dc8c7830",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "B2.json",
+      "sha256": "165bc299b63e6ceece6b2fa7559b08adb6e4879512b5522573d118ef1bc2d921",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "C1.json",
+      "sha256": "64a11914b454ac83384b0ffa47159b11f805958a3fb79d16d1755b8bdba741bd",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "C2.json",
+      "sha256": "0cdb4a8ba585e7848cd793211facfd77c692074f44596eb4815754616702f8e1",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "0cc4321f0001e2835b42ee713b2ccfabd07386b2f6338c797c386da1c20a7222",
+      "freshBuildMatches": true
+    },
+    {
+      "file": "linguistic-edits-v16-6.json",
+      "sha256": "8bef33868f3ba0822f7f92c366c0884a9a8635513bf0eba51547c92b78bb3992",
+      "freshBuildMatches": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "version": "16.6",
+  "sourceVersion": "16.5",
+  "totalWordEntries": 6938,
+  "lessons": 467,
+  "bilingualExampleEdits": 514,
+  "dictionaryEdits": 3,
+  "templatesRemaining": 1590,
+  "missingWrittenSentencePronunciation": 4486,
+  "rTapVariantCandidatesNotErrors": 2910,
+  "wordLevel": {
+    "A1": {
+      "words": 2133,
+      "lessons": 143,
+      "rTapVariantCandidates": 781,
+      "noWrittenSentencePronunciation": 1351
+    },
+    "A2": {
+      "words": 691,
+      "lessons": 47,
+      "rTapVariantCandidates": 197,
+      "noWrittenSentencePronunciation": 582
+    },
+    "B1": {
+      "words": 1037,
+      "lessons": 70,
+      "noWrittenSentencePronunciation": 376,
+      "rTapVariantCandidates": 469,
+      "v166Drafts": 195,
+      "lexicalCorrections": 1,
+      "remainingTemplates": 330
+    },
+    "B2": {
+      "words": 1087,
+      "lessons": 73,
+      "noWrittenSentencePronunciation": 289,
+      "rTapVariantCandidates": 535,
+      "v166Drafts": 86,
+      "lexicalCorrections": 2,
+      "remainingTemplates": 517,
+      "missingWordIPA": 1
+    },
+    "C1": {
+      "words": 1296,
+      "lessons": 87,
+      "noWrittenSentencePronunciation": 1194,
+      "rTapVariantCandidates": 669,
+      "missingWordIPA": 1,
+      "remainingTemplates": 743,
+      "v166Drafts": 90
+    },
+    "C2": {
+      "words": 694,
+      "lessons": 47,
+      "noWrittenSentencePronunciation": 694,
+      "rTapVariantCandidates": 259,
+      "v166Drafts": 143
+    }
+  },
+  "limitations": [
+    "Recognized legacy patterns are not equivalent to all low-quality content; the filter has false negatives.",
+    "New bilingual sentences are editorial drafts and have not been independently validated by native-level reviewers.",
+    "Text written-pronunciation absence does not imply absence of browser TTS.",
+    "A tap-r variant [ɾ] is not automatically a German pronunciation error.",
+    "Headword-only dictionary IPA does not include the German article.",
+    "No authoritative external review of all 6,938 CEFR allocations, word IPA or all sentences has been performed.",
+    "Browser and Android E2E plus live Supabase verification must be done separately."
+  ]
+}

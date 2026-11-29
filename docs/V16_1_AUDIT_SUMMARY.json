@@ -1,0 +1,2824 @@
+{
+  "version": "16.1",
+  "scope": "source-data lint and review triage; not independent CEFR mapping nor verified IPA",
+  "levels": {
+    "A1": {
+      "entries": 2133,
+      "issues": {
+        "country_article_fixed": 14,
+        "empty_deictic_example": 814,
+        "ipa_legacy_tap_variant": 791,
+        "metalanguage_prompt": 24,
+        "missing_sentence_pronunciation": 54,
+        "new_examples_independent_review_pending": 43,
+        "possible_invalid_article_before_language_name": 1,
+        "possible_within_level_duplicate_lemma_gloss_pos": 54,
+        "weak_generic_usage": 244
+      }
+    },
+    "A2": {
+      "entries": 691,
+      "issues": {
+        "ipa_legacy_tap_variant": 197,
+        "metalanguage_prompt": 545,
+        "missing_sentence_pronunciation": 32,
+        "new_examples_independent_review_pending": 32
+      }
+    },
+    "B1": {
+      "entries": 1037,
+      "issues": {
+        "ipa_legacy_tap_variant": 470,
+        "metalanguage_prompt": 525,
+        "missing_sentence_pronunciation": 31,
+        "new_examples_independent_review_pending": 31,
+        "weak_generic_usage": 150
+      }
+    },
+    "B2": {
+      "entries": 1087,
+      "issues": {
+        "ipa_legacy_tap_variant": 535,
+        "metalanguage_prompt": 752,
+        "missing_sentence_pronunciation": 54,
+        "new_examples_independent_review_pending": 28
+      }
+    },
+    "C1": {
+      "entries": 1296,
+      "issues": {
+        "ipa_legacy_tap_variant": 672,
+        "metalanguage_prompt": 809,
+        "missing_sentence_pronunciation": 1194,
+        "new_examples_independent_review_pending": 30
+      }
+    },
+    "C2": {
+      "entries": 694,
+      "issues": {
+        "gloss_clarified": 1,
+        "ipa_legacy_tap_variant": 259,
+        "metalanguage_prompt": 278,
+        "missing_sentence_pronunciation": 694,
+        "new_examples_independent_review_pending": 43,
+        "weak_generic_usage": 48
+      }
+    }
+  },
+  "totalWords": 6938,
+  "issues": {
+    "empty_deictic_example": 814,
+    "metalanguage_prompt": 2933,
+    "missing_sentence_pronunciation": 2059,
+    "possible_invalid_article_before_language_name": 1,
+    "possible_within_level_duplicate_lemma_gloss_pos": 54,
+    "weak_generic_usage": 442
+  },
+  "issuesTotal": 6303,
+  "uniqueWordsWithIssues": 5116,
+  "crossLevelLexemeOverlapCount": 128,
+  "crossLevelOverlapReminder": "Overlap is not proof of misclassification: polysemy, review, and teaching order can justify repetition. No levels automatically changed.",
+  "crossLevelLexemeOverlaps": [
+    {
+      "normalizedLemma": "allmählich",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-0922",
+          "term": "allmählich",
+          "gloss": "თანდათანობითი"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1310",
+          "term": "allmählich",
+          "gloss": "თანდათან"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "als ob",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0028",
+          "term": "als ob",
+          "gloss": "თითქოს"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1672",
+          "term": "als ob",
+          "gloss": "თითქოს"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "alternativ",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0029",
+          "term": "alternativ",
+          "gloss": "ალტერნატიული"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1068",
+          "term": "alternativ",
+          "gloss": "ალტერნატიული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ansehen",
+      "levels": [
+        "A1",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-v-0020",
+          "term": "ansehen",
+          "gloss": "ყურება"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0470",
+          "term": "das Ansehen",
+          "gloss": "რეპუტაცია"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "anwesend",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0061",
+          "term": "anwesend",
+          "gloss": "დამსწრე"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0927",
+          "term": "anwesend",
+          "gloss": "დამსწრე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ausdrücklich",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-1318",
+          "term": "ausdrücklich",
+          "gloss": "აშკარად"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1306",
+          "term": "ausdrücklich",
+          "gloss": "აშკარად გაცხადებული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ausreichend",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0124",
+          "term": "ausreichend",
+          "gloss": "საკმარისი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0933",
+          "term": "ausreichend",
+          "gloss": "საკმარისი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ausser",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-prep-0008",
+          "term": "außer",
+          "gloss": "გარდა"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0129",
+          "term": "außer",
+          "gloss": "გარდა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ausserdem",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0130",
+          "term": "außerdem",
+          "gloss": "გარდა ამისა"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1107",
+          "term": "außerdem",
+          "gloss": "გარდა ამისა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ausserhalb",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0131",
+          "term": "außerhalb",
+          "gloss": "გარეთ"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1692",
+          "term": "außerhalb",
+          "gloss": "გარეთ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "begeistert",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0170",
+          "term": "begeistert",
+          "gloss": "აღფრთოვანებული"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0939",
+          "term": "begeistert",
+          "gloss": "აღფრთოვანებული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "beibehalten",
+      "levels": [
+        "B1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-0684",
+          "term": "beibehalten",
+          "gloss": "ინარჩუნებს"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0739",
+          "term": "das Beibehalten",
+          "gloss": "შენარჩუნება"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "beliebt",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0011",
+          "term": "beliebt",
+          "gloss": "პოპულარული"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0184",
+          "term": "beliebt",
+          "gloss": "პოპულარული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "bereit",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0013",
+          "term": "bereit",
+          "gloss": "მზად"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0193",
+          "term": "bereit",
+          "gloss": "მზად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "beschäftigt",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0014",
+          "term": "beschäftigt",
+          "gloss": "დაკავებული"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0204",
+          "term": "beschäftigt",
+          "gloss": "დაკავებული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "bestimmt",
+      "levels": [
+        "A1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0009",
+          "term": "bestimmt",
+          "gloss": "აუცილებლად"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1332",
+          "term": "bestimmt",
+          "gloss": "განსაზღვრული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "bisher",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0240",
+          "term": "bisher",
+          "gloss": "აქამდე"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1112",
+          "term": "bisher",
+          "gloss": "აქამდე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "bloss",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0011",
+          "term": "bloß",
+          "gloss": "მხოლოდ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0244",
+          "term": "bloß",
+          "gloss": "მხოლოდ, უბრალოდ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "dadurch",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0274",
+          "term": "dadurch",
+          "gloss": "ამის შედეგად"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1323",
+          "term": "dadurch",
+          "gloss": "ამის შედეგად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "dagegen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0275",
+          "term": "dagegen",
+          "gloss": "ამის საწინააღმდეგოდ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1115",
+          "term": "dagegen",
+          "gloss": "ამის წინააღმდეგ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "daher",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0276",
+          "term": "daher",
+          "gloss": "ამიტომ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1325",
+          "term": "daher",
+          "gloss": "ამიტომ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "damals",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0277",
+          "term": "damals",
+          "gloss": "იმ დროს"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1116",
+          "term": "damals",
+          "gloss": "მაშინ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "damit",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0278",
+          "term": "damit",
+          "gloss": "იმისთვის, რომ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1326",
+          "term": "damit",
+          "gloss": "ამით"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "darum",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0018",
+          "term": "darum",
+          "gloss": "ამიტომ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0281",
+          "term": "darum",
+          "gloss": "ამიტომ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "deswegen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0289",
+          "term": "deswegen",
+          "gloss": "ამის გამო"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1124",
+          "term": "deswegen",
+          "gloss": "ამის გამო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "direkt",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0021",
+          "term": "direkt",
+          "gloss": "პირდაპირ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0298",
+          "term": "direkt",
+          "gloss": "პირდაპირი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "doppelt",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0028",
+          "term": "doppelt",
+          "gloss": "ორმაგი"
+        },
+        {
+          "level": "A1",
+          "id": "de-num-0008",
+          "term": "doppelt",
+          "gloss": "ორმაგად"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0302",
+          "term": "doppelt",
+          "gloss": "ორმაგი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "dringend",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0305",
+          "term": "dringend",
+          "gloss": "გადაუდებელი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0958",
+          "term": "dringend",
+          "gloss": "გადაუდებელი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ebenfalls",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0312",
+          "term": "ebenfalls",
+          "gloss": "ასევე"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1127",
+          "term": "ebenfalls",
+          "gloss": "ასევე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "eigentlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0316",
+          "term": "eigentlich",
+          "gloss": "სინამდვილეში"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1129",
+          "term": "eigentlich",
+          "gloss": "სინამდვილეში"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "einerseits",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0318",
+          "term": "einerseits",
+          "gloss": "ერთი მხრივ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1130",
+          "term": "einerseits",
+          "gloss": "ერთი მხრივ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "einverstanden",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0343",
+          "term": "einverstanden",
+          "gloss": "თანახმა"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0971",
+          "term": "einverstanden",
+          "gloss": "თანახმა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "empfinden",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-0820",
+          "term": "empfinden",
+          "gloss": "განცდა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0761",
+          "term": "das Empfinden",
+          "gloss": "შეგრძნება"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entgegen",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1134",
+          "term": "entgegen",
+          "gloss": "საწინააღმდეგოდ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1342",
+          "term": "entgegen",
+          "gloss": "საპირისპიროდ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entgegenkommen",
+      "levels": [
+        "B1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-0737",
+          "term": "entgegenkommen",
+          "gloss": "დათმობაზე მიდის"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0762",
+          "term": "das Entgegenkommen",
+          "gloss": "დათმობაზე წასვლა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entgegennehmen",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-0825",
+          "term": "entgegennehmen",
+          "gloss": "მიღება"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0763",
+          "term": "das Entgegennehmen",
+          "gloss": "მიღება"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entgegenwirken",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-0826",
+          "term": "entgegenwirken",
+          "gloss": "წინააღმდეგობის გაწევა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0764",
+          "term": "das Entgegenwirken",
+          "gloss": "წინააღმდეგმოქმედება"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entlang",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0366",
+          "term": "entlang",
+          "gloss": "გასწვრივ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1343",
+          "term": "entlang",
+          "gloss": "გასწვრივ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "entweder ... oder",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0376",
+          "term": "entweder ... oder",
+          "gloss": "ან ... ან"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1210",
+          "term": "entweder ... oder",
+          "gloss": "ან ... ან"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "erleben",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0394",
+          "term": "erleben",
+          "gloss": "განცდა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-0770",
+          "term": "das Erleben",
+          "gloss": "განცდა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "falls",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0427",
+          "term": "falls",
+          "gloss": "იმ შემთხვევაში, თუ"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1675",
+          "term": "falls",
+          "gloss": "იმ შემთხვევაში, თუ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "fast",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0039",
+          "term": "fast",
+          "gloss": "თითქმის"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0430",
+          "term": "fast",
+          "gloss": "თითქმის"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "fleissig",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0049",
+          "term": "fleißig",
+          "gloss": "შრომისმოყვარე"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0449",
+          "term": "fleißig",
+          "gloss": "შრომისმოყვარე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "freiwillig",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0466",
+          "term": "freiwillig",
+          "gloss": "ნებაყოფლობით"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0988",
+          "term": "freiwillig",
+          "gloss": "ნებაყოფლობითი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "frisch",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0053",
+          "term": "frisch",
+          "gloss": "ახალი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0475",
+          "term": "frisch",
+          "gloss": "ახალი, ახალი მომზადებული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "früher",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0041",
+          "term": "früher",
+          "gloss": "ადრე"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0478",
+          "term": "früher",
+          "gloss": "ადრე, წინათ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ganz",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0056",
+          "term": "ganz",
+          "gloss": "მთელი"
+        },
+        {
+          "level": "A1",
+          "id": "de-adv-0042",
+          "term": "ganz",
+          "gloss": "სრულიად"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0494",
+          "term": "ganz",
+          "gloss": "მთლიანი, სრულიად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "gegenüber",
+      "levels": [
+        "A1",
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0044",
+          "term": "gegenüber",
+          "gloss": "მოპირდაპირედ"
+        },
+        {
+          "level": "A1",
+          "id": "de-prep-0016",
+          "term": "gegenüber",
+          "gloss": "მოპირდაპირედ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0514",
+          "term": "gegenüber",
+          "gloss": "მოპირდაპირედ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-0577",
+          "term": "das Gegenüber",
+          "gloss": "მოპირდაპირე მხარე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "gemütlich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0064",
+          "term": "gemütlich",
+          "gloss": "მყუდრო"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0525",
+          "term": "gemütlich",
+          "gloss": "მყუდრო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "genauso",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0527",
+          "term": "genauso",
+          "gloss": "ზუსტად ისევე"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1137",
+          "term": "genauso",
+          "gloss": "ზუსტად ასე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "geradeaus",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0048",
+          "term": "geradeaus",
+          "gloss": "პირდაპირ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0532",
+          "term": "geradeaus",
+          "gloss": "პირდაპირ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "gewöhnlich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0052",
+          "term": "gewöhnlich",
+          "gloss": "ჩვეულებრივ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0557",
+          "term": "gewöhnlich",
+          "gloss": "ჩვეულებრივი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "gleichzeitig",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0559",
+          "term": "gleichzeitig",
+          "gloss": "ერთდროულად"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1006",
+          "term": "gleichzeitig",
+          "gloss": "ერთდროული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "glücklich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0074",
+          "term": "glücklich",
+          "gloss": "ბედნიერი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0560",
+          "term": "glücklich",
+          "gloss": "ბედნიერი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "grad",
+      "levels": [
+        "A1",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-n-0356",
+          "term": "der Grad",
+          "gloss": "გრადუსი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1140",
+          "term": "grad",
+          "gloss": "სწორედ ახლა (სასაუბრო)"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "grundsätzlich",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1007",
+          "term": "grundsätzlich",
+          "gloss": "პრინციპული"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1350",
+          "term": "grundsätzlich",
+          "gloss": "პრინციპულად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "hinlänglich",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "instances": [
+        {
+          "level": "C1",
+          "id": "de-c1-1418",
+          "term": "hinlänglich",
+          "gloss": "საკმარისი"
+        },
+        {
+          "level": "C2",
+          "id": "de-c2-0707",
+          "term": "hinlänglich",
+          "gloss": "საკმარისად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "hinsichtlich",
+      "levels": [
+        "B1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1144",
+          "term": "hinsichtlich",
+          "gloss": "რაც შეეხება"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1697",
+          "term": "hinsichtlich",
+          "gloss": "შესახებ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "hoffentlich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0064",
+          "term": "hoffentlich",
+          "gloss": "იმედია"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0612",
+          "term": "hoffentlich",
+          "gloss": "იმედია"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "in der regel",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1204",
+          "term": "in der Regel",
+          "gloss": "როგორც წესი"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1353",
+          "term": "in der Regel",
+          "gloss": "როგორც წესი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "insgesamt",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0635",
+          "term": "insgesamt",
+          "gloss": "სულ, ჯამში"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1357",
+          "term": "insgesamt",
+          "gloss": "საერთო ჯამში"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "je ... desto",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0654",
+          "term": "je ... desto",
+          "gloss": "რაც უფრო ... მით უფრო"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1211",
+          "term": "je ... desto",
+          "gloss": "რაც უფრო ... მით უფრო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "jedenfalls",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0655",
+          "term": "jedenfalls",
+          "gloss": "ყოველ შემთხვევაში"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1148",
+          "term": "jedenfalls",
+          "gloss": "ყოველ შემთხვევაში"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "kaum",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0071",
+          "term": "kaum",
+          "gloss": "ძლივს"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0666",
+          "term": "kaum",
+          "gloss": "ძლივს, თითქმის არა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "kompliziert",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0100",
+          "term": "kompliziert",
+          "gloss": "რთული"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0686",
+          "term": "kompliziert",
+          "gloss": "რთული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "kraft",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0697",
+          "term": "die Kraft",
+          "gloss": "ძალა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1700",
+          "term": "kraft",
+          "gloss": "ძალით"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "kühl",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0104",
+          "term": "kühl",
+          "gloss": "გრილი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0714",
+          "term": "kühl",
+          "gloss": "გრილი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "laut",
+      "levels": [
+        "A1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0109",
+          "term": "laut",
+          "gloss": "ხმამაღალი"
+        },
+        {
+          "level": "A1",
+          "id": "de-adv-0073",
+          "term": "laut",
+          "gloss": "ხმამაღლა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1701",
+          "term": "laut",
+          "gloss": "თანახმად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "lebendig",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0110",
+          "term": "lebendig",
+          "gloss": "ცოცხალი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0727",
+          "term": "lebendig",
+          "gloss": "ცოცხალი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "lieber",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0076",
+          "term": "lieber",
+          "gloss": "უმჯობესად, უფრო სიამოვნებით"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0737",
+          "term": "lieber",
+          "gloss": "უკეთესად, უფრო დიდი სურვილით"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "mehrere",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-det-0028",
+          "term": "mehrere",
+          "gloss": "რამდენიმე"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0762",
+          "term": "mehrere",
+          "gloss": "რამდენიმე"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "mittlerweile",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0793",
+          "term": "mittlerweile",
+          "gloss": "ამ დროისთვის"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1155",
+          "term": "mittlerweile",
+          "gloss": "ამ დროისთვის"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nach wie vor",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1268",
+          "term": "nach wie vor",
+          "gloss": "კვლავაც"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1369",
+          "term": "nach wie vor",
+          "gloss": "კვლავაც"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nachdenken",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0813",
+          "term": "nachdenken",
+          "gloss": "დაფიქრება"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0542",
+          "term": "das Nachdenken",
+          "gloss": "ფიქრი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nass",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0125",
+          "term": "nass",
+          "gloss": "სველი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0821",
+          "term": "nass",
+          "gloss": "სველი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nebenbei",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0823",
+          "term": "nebenbei",
+          "gloss": "ამასთან ერთად"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1156",
+          "term": "nebenbei",
+          "gloss": "სხვათა შორის"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "normalerweise",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0096",
+          "term": "normalerweise",
+          "gloss": "ჩვეულებრივ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0834",
+          "term": "normalerweise",
+          "gloss": "ჩვეულებრივ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nämlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0841",
+          "term": "nämlich",
+          "gloss": "კერძოდ, საქმე ის არის, რომ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1157",
+          "term": "nämlich",
+          "gloss": "კერძოდ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "nützlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0842",
+          "term": "nützlich",
+          "gloss": "სასარგებლო"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1031",
+          "term": "nützlich",
+          "gloss": "სასარგებლო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ob",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-conj-0009",
+          "term": "ob",
+          "gloss": "თუ არა, ირიბ კითხვაში"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0843",
+          "term": "ob",
+          "gloss": "თუ, ხომ არ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "offenkundig",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-1374",
+          "term": "offenkundig",
+          "gloss": "აშკარად"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1468",
+          "term": "offenkundig",
+          "gloss": "აშკარა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "offensichtlich",
+      "levels": [
+        "B1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1033",
+          "term": "offensichtlich",
+          "gloss": "აშკარა"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1645",
+          "term": "offensichtlich",
+          "gloss": "ცხადია"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "prinzipiell",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B2",
+          "id": "de-b2-1377",
+          "term": "prinzipiell",
+          "gloss": "პრინციპულად"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1472",
+          "term": "prinzipiell",
+          "gloss": "პრინციპული"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "reich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0144",
+          "term": "reich",
+          "gloss": "მდიდარი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0908",
+          "term": "reich",
+          "gloss": "მდიდარი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "schaden",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0936",
+          "term": "der Schaden",
+          "gloss": "ზიანი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0815",
+          "term": "schaden",
+          "gloss": "აზიანებს"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "schliesslich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0950",
+          "term": "schließlich",
+          "gloss": "საბოლოოდ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1164",
+          "term": "schließlich",
+          "gloss": "ბოლოს და ბოლოს"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "schreiben",
+      "levels": [
+        "A1",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-v-0219",
+          "term": "schreiben",
+          "gloss": "წერა"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0562",
+          "term": "das Schreiben",
+          "gloss": "წერილი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "selber",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-pro-0052",
+          "term": "selber",
+          "gloss": "თვითონ"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-0980",
+          "term": "selber",
+          "gloss": "თვითონ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "selbst",
+      "levels": [
+        "A1",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-pro-0053",
+          "term": "selbst",
+          "gloss": "თვითონ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1165",
+          "term": "selbst",
+          "gloss": "თვითონ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "selbstverständlich",
+      "levels": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0982",
+          "term": "selbstverständlich",
+          "gloss": "თავისთავად ცხადი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1048",
+          "term": "selbstverständlich",
+          "gloss": "თავისთავად ცხადი"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1382",
+          "term": "selbstverständlich",
+          "gloss": "რა თქმა უნდა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "sobald",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0994",
+          "term": "sobald",
+          "gloss": "როგორც კი"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1680",
+          "term": "sobald",
+          "gloss": "როგორც კი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "solange",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-0995",
+          "term": "solange",
+          "gloss": "სანამ, მანამ, სანამ"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1682",
+          "term": "solange",
+          "gloss": "მანამდე, სანამ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "sorgfältig",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1000",
+          "term": "sorgfältig",
+          "gloss": "გულდასმით"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1052",
+          "term": "sorgfältig",
+          "gloss": "გულდასმითი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "soweit",
+      "levels": [
+        "B1",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1170",
+          "term": "soweit",
+          "gloss": "რამდენადაც"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1683",
+          "term": "soweit",
+          "gloss": "რამდენადაც"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "sowieso",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1003",
+          "term": "sowieso",
+          "gloss": "მაინც"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1171",
+          "term": "sowieso",
+          "gloss": "ისედაც"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "streng",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1038",
+          "term": "streng",
+          "gloss": "მკაცრი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1057",
+          "term": "streng",
+          "gloss": "მკაცრი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ständig",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1046",
+          "term": "ständig",
+          "gloss": "მუდმივად"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1055",
+          "term": "ständig",
+          "gloss": "მუდმივი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "tatsächlich",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1056",
+          "term": "tatsächlich",
+          "gloss": "სინამდვილეში"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1250",
+          "term": "tatsächlich",
+          "gloss": "ფაქტობრივი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "teilweise",
+      "levels": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1064",
+          "term": "teilweise",
+          "gloss": "ნაწილობრივ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1174",
+          "term": "teilweise",
+          "gloss": "ნაწილობრივ"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1251",
+          "term": "teilweise",
+          "gloss": "ნაწილობრივი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "unmöglich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0187",
+          "term": "unmöglich",
+          "gloss": "შეუძლებელი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1110",
+          "term": "unmöglich",
+          "gloss": "შეუძლებელი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "unter anderem",
+      "levels": [
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1112",
+          "term": "unter anderem",
+          "gloss": "მათ შორის"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1206",
+          "term": "unter anderem",
+          "gloss": "მათ შორის"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1394",
+          "term": "unter anderem",
+          "gloss": "სხვა საკითხებთან ერთად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "unzufrieden",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0190",
+          "term": "unzufrieden",
+          "gloss": "უკმაყოფილო"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1128",
+          "term": "unzufrieden",
+          "gloss": "უკმაყოფილო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "verantwortlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1136",
+          "term": "verantwortlich",
+          "gloss": "პასუხისმგებელი"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1078",
+          "term": "verantwortlich",
+          "gloss": "პასუხისმგებელი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vergeblich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1146",
+          "term": "vergeblich",
+          "gloss": "უშედეგოდ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1180",
+          "term": "vergeblich",
+          "gloss": "ამაოდ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "verhältnismässig",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1080",
+          "term": "verhältnismäßig",
+          "gloss": "პროპორციული"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1397",
+          "term": "verhältnismäßig",
+          "gloss": "შედარებით"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "verschieden",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0194",
+          "term": "verschieden",
+          "gloss": "სხვადასხვა"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1176",
+          "term": "verschieden",
+          "gloss": "სხვადასხვა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "versprechen",
+      "levels": [
+        "A1",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-v-0291",
+          "term": "versprechen",
+          "gloss": "დაპირება"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0594",
+          "term": "das Versprechen",
+          "gloss": "დაპირება"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "verständlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1183",
+          "term": "verständlich",
+          "gloss": "გასაგები"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1084",
+          "term": "verständlich",
+          "gloss": "გასაგები"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vertrauen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1189",
+          "term": "vertrauen",
+          "gloss": "ნდობა"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0596",
+          "term": "das Vertrauen",
+          "gloss": "ნდობა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vielmehr",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1194",
+          "term": "vielmehr",
+          "gloss": "უფრო მეტად"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1399",
+          "term": "vielmehr",
+          "gloss": "უფრო სწორად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vor allem",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-1183",
+          "term": "vor allem",
+          "gloss": "უპირველეს ყოვლისა"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1475",
+          "term": "vor allem",
+          "gloss": "უპირველეს ყოვლისა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "voraussichtlich",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1199",
+          "term": "voraussichtlich",
+          "gloss": "სავარაუდოდ"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1091",
+          "term": "voraussichtlich",
+          "gloss": "სავარაუდო"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vorgehen",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "B1",
+          "id": "de-b1-0895",
+          "term": "vorgehen",
+          "gloss": "მოქმედებს"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-0656",
+          "term": "das Vorgehen",
+          "gloss": "მოქმედების მეთოდი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vorhaben",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1200",
+          "term": "vorhaben",
+          "gloss": "გეგმაში ქონა"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-0600",
+          "term": "das Vorhaben",
+          "gloss": "გეგმა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "vorläufig",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1203",
+          "term": "vorläufig",
+          "gloss": "დროებით"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1090",
+          "term": "vorläufig",
+          "gloss": "დროებითი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "weder ... noch",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1225",
+          "term": "weder ... noch",
+          "gloss": "არც ... არც"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1209",
+          "term": "weder ... noch",
+          "gloss": "არც ... და არც"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "wenigstens",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1235",
+          "term": "wenigstens",
+          "gloss": "მაინც, სულ მცირე"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1187",
+          "term": "wenigstens",
+          "gloss": "მაინც"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "wirklich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0136",
+          "term": "wirklich",
+          "gloss": "ნამდვილად"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1244",
+          "term": "wirklich",
+          "gloss": "ნამდვილად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "während",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1258",
+          "term": "während",
+          "gloss": "განმავლობაში"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1687",
+          "term": "während",
+          "gloss": "მაშინ როცა"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "währenddessen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1259",
+          "term": "währenddessen",
+          "gloss": "ამასობაში"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1186",
+          "term": "währenddessen",
+          "gloss": "ამ დროს"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "zugunsten",
+      "levels": [
+        "A2",
+        "C1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1284",
+          "term": "zugunsten",
+          "gloss": "სასარგებლოდ"
+        },
+        {
+          "level": "C1",
+          "id": "de-c1-1707",
+          "term": "zugunsten",
+          "gloss": "სასარგებლოდ"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "zuletzt",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0140",
+          "term": "zuletzt",
+          "gloss": "ბოლოს"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1289",
+          "term": "zuletzt",
+          "gloss": "ბოლოს"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "zunächst",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1294",
+          "term": "zunächst",
+          "gloss": "თავდაპირველად"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1190",
+          "term": "zunächst",
+          "gloss": "თავდაპირველად"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "zwar",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1316",
+          "term": "zwar",
+          "gloss": "მართალია, თუმცა"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1410",
+          "term": "zwar",
+          "gloss": "მართალია"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ähnlich",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adj-0001",
+          "term": "ähnlich",
+          "gloss": "მსგავსი"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1319",
+          "term": "ähnlich",
+          "gloss": "მსგავსი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "ärgerlich",
+      "levels": [
+        "A2",
+        "B2"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1322",
+          "term": "ärgerlich",
+          "gloss": "გამაღიზიანებელი"
+        },
+        {
+          "level": "B2",
+          "id": "de-b2-1078",
+          "term": "ärgerlich",
+          "gloss": "გამაღიზიანებელი"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "überall",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "instances": [
+        {
+          "level": "A1",
+          "id": "de-adv-0120",
+          "term": "überall",
+          "gloss": "ყველგან"
+        },
+        {
+          "level": "A2",
+          "id": "de-a2-1327",
+          "term": "überall",
+          "gloss": "ყველგან"
+        }
+      ]
+    },
+    {
+      "normalizedLemma": "übrigens",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "instances": [
+        {
+          "level": "A2",
+          "id": "de-a2-1338",
+          "term": "übrigens",
+          "gloss": "სხვათა შორის"
+        },
+        {
+          "level": "B1",
+          "id": "de-b1-1178",
+          "term": "übrigens",
+          "gloss": "სხვათა შორის"
+        }
+      ]
+    }
+  ],
+  "phoneticDisclaimer": "Legacy IPA largely machine-derived (eSpeak); /ɾ/ is an eSpeak transcription choice, not by itself proof of a wrong German word. No mass IPA overwrite was performed. Georgian transliteration is an approximation, not certified pronunciation."
+}

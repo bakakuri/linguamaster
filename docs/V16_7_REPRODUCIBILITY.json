@@ -1,0 +1,17 @@
+{
+  "baseZip": "LinguaOS_V16_6_GERMAN_EDITORIAL.zip",
+  "generatedVersion": "16.7",
+  "byteIdentical": true,
+  "filesCompared": 9,
+  "sha256": {
+    "data/german/B1.json": "5736e052e1e78346e0da530a5ae2ba9c1cdf0c01a0bd383d768dab0bfe1d0e8a",
+    "data/german/B2.json": "fbd50b41298c7ca219c754d4b07167fd210c495d32325dae2814f72f4448c105",
+    "data/german/C1.json": "7d9e03b737487cf168d0e6ed666a4134501c059d85ac2a6e723e28ad605aed2d",
+    "data/german/manifest.json": "f4384c3530395e35b5f3d02fb7d88708322478bfdc6edd3c01a7ead42848ef86",
+    "data/german/linguistic-edits-v16-7.json": "abd4ac20eeb2926c4251cb3ef3208cecca77de6ff01877b15523555d281d4700",
+    "docs/V16_7_AUDIT_SUMMARY.json": "1c22313bc02902b1b7b40170b5ee9cf554095f6f00aeca481588acf698ff33af",
+    "docs/V16_7_REMAINING_TEMPLATES.csv": "47ea8f6d122a3c9297762e2d1f84a4c6e7c8cec6d4a4c4a4a2586ec7c3af10a8",
+    "docs/V16_7_PRONUNCIATION_GAPS.csv": "944036ae80e13cbfac6357609c45835e600ebcd622ee6c0ee70a6bcaede66912",
+    "docs/V16_7_IPA_VARIANT_QUEUE.csv": "7d3b16776ed69630e542df58477d7e8b33de1382016b3aca3bd875c4a3ff5cca"
+  }
+}

@@ -8,6 +8,7 @@ import {renderExercises} from './exercises.js';
 import {renderVocabulary} from './vocabulary.js';
 import {renderAchievements} from './achievements.js';
 import {renderProgress} from './progress.js';
+import {renderAdmin} from './admin-v171.js';
 import {internalBanner} from './internal-banner.js';
 import {renderLessons} from './lessons.js';
 import {features,languages,img,escapeHTML} from '../core/data.js';
@@ -22,6 +23,7 @@ export function renderModule(id,flip=false,quizAnswer='',opts={}){
  if(id==='games')return `<div class="internal-page exercise-page">${internalBanner('games',opts)}${renderExercises()}</div>`;
  if(id==='trophy')return `<div class="internal-page achievements-page">${internalBanner('trophy',opts)}${renderAchievements()}</div>`;
  if(id==='progress')return `<div class="internal-page progress-page">${internalBanner('progress',opts)}${renderProgress()}</div>`;
+ if(id==='admin')return renderAdmin();
  const newPages={listen:renderListening,speak:renderSpeaking,quiz:renderQuizCenter,grammar:renderGrammarCenter,settings:renderSettingsCenter};
  if(newPages[id])return `<div class="internal-page study-shell">${internalBanner(id,opts)}${newPages[id]()}</div>`;
  const f=features.find(x=>x.id===id)||features[0],l=lang();

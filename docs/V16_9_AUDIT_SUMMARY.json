@@ -1,0 +1,25 @@
+{
+  "release": "16.9",
+  "source_archive": "LinguaOS_V16_8_GERMAN_FULL_EDITORIAL.zip",
+  "type": "functional-audit-and-targeted-fixes",
+  "content_preserved": {
+    "vocabulary_ids": 6938,
+    "lesson_mappings": 467,
+    "curriculum_modules": 27,
+    "dictionary_json_unchanged": true,
+    "sql_edge_unchanged": true
+  },
+  "changed_existing_code": [
+    "js/app.js",
+    "js/core/store.js",
+    "js/pages/vocabulary.js",
+    "js/pages/exercises.js",
+    "sw.js"
+  ],
+  "automated_functional_scenarios": 7,
+  "local_http_urls_checked": 107,
+  "browser_chromium_e2e": "blocked_by_administrator",
+  "live_supabase_android_vercel": "not_tested",
+  "legacy_v16_7_tests": "version_pinned_and_not_applicable_to_v16_8_dictionary",
+  "quality_scope": "functional_only; no language-content edits"
+}

@@ -4,6 +4,7 @@ import {initializeSupabase,remoteUser,remoteProfile,registerSupabase,loginSupaba
  logoutSupabase,fetchLessonProgress,completeLessonRemote,saveProfile} from './supabase.js';
 import {syncProgress,clearProgressSnapshot} from './progress-sync.js';
 import {lessonCount} from '../data/curriculum-totals.js';
+import {loadAdminRole,resetAdmin} from './admin-api-v171.js';
 import {restoreLearningMistakes,clearLearningMistakes} from './learning-mistakes.js';
 let targetLanguage='de';
 let lessonProgress=0;
@@ -12,7 +13,7 @@ export async function initStore(){
  await initializeSupabase();
  if(currentUser()){
   targetLanguage=remoteProfile()?.target_language||'de';
-  await Promise.all([reloadProgress(),syncProgress(targetLanguage),restoreLearningMistakes(targetLanguage)]).catch(e=>console.warn('Progress sync:',e.message));
+  await Promise.all([reloadProgress(),syncProgress(targetLanguage),restoreLearningMistakes(targetLanguage),loadAdminRole()]).catch(e=>console.warn('Progress sync:',e.message));
  }
  return currentUser();
 }
@@ -20,14 +21,14 @@ export const registerUser=registerSupabase;
 export const loginUser=async(email,password)=>{
  const value=await loginSupabase(email,password);
  targetLanguage=remoteProfile()?.target_language||'de';
- await Promise.all([reloadProgress(),syncProgress(targetLanguage),restoreLearningMistakes(targetLanguage)]).catch(e=>console.warn('Progress sync:',e.message));
+ await Promise.all([reloadProgress(),syncProgress(targetLanguage),restoreLearningMistakes(targetLanguage),loadAdminRole()]).catch(e=>console.warn('Progress sync:',e.message));
  return value;
 };
 export function currentUser(){
  const u=remoteUser();if(!u)return null;
  return {id:u.id,name:u.user_metadata?.display_name||u.email?.split('@')[0]||'მოსწავლე',email:u.email};
 }
-export async function logout(){await logoutSupabase();lessonProgress=0;completedByLevel=new Map();targetLanguage='de';clearProgressSnapshot();clearLearningMistakes();}
+export async function logout(){await logoutSupabase();resetAdmin();lessonProgress=0;completedByLevel=new Map();targetLanguage='de';clearProgressSnapshot();clearLearningMistakes();}
 export function selectedLanguage(){return targetLanguage}
 export function setLanguage(code){
  if(!['de','en','es','fr','it'].includes(code))return;
@@ -60,11 +61,14 @@ export async function reloadProgress(){
 export async function markLessonComplete(level,lessonNumber){
  const owner=currentUser()?.id;
  if(!owner)throw Error('ანგარიშში შესვლა აუცილებელია');
- await completeLessonRemote(targetLanguage,level,lessonNumber);
+ // Pin the language before the asynchronous write. A language switch must never
+ // make a completion from the previous course appear in the new course.
+ const language=targetLanguage;
+ await completeLessonRemote(language,level,lessonNumber);
  // A committed or locally queued completion must be immediately visible.
  // The subsequent remote snapshot may lag while the offline outbox is flushing.
  try{await reloadProgress()}catch(e){console.warn('Lesson progress refresh:',e.message)}
- if(currentUser()?.id!==owner)return lessonProgress;
+ if(currentUser()?.id!==owner||targetLanguage!==language)return lessonProgress;
  if(!completedByLevel.has(level))completedByLevel.set(level,new Set());
  completedByLevel.get(level).add(String(lessonNumber));
  lessonProgress=Math.min(100,Math.round(levelCompletedCount('A1')/lessonCount('A1')*100));

@@ -2,6 +2,10 @@
 import {achievementSnapshot} from './achievements.js';
 import {progressSnapshot,overallProgress,levelProgress,progressStreak} from '../core/progress-sync.js';
 import {totalLessonCount} from '../data/curriculum-totals.js';
+import {attemptHistory} from '../core/learning-mistakes.js';
+import {selectedLanguage} from '../core/store.js';
+import {gameSnapshot} from '../core/gamification-v171.js';
+import {remoteUser} from '../core/supabase.js';
 
 const pgIcon=name=>`<img src="assets/achievements/${name}.png" alt="" loading="lazy">`;
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -32,8 +36,30 @@ function weeklyBars(){
  const daily=periodCounts(7),max=Math.max(1,...daily.map(d=>d.count));
  return `<div class="pg-week-bars" role="img" aria-label="ბოლო შვიდი დღის რეალური აქტივობა">${daily.map((d,i)=>`<div class="pg-week-day"><div class="pg-week-track"><div class="pg-week-fill" style="--pg-bar:${Math.round(d.count/max*100)}%"></div></div><small>${week[(new Date(d.date+'T12:00:00Z').getUTCDay()+6)%7]}</small><strong>${d.count}</strong></div>`).join('')}</div>`;
 }
+function mistakeAnalytics(){
+ const attempts=selectedLanguage()==='de'?attemptHistory('de'):[];
+ const total=attempts.length,wrong=attempts.filter(x=>!x.is_correct),correct=total-wrong.length;
+ const accuracy=total?Math.round(correct/total*100):0;
+ const byLevel=['A1','A2','B1','B2','C1','C2'].map(level=>{
+  const rows=attempts.filter(x=>x.level===level),wins=rows.filter(x=>x.is_correct).length;
+  return {level,total:rows.length,accuracy:rows.length?Math.round(wins/rows.length*100):0};
+ });
+ const byKind=['vocabulary','grammar'].map(kind=>{
+  const rows=attempts.filter(x=>x.item_kind===kind);
+  return {kind,label:kind==='vocabulary'?'ლექსიკა':'გრამატიკა',count:rows.length,wrong:rows.filter(x=>!x.is_correct).length};
+ });
+ const recent=wrong.slice(0,30);
+ return `<section class="pg-panel v171-accuracy" aria-label="სასწავლო მცდელობების ანალიტიკა">
+  <h2>🎯 პასუხების სიზუსტე და შეცდომების ისტორია</h2>
+  <div class="v171-summary-stats"><strong>${accuracy}% <small>სიზუსტე</small></strong><strong>${total} <small>სულ შეფასებული პასუხი</small></strong><strong>${wrong.length} <small>არასწორი</small></strong></div>
+  <p class="v171-note">დათვლილია მხოლოდ სერვერში შენახული/სინქრონიზაციის რიგში მყოფი გაკვეთილის ლექსიკისა და გრამატიკის მცდელობები, არა ყველა ქვიზი. აქტივობა ანგარიშის მიხედვით იზოლირებულია.</p>
+  <div class="v171-accuracy-bars">${byLevel.map(row=>`<div class="v171-accuracy-row"><span>${row.level}</span><div class="v171-track" role="progressbar" aria-label="${row.level} სიზუსტე" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${row.accuracy}"><i style="width:${row.accuracy}%"></i></div><strong>${row.total?row.accuracy+'%':'—'}</strong><small>${row.total} პასუხი</small></div>`).join('')}</div>
+  <div class="v171-error-types">${byKind.map(x=>`<span>${x.label}: <strong>${x.wrong}</strong> შეცდომა / ${x.count} პასუხი</span>`).join('')}</div>
+  <details><summary>ბოლო ${recent.length} შეცდომის ნახვა</summary>${recent.length?`<div class="v171-error-history">${recent.map(x=>`<div><b>${escape(x.level)} · ${escape(x.item_kind==='grammar'?'გრამატიკა':'ლექსიკა')}</b><span>${escape(x.item_key)}</span><small>${escape(String(x.occurred_at).slice(0,16).replace('T',' '))} UTC</small></div>`).join('')}</div>`:'<p>შეცდომების ისტორია ჯერ არ არის.</p>'}</details>
+ </section>`;
+}
 export function renderProgress(){
- const s=summary(),p=s.overall,r=lastRange,remote=progressSnapshot();
+ const s=summary(),p=s.overall,r=lastRange,remote=progressSnapshot(),game=gameSnapshot(remoteUser()?.id,selectedLanguage());
  return `<section class="progress-dashboard" aria-label="რეალური სწავლის პროგრესის პანელი">
  <section class="pg-panel pg-overview" aria-labelledby="pg-overview-heading">
   <div class="pg-panel-header"><h2 id="pg-overview-heading">${pgIcon('chart')} შენი პროგრესი</h2><label class="pg-select-wrap"><span class="sr-only">დროის პერიოდი</span><span aria-hidden="true">▦</span><select id="pg-period" aria-label="პროგრესის პერიოდი"><option value="7" ${r==='7'?'selected':''}>ბოლო 7 დღე</option><option value="30" ${r==='30'?'selected':''}>ბოლო 30 დღე</option><option value="90" ${r==='90'?'selected':''}>ბოლო 90 დღე</option></select></label></div>
@@ -47,6 +73,8 @@ export function renderProgress(){
  <section class="pg-panel pg-trend-panel" aria-labelledby="pg-trend-heading"><h2 id="pg-trend-heading">${pgIcon('chart')} პროგრესის დინამიკა</h2><div class="pg-trend-area"><canvas id="pg-trend-canvas" role="img" aria-label="აქტივობის დაგროვება შერჩეულ პერიოდში"></canvas><div class="pg-trend-tooltip" aria-hidden="true">0%</div></div><p class="pg-demolabel" id="pg-trend-description">შერჩეული პერიოდის რეალური სასწავლო აქტივობა (UTC დღეები), არა CEFR დონის შეფასება.</p></section>
  <div class="pg-dual-grid"><section class="pg-panel pg-levels" aria-labelledby="pg-levels-heading"><h2 id="pg-levels-heading">${pgIcon('practice-target')} დონეების პროგრესი</h2>${levels.map(([level,color])=>levelRow(level,color,levelProgress(level,remote))).join('')}<small class="pg-mini-note">პროგრესი გამოითვლება ყველა რეალური გაკვეთილიდან (სულ ${totalLessonCount}).</small></section>
  <section class="pg-panel pg-activity" aria-labelledby="pg-activity-heading"><h2 id="pg-activity-heading">${pgIcon('gym-badge')} სავარჯიშოების აქტივობა</h2>${activityChart(s)}<small class="pg-mini-note">განაწილება დათვლილია Supabase-ში შენახული დასრულებული ვარჯიშებიდან.</small></section></div>
+ <section class="pg-panel v171-progress-xp"><h2>⭐ XP და ყოველდღიური მისია</h2><div class="v171-xp-inline"><strong>დონე ${game.rank.level}</strong><span>${game.rank.xp} XP · შემდეგ დონემდე ${game.rank.to-game.rank.xp} XP</span></div><div class="v171-track"><i style="width:${game.rank.percent}%"></i></div><p>${game.earned}/${game.missions.length} მისია შესრულებულია დღეს (UTC) · 🔥 ${game.streak} დღე</p><button class="text-button" type="button" data-section="trophy">მისიების ნახვა →</button></section>
+ ${mistakeAnalytics()}
  <section class="pg-panel pg-week" aria-labelledby="pg-week-heading"><h2 id="pg-week-heading">${pgIcon('daily-calendar')} კვირის სტატისტიკა <small>(რეალური)</small></h2><div id="pg-week-bars">${weeklyBars()}</div><p class="pg-demolabel">სვეტებზე ნაჩვენებია თითო დღეში დაფიქსირებული მოქმედებების რაოდენობა (UTC).</p></section>
  ${!s.ready?'<p class="pg-demolabel" role="status">Supabase-ის პროგრესი იტვირთება…</p>':''}
  </section>`;
@@ -81,3 +109,11 @@ function renderPlots(root){const dashboard=root.querySelector('.progress-dashboa
 export function initProgressDashboard(root=document){if(root.querySelector('.progress-dashboard'))requestAnimationFrame(()=>renderPlots(root))}
 export function changeProgressRange(value,root=document){if(!['7','30','90'].includes(value))return;lastRange=value;initProgressDashboard(root)}
 window.addEventListener('resize',()=>initProgressDashboard(document),{passive:true});
+
+// Remote summary arrives asynchronously after initial page mount. Repaint only the active panel.
+function updateVisibleProgress(){
+ const container=document.querySelector('#dashboard-content');
+ if(container?.dataset.section!=='progress')return;
+ container.innerHTML=renderProgress();initProgressDashboard(container);
+}
+document.addEventListener('linguamaster-learning-mistake',updateVisibleProgress);

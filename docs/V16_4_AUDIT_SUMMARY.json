@@ -1,0 +1,83 @@
+{
+  "version": "16.4",
+  "basedOn": "16.3",
+  "totalWordRecords": 6938,
+  "totalLessons": 467,
+  "contextualExamplesEdited": 469,
+  "nounArticlesCorrected": 4,
+  "remainingRecognizedTemplates": 2407,
+  "missingWrittenSentencePhonetics": 4070,
+  "ipaVariantReviewCandidates": 2914,
+  "byLevel": {
+    "A1": {
+      "words": 2133,
+      "lessons": 143,
+      "recognizedTemplates": 0,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 1351,
+      "revisedExampleDraft": 136,
+      "articleCorrections": 2,
+      "ipaTapReviewCandidates": 781
+    },
+    "A2": {
+      "words": 691,
+      "lessons": 47,
+      "recognizedTemplates": 0,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 582,
+      "revisedExampleDraft": 18,
+      "articleCorrections": 0,
+      "ipaTapReviewCandidates": 197
+    },
+    "B1": {
+      "words": 1037,
+      "lessons": 70,
+      "recognizedTemplates": 600,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 106,
+      "revisedExampleDraft": 75,
+      "articleCorrections": 0,
+      "ipaTapReviewCandidates": 470
+    },
+    "B2": {
+      "words": 1087,
+      "lessons": 73,
+      "recognizedTemplates": 663,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 143,
+      "revisedExampleDraft": 89,
+      "articleCorrections": 1,
+      "ipaTapReviewCandidates": 535
+    },
+    "C1": {
+      "words": 1296,
+      "lessons": 87,
+      "recognizedTemplates": 895,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 1194,
+      "revisedExampleDraft": 74,
+      "articleCorrections": 1,
+      "ipaTapReviewCandidates": 672
+    },
+    "C2": {
+      "words": 694,
+      "lessons": 47,
+      "recognizedTemplates": 249,
+      "missingBilingualExample": 0,
+      "missingSentenceWrittenPronunciation": 694,
+      "revisedExampleDraft": 77,
+      "articleCorrections": 0,
+      "ipaTapReviewCandidates": 259
+    }
+  },
+  "reviewQueueRows": 5333,
+  "limitations": [
+    "Pattern matching only recognizes selected template formulations; zero matches does not imply that every sentence is natural or correct.",
+    "The manually written German/Georgian examples are editorial drafts, not independently verified by a qualified native-speaker editor.",
+    "Word IPA was not comprehensively revised; four corrected articles were substituted in the legacy approximations only.",
+    "The tapped-r symbol [ɾ] is a REVIEW HEURISTIC in the source IPA, not proof of a linguistic error; German regional realizations vary.",
+    "Missing sentence written pronunciation deliberately left blank, not created with an unreliable phonetic generator.",
+    "CEFR level source classification and lesson order preserved without official Goethe/CEFR certification.",
+    "Audio is browser/OS speech synthesis, not verified studio speech recordings."
+  ]
+}

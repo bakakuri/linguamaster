@@ -1,0 +1,48 @@
+{
+  "version": "16.2",
+  "scope": "A1/A2 targeted editorial QA. Counts are heuristic review flags, not verified linguistic mistakes.",
+  "totalWords": 6938,
+  "totalLessons": 467,
+  "edits": {
+    "contextualExamples": 310,
+    "ipaSelectedRecords": 31
+  },
+  "byLevel": {
+    "A1": {
+      "entries": 2133,
+      "v162_ipa_native_review_pending": 31,
+      "missing_sentence_text_transcription": 239,
+      "remaining_generic_example": 895,
+      "v162_editorial_native_review_pending": 185
+    },
+    "A2": {
+      "entries": 691,
+      "missing_sentence_text_transcription": 157,
+      "v162_editorial_native_review_pending": 125,
+      "remaining_generic_example": 420
+    },
+    "B1": {
+      "entries": 1037,
+      "missing_sentence_text_transcription": 31,
+      "remaining_generic_example": 675
+    },
+    "B2": {
+      "entries": 1087,
+      "missing_sentence_text_transcription": 54,
+      "remaining_generic_example": 752
+    },
+    "C1": {
+      "entries": 1296,
+      "missing_sentence_text_transcription": 1194,
+      "remaining_generic_example": 809
+    },
+    "C2": {
+      "entries": 694,
+      "missing_sentence_text_transcription": 694,
+      "remaining_generic_example": 326
+    }
+  },
+  "remainingA1A2GenericExamples": 1315,
+  "missingA1A2SentenceTranscriptions": 396,
+  "disclaimer": "Browser speech synthesis is device-dependent; no native-speaker or Goethe-certified verification. CEFR levels and lesson assignments not changed."
+}

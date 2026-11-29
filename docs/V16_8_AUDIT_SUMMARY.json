@@ -1,0 +1,70 @@
+{
+  "version": "16.8",
+  "fromVersion": "16.7",
+  "counts": {
+    "totalWords": 6938,
+    "totalLessons": 467,
+    "newBilingualContextDrafts": 1100,
+    "remainingRegexRecognizedTemplates": 0,
+    "missingWrittenSentencePronunciation": 5333,
+    "missingWordIPA": 9,
+    "missingWordGeorgianApproximation": 13,
+    "ipaTapRVariantNotNecessarilyError": 2904,
+    "pronunciationCandidates": 5333
+  },
+  "byLevel": {
+    "A1": {
+      "words": 2133,
+      "ipaTapRVariantNotNecessarilyError": 781,
+      "missingWrittenSentencePronunciation": 1351,
+      "lessons": 143
+    },
+    "A2": {
+      "words": 691,
+      "ipaTapRVariantNotNecessarilyError": 197,
+      "missingWrittenSentencePronunciation": 582,
+      "lessons": 47
+    },
+    "B1": {
+      "words": 1037,
+      "missingWrittenSentencePronunciation": 706,
+      "ipaTapRVariantNotNecessarilyError": 469,
+      "missingWordGeorgianApproximation": 2,
+      "missingWordIPA": 1,
+      "lessons": 70
+    },
+    "B2": {
+      "words": 1087,
+      "missingWrittenSentencePronunciation": 806,
+      "ipaTapRVariantNotNecessarilyError": 532,
+      "missingWordGeorgianApproximation": 5,
+      "missingWordIPA": 4,
+      "v168ExampleDrafts": 438,
+      "lessons": 73
+    },
+    "C1": {
+      "words": 1296,
+      "missingWrittenSentencePronunciation": 1194,
+      "ipaTapRVariantNotNecessarilyError": 666,
+      "missingWordIPA": 4,
+      "missingWordGeorgianApproximation": 6,
+      "v168ExampleDrafts": 662,
+      "lessons": 87
+    },
+    "C2": {
+      "words": 694,
+      "missingWrittenSentencePronunciation": 694,
+      "ipaTapRVariantNotNecessarilyError": 259,
+      "lessons": 47
+    }
+  },
+  "auditType": "regex pattern coverage and data integrity, NOT independent German/Georgian human editing or official CEFR certification",
+  "caveats": [
+    "Zero recognized patterns does not prove grammar, semantic alignment, accurate Georgian translation, or representative CEFR level.",
+    "All 1,100 examples are individually drafted and await qualified independent bilingual proofreading.",
+    "Replaced example phonetic strings cleared; browser TTS is synthetic and browser/device-dependent.",
+    "Only 2 headword IPA readings were checked against dictionary sources, NOT their German articles or Georgian phonetic spellings.",
+    "German [ɾ] is a valid /r/ variant in some pronunciations and is not automatically a pronunciation mistake.",
+    "No live Supabase, actual Android, Vercel production or real-browser E2E tests are covered by this audit."
+  ]
+}

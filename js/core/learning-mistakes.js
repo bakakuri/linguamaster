@@ -32,3 +32,7 @@ export function learningMistakes(level,lang='de'){
  }
  return [...latest.values()].filter(x=>!x.is_correct).slice(0,40);
 }
+
+export function attemptHistory(lang='de'){
+ return [...(histories.get(ownerKey(lang))||[])].sort((a,b)=>String(b.occurred_at).localeCompare(String(a.occurred_at)));
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "cmd": "node tests/v16-runtime.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS A1 2133 words 8 modules 143 lessons\nPASS A2 691 words 3 modules 47 lessons\nPASS B1 1037 words 4 modules 70 lessons\nPASS B2 1087 words 4 modules 73 lessons\nPASS C1 1296 words 5 modules 87 lessons\nPASS C2 694 words 3 modules 47 lessons\nPASS V16 ESM runtime, metadata and all lesson mappings\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v16-8-quality.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS V16.8 JS quality: 6,938 unique entries; 0 pattern-recognized legacy templates; 1,100 labeled drafts; 2 headword-only IPA sources\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v16-8-render.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS V16.8: B2/C1 examples rendered with Georgian translations and draft disclosure; Duden headword-only IPA label; vocabulary screen HTML\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v15-3-grammar.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS 11 positive/negative German grammar checks and server response contract\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v15-4-german-corpus.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "{\n  \"rule_version\": \"de-rules-v15.5.0\",\n  \"rule_count\": 47,\n  \"test_sentences\": 123,\n  \"wrong\": 55,\n  \"correct\": 68,\n  \"tp\": 55,\n  \"fn\": 0,\n  \"tn\": 68,\n  \"fp\": 0,\n  \"precision_percent\": 100,\n  \"recall_percent\": 100,\n  \"errors\": []\n}\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v15-3-speech.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS 5 transcript alignment scenarios; no invented acoustic score\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v15-5-auth-diagnostics.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "conflict resolution on server revision\nPASS legacy favorite is quarantined, review event preserved\nPASS progress fetch and sign-out\nALL V14.6 INTEGRATION TESTS PASSED. RPC calls: 21\nPASS expired JWT -> refresh once -> authorized GET retry\nPASS authenticated write/read/delete RPC contract, mock response\nPASS learner draft network error not retried or queued\nPASS diagnostics: authenticated RPC roundtrip, Edge readiness, progress RLS summary\nPASS report sanitization: no bearer token, API key, email, UUID, URL\nPASS V15.5 protected request and device diagnostic unit/integration (simulated backend)\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v15-6-multi-tab.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS two tab clients reuse shared rotated session without concurrent refresh\nPASS concurrent JWT expiry triggers one token refresh under a Web Lock\nPASS simultaneous tabs send one queued mutation, using browser-wide queue lock\nPASS server conflict quarantined; replacement committed and cleared atomically\nPASS cross-tab logout clears UI authentication without sharing JWT in messages\nALL V15.6 MULTI-TAB MOCK TESTS PASSED\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v16-3-pronunciation.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS V16.3 TTS: availability, voice selection, slow/normal rates, cleanup, safe failure\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v16-4-quality.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS V16.4 template classifier, conservative positive/negative cases, reviewed-draft override\n",
+    "stderr": ""
+  },
+  {
+    "cmd": "node tests/v16-7-quality.test.mjs",
+    "status": "FAIL",
+    "exit": 1,
+    "output": "",
+    "stderr": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: B2\n\n0 !== 438\n\n    at file:///mnt/data/lingua_v169_workspace/LinguaOS_V16_8/tests/v16-7-quality.test.mjs:9:9 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: 0,\n  expected: 438,\n  operator: 'strictEqual'\n}\n\nNode.js v22.16.0\n"
+  },
+  {
+    "cmd": "node tests/v16-7-render.test.mjs",
+    "status": "FAIL",
+    "exit": 1,
+    "output": "",
+    "stderr": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: B2\n    at file:///mnt/data/lingua_v169_workspace/LinguaOS_V16_8/tests/v16-7-render.test.mjs:31:2 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: undefined,\n  expected: true,\n  operator: '=='\n}\n\nNode.js v22.16.0\n"
+  },
+  {
+    "cmd": "node --experimental-vm-modules tests/v16-9-functional.test.mjs",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS lesson completion language race: pinned server mutation and isolated new-language progress\nPASS empty vocabulary: category action does not dereference a missing word\nPASS account isolation: delayed prior-user vocabulary response ignored\nPASS request ordering: latest vocabulary snapshot wins\nPASS optimistic vocabulary write: stale refresh cannot erase an in-flight favorite\nPASS speech callback: stale recognition cannot score a later question\nPASS exercise language switch: mode and scores reset for the new language\nALL V16.9 FUNCTIONAL REGRESSIONS PASSED\n",
+    "stderr": "(node:23759) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "cmd": "python tests/v16-9-http-smoke.py",
+    "status": "PASS",
+    "exit": 0,
+    "output": "PASS V16.9 HTTP: 107 real local HTTP 200 responses (104 precache requests + 3 supplemental files)\n",
+    "stderr": ""
+  }
+]

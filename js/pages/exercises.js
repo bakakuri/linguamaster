@@ -2,6 +2,9 @@ import {logStudyEvent} from '../core/supabase.js';
 import {escapeHTML,languages} from '../core/data.js';
 import {selectedLanguage,currentUser} from '../core/store.js';
 import {vocabularyFor} from '../data/vocabulary-catalog.js';
+import {germanLevel} from '../data/german-course.js';
+import {exampleQuality} from '../core/example-quality-v16-4.js';
+import {normalizeAnswer,matchesAnswer,translationChoices,sentenceTokens,isCorrectOrder,correctionFor,fillFor} from '../core/practice-engine-v17.js';
 
 // A deliberately local, no-framework practice module. Existing shell and banner are not touched.
 const modes=[
@@ -10,7 +13,10 @@ const modes=[
  {id:'listening',label:'მოსმენა',description:'მოისმინე და გამოიცანი',icon:'listening',theme:'cyan'},
  {id:'speaking',label:'საუბარი',description:'გამოთქმის პრაქტიკა',icon:'speaking',theme:'pink'},
  {id:'writing',label:'კითხვა და წერა',description:'წერითი სავარჯიშოები',icon:'writing',theme:'mint'},
- {id:'games',label:'თამაშები',description:'წყვილების პოვნა',icon:'games',theme:'lemon'}
+ {id:'games',label:'თამაშები',description:'წყვილების პოვნა',icon:'games',theme:'lemon'},
+ {id:'fill',label:'გამოტოვებული სიტყვა',description:'ჩაწერე სწორი ფორმა',icon:'grammar',theme:'cyan'},
+ {id:'order',label:'წინადადების აწყობა',description:'დაალაგე სიტყვები',icon:'writing',theme:'peach'},
+ {id:'correct',label:'შეცდომების გასწორება',description:'იპოვე გრამატიკული შეცდომა',icon:'grammar',theme:'mint'}
 ];
 const grammarBank={
  de:[['Ich ___ Deutsch.','lerne',['lernt','lernen','lerne','lernst'],'Ich-სთან ზმნა lernen იღებს ფორმას lerne.'],['Er ___ in Berlin.','wohnt',['wohnen','wohnst','wohnt','wohne'],'er-სთან wohnen იღებს ფორმას wohnt.'],['Wir ___ aus Georgien.','kommen',['komme','kommt','kommst','kommen'],'wir-სთან kommen ფორმაა kommen.']],
@@ -19,11 +25,16 @@ const grammarBank={
  fr:[['Je ___ français.','parle',['parles','parle','parlons','parlez'],'je-სთან parler არის parle.'],['Il ___ à Paris.','habite',['habites','habitons','habite','habitez'],'il-სთან habiter არის habite.'],['Nous ___ contents.','sommes',['êtes','sont','suis','sommes'],'nous-სთან être არის sommes.']],
  it:[['Io ___ italiano.','parlo',['parli','parla','parlo','parlano'],'io-სთან parlare არის parlo.'],['Lei ___ a Roma.','vive',['vivo','vivono','vivi','vive'],'lei-სთან vivere არის vive.'],['Noi ___ studenti.','siamo',['sono','sei','siamo','siete'],'noi-სთან essere არის siamo.']]
 };
-const state={mode:null,index:0,score:0,answered:false,selected:'',matches:[],choice:'',lang:'de'};
+const state={mode:null,index:0,score:0,answered:false,selected:'',matches:[],choice:'',lang:'de',level:'A1',owner:'guest',orderIds:[]};
+let speechAttempt=0;
+const resetForLanguage=lang=>{
+ const owner=currentUser()?.id||currentUser()?.email||'guest';
+ if(lang!==state.lang||state.owner!==owner||(lang==='de'&&state.level!==germanLevel())){speechAttempt++;Object.assign(state,{lang,owner,level:germanLevel(),mode:null,index:0,score:0,answered:false,selected:'',matches:[],choice:'',orderIds:[]});}
+};
 const h=v=>escapeHTML(v??'');
 const src=name=>`assets/exercise/${name}.png`;
 function words(){return vocabularyFor(selectedLanguage());}
-function currentWord(){const list=words();return list[state.index%list.length];}
+function currentWord(){const list=words();return list.length?list[state.index%list.length]:null;}
 function spokenLanguage(){return {de:'de-DE',en:'en-GB',es:'es-ES',fr:'fr-FR',it:'it-IT'}[selectedLanguage()]||'de-DE';}
 function optionsFor(index){
  const source=words();const chosen=source[index%source.length];
@@ -31,12 +42,12 @@ function optionsFor(index){
  const picks=[chosen.translation,...[0,Math.floor(other.length/3),Math.floor(other.length*2/3)].map(x=>other[(x+index)%other.length])];
  return [...new Set(picks)].sort((a,b)=>((a.length+index*7)%11)-((b.length+index*7)%11));
 }
-function categoryCards(){return `<div class="exercise-grid" role="list">${modes.map(mode=>`
+function categoryCards(){return `<div class="exercise-grid" role="list">${modes.filter(mode=>selectedLanguage()==='de'||!['fill','order','correct'].includes(mode.id)).map(mode=>`
  <button class="exercise-category exercise-theme-${mode.theme}" type="button" data-action="exercise-start" data-exercise-mode="${mode.id}" role="listitem">
   <img class="exercise-category-art" src="${src(mode.icon)}" alt="" loading="lazy">
   <strong>${mode.label}</strong><small>${mode.description}</small>
  </button>`).join('')}</div>
- <p class="exercise-disclaimer">სავარჯიშოები ეფუძნება ადგილობრივ სადემონსტრაციო ლექსიკონს. ქულები ამ სესიაში ითვლება.</p>`;}
+ <p class="exercise-disclaimer">გერმანულის სავარჯიშოები იყენებს არჩეული CEFR დონის ლექსიკას. ფორმებისა და შეცდომების ამოცანის ბანკი ხელით მომზადებულია. სხვა ენები სადემონსტრაციო რეჟიმშია.</p>`;}
 function shuffledMatching(){
  const list=words(), start=(state.index*3)%Math.max(1,list.length-3);
  const three=[];for(const word of list.slice(start)){if(!three.some(x=>x.translation===word.translation))three.push(word);if(three.length===3)break;}
@@ -51,6 +62,8 @@ function matchMarkup(){
 }
 function questionMarkup(){
  const lang=selectedLanguage(),word=currentWord(),idx=state.index;
+ if(state.mode==='fill'||state.mode==='order'||state.mode==='correct')return advancedMarkup();
+ if(!word){return '<p class="exercise-practice-hint">ლექსიკონი იტვირთება. სცადე მოგვიანებით.</p>';}
  if(state.mode==='grammar'){
   const bank=grammarBank[lang],question=bank[idx%bank.length];
   return `<span class="exercise-question-label">შეავსე გამოტოვებული ადგილი</span><h3 class="exercise-question">${h(question[0])}</h3>${answerButtons(question[2],question[1])}${feedbackMarkup()}`;
@@ -68,8 +81,41 @@ function questionMarkup(){
   ${state.mode==='listening'?`<button class="exercise-audio-large" type="button" data-action="exercise-audio" aria-label="სიტყვის მოსმენა">🔊</button><p class="exercise-practice-hint">გამოთქმა მოუსმინე და აირჩიე სწორი თარგმანი</p>`:`<h3 class="exercise-question">${h(word.term)}</h3><p class="exercise-pronunciation">${h(word.phonetic)}</p>`}
   ${answerButtons(optionsFor(idx),word.translation)}${feedbackMarkup()}`;
 }
+// V17.0: typed gaps, sentence order and error correction use curated material.
+function orderSource(){
+ const source=words().filter(w=>w?.example&&w?.exampleKa&&exampleQuality(w).usable&&sentenceTokens(w.example).length);
+ if(!source.length)return null;
+ return source[state.index%source.length];
+}
+function advancedMarkup(){
+ if(selectedLanguage()!=='de')return '<p class="exercise-practice-hint">ამ ეტაპზე ეს სავარჯიშოები გერმანულ A1–C2 კურსს მოიცავს.</p>';
+ const level=germanLevel();
+ if(state.mode==='fill'){
+  const task=fillFor(level,state.index);
+  return `<span class="exercise-question-label">შეავსე გამოტოვებული სიტყვა · ${h(level)}</span>
+   <h3 class="exercise-question">${h(task.prompt)}</h3>
+   <label for="v170-answer">დაწერე სწორი ფორმა</label><input id="v170-answer" class="v170-answer-input" type="text" autocomplete="off" ${state.answered?'disabled':''}>
+   <button class="exercise-check-button" type="button" data-action="exercise-check-advanced" ${state.answered?'disabled':''}>შეამოწმე</button>
+   ${state.answered?`<p class="v170-feedback ${state.selected==='correct'?'right':'wrong'}">სწორი პასუხი: ${h(task.answer)} · ${h(task.hint)}</p>`:''}`;
+ }
+ if(state.mode==='correct'){
+  const task=correctionFor(level,state.index);
+  return `<span class="exercise-question-label">შეასწორე წინადადება · ${h(level)}</span><h3 class="exercise-question">${h(task.wrong)}</h3>
+   <label for="v170-answer">სწორი წინადადება</label><textarea id="v170-answer" class="v170-answer-input" rows="2" ${state.answered?'disabled':''}></textarea>
+   <button class="exercise-check-button" type="button" data-action="exercise-check-advanced" ${state.answered?'disabled':''}>შეამოწმე</button>
+   ${state.answered?`<p class="v170-feedback ${state.selected==='correct'?'right':'wrong'}">სწორი ფორმა: ${h(task.right)} · ${h(task.explanation)}</p>`:''}`;
+ }
+ const word=orderSource();if(!word)return '<p>ამ დონეზე შესაფერისი წინადადება ვერ მოიძებნა.</p>';
+ const tiles=sentenceTokens(word.example,state.index),selected=new Set(state.orderIds);
+ const ordered=state.orderIds.map(id=>tiles.find(t=>t.id===id)).filter(Boolean);
+ return `<span class="exercise-question-label">დაალაგე სიტყვები გერმანულ წინადადებად</span>
+  <p class="v170-order-translation">${h(word.exampleKa)}</p><div class="v170-order-picked" aria-live="polite">${ordered.length?ordered.map(t=>`<button type="button" data-action="exercise-order-undo" data-id="${t.id}" ${state.answered?'disabled':''}>${h(t.text)} ↶</button>`).join(''):'დააჭირე ქვემოთ მოცემულ სიტყვებს სწორი თანმიმდევრობით'}</div>
+  <div class="v170-order-tiles">${tiles.filter(t=>!selected.has(t.id)).map(t=>`<button type="button" data-action="exercise-order-pick" data-id="${t.id}" ${state.answered?'disabled':''}>${h(t.text)}</button>`).join('')}</div>
+  <button class="exercise-check-button" type="button" data-action="exercise-check-advanced" ${state.answered?'disabled':''}>შემოწმება</button>
+  ${state.answered?`<p class="v170-feedback ${state.selected==='correct'?'right':'wrong'}">სწორი წინადადება: ${h(word.example)}</p>`:''}`;
+}
 function answerButtons(values,correct){return `<div class="exercise-answer-options">${values.map((v,i)=>`<button type="button" class="exercise-answer-choice ${state.answered&&v===correct?'is-correct':''} ${state.answered&&v===state.selected&&v!==correct?'is-wrong':''}" data-action="exercise-answer" data-answer="${h(v)}" ${state.answered?'disabled':''}>${String.fromCharCode(65+i)}. ${h(v)}</button>`).join('')}</div>`;}
-function feedbackMarkup(){return `<div class="exercise-feedback ${state.answered?(state.selected==='correct'?'is-correct':'is-wrong'):''}" role="status" aria-live="polite">${state.answered?(state.selected==='correct'?'სწორია! შესანიშნავია.':'პასუხი არასწორია — სცადე შემდეგი დავალება.'):''}</div>`;}
+function feedbackMarkup(){return `<div class="exercise-feedback ${state.answered?(state.selected==='correct'?'is-correct':'is-wrong'):''}" role="status" aria-live="polite">${state.answered?(state.selected==='correct'?'სწორია! შესანიშნავია.':'პასუხი არასწორია — სწორი პასუხი ნაჩვენებია ან შეტყობინებაშია.'):''}</div>`;}
 function practiceMarkup(){
  const mode=modes.find(m=>m.id===state.mode);if(!mode)return categoryCards();
  return `<section class="exercise-session" aria-label="${h(mode.label)} სავარჯიშო">
@@ -79,7 +125,7 @@ function practiceMarkup(){
   <div class="exercise-session-bottom"><button class="exercise-next-question" type="button" data-action="exercise-next">შემდეგი დავალება <span aria-hidden="true">→</span></button></div>
  </section>`;
 }
-export function renderExercises(){return `<section class="exercise-panel" aria-labelledby="exercise-heading">
+export function renderExercises(){resetForLanguage(selectedLanguage());return `<section class="exercise-panel" aria-labelledby="exercise-heading">
  <div class="exercise-panel-heading"><h2 id="exercise-heading">აირჩიე სავარჯიშოების კატეგორია</h2><p>ლექსიკა, გრამატიკა, მოსმენა, საუბარი, კითხვა/წერა და თამაშები</p></div>
  <div class="exercise-workspace">${state.mode?practiceMarkup():categoryCards()}</div>
  </section>`;}
@@ -102,22 +148,22 @@ function saveExerciseResult(mode,score=0){
 export function exerciseAction(action,dataset,root=document){
  if(!root.querySelector('.exercise-panel'))return {handled:false};
  let message='';const lang=selectedLanguage();
- if(lang!==state.lang){Object.assign(state,{lang,mode:null,index:0,score:0,answered:false,selected:'',matches:[],choice:''});}
+ resetForLanguage(lang);
  switch(action){
-  case 'exercise-start':{const mode=modes.find(m=>m.id===dataset.exerciseMode);if(!mode)return {handled:true};Object.assign(state,{mode:mode.id,index:0,score:0,answered:false,selected:'',matches:[],choice:''});break;}
-  case 'exercise-back':state.mode=null;break;
-  case 'exercise-next':if(state.answered||(state.mode==='games'&&state.matches.length===3))saveExerciseResult(state.mode,state.mode==='games'?100:state.selected==='correct'?100:0);state.index++;state.answered=false;state.selected='';state.matches=[];state.choice='';break;
-  case 'exercise-audio':return {handled:true,message:speakTerm(currentWord().term)?'':'აუდიო ამ ბრაუზერში არ არის მხარდაჭერილი'};
+  case 'exercise-start':{const mode=modes.find(m=>m.id===dataset.exerciseMode);if(!mode)return {handled:true};speechAttempt++;Object.assign(state,{mode:mode.id,index:0,score:0,answered:false,selected:'',matches:[],choice:'',orderIds:[]});break;}
+  case 'exercise-back':speechAttempt++;state.mode=null;break;
+  case 'exercise-next':speechAttempt++;if(state.answered||(state.mode==='games'&&state.matches.length===3))saveExerciseResult(state.mode,state.mode==='games'?100:state.selected==='correct'?100:0);state.index++;state.answered=false;state.selected='';state.matches=[];state.choice='';state.orderIds=[];break;
+  case 'exercise-audio':return {handled:true,message:currentWord()&&speakTerm(currentWord().term)?'':'აუდიო ან სიტყვა ამ ბრაუზერში მიუწვდომელია'};
   case 'exercise-answer':{
    if(state.answered||!['vocabulary','grammar','listening'].includes(state.mode))return {handled:true};
    const correct=state.mode==='grammar'?grammarBank[lang][state.index%grammarBank[lang].length][1]:currentWord().translation;
-   const right=dataset.answer===correct;state.answered=true;state.selected=right?'correct':dataset.answer;if(right)state.score+=10;
+   const right=matchesAnswer(dataset.answer,correct);state.answered=true;state.selected=right?'correct':dataset.answer;if(right)state.score+=10;
    if(!right)message='სწორი პასუხი: '+correct;
    break;
   }
   case 'exercise-check-writing':{
    if(state.answered)return {handled:true};const answer=root.querySelector('#exercise-writing-answer')?.value||'';if(!answer.trim())return {handled:true,message:'ჯერ ჩაწერე შენი პასუხი'};
-   const right=canonical(answer)===canonical(currentWord().term);state.answered=true;state.selected=right?'correct':answer;
+   const right=matchesAnswer(answer,currentWord().term);state.answered=true;state.selected=right?'correct':answer;
    if(right)state.score+=10;else message='სწორი პასუხი: '+currentWord().term;
    break;
   }
@@ -125,13 +171,48 @@ export function exerciseAction(action,dataset,root=document){
   case 'exercise-record':{
    const API=window.SpeechRecognition||window.webkitSpeechRecognition;
    if(!API)return {handled:true,message:'ხმის ამოცნობა ამ ბრაუზერში არ არის მხარდაჭერილი. გამოიყენე თვითშეფასება.'};
-   try{const rec=new API();rec.lang=spokenLanguage();rec.interimResults=false;rec.onresult=e=>{
+   try{const rec=new API();rec.lang=spokenLanguage();rec.interimResults=false;
+    const expectedTerm=currentWord().term,expectedIndex=state.index,expectedMode=state.mode,expectedLanguage=lang,attempt=++speechAttempt;
+    const stillCurrent=()=>attempt===speechAttempt&&state.index===expectedIndex&&state.mode===expectedMode
+      &&state.lang===expectedLanguage&&selectedLanguage()===expectedLanguage&&Boolean(root.querySelector('.exercise-panel'));
+    rec.onresult=e=>{
+    if(!stillCurrent())return;
     const heard=e.results[0][0].transcript;
-    const right=canonical(heard)===canonical(currentWord().term);
+    const right=matchesAnswer(heard,expectedTerm);
     if(right&&!state.answered){state.score+=10;state.answered=true;state.selected='correct';renderWorkspace(root);}
     updateFeedback(root,`ამოვიცანი: ${heard}. ${right?'სწორია!':'შეადარე ნიმუშს და სცადე ხელახლა.'}`,right);
-   };rec.onerror=e=>updateFeedback(root,'მიკროფონის შეცდომა: '+e.error,false);rec.start();return {handled:true,message:'მიკროფონი ჩართულია'};
+   };rec.onerror=e=>{if(stillCurrent())updateFeedback(root,'მიკროფონის შეცდომა: '+e.error,false)};rec.start();return {handled:true,message:'მიკროფონი ჩართულია'};
    }catch{return {handled:true,message:'მიკროფონის ჩართვა ვერ მოხერხდა'};}
+  }
+  case 'exercise-order-pick':{
+   if(state.mode!=='order'||state.answered)return {handled:true};
+   const word=orderSource(),tiles=sentenceTokens(word?.example,state.index),id=Number(dataset.id);
+   if(tiles.some(t=>t.id===id)&&!state.orderIds.includes(id))state.orderIds.push(id);
+   break;
+  }
+  case 'exercise-order-undo':{
+   if(state.mode==='order'&&!state.answered)state.orderIds=state.orderIds.filter(id=>id!==Number(dataset.id));
+   break;
+  }
+  case 'exercise-check-advanced':{
+   if(state.answered||!['fill','order','correct'].includes(state.mode)||lang!=='de')return {handled:true};
+   let right=false,reference='';
+   if(state.mode==='fill'){
+    reference=fillFor(germanLevel(),state.index).answer;
+    const given=root.querySelector('#v170-answer')?.value||'';if(!given.trim())return {handled:true,message:'ჯერ შეიყვანე პასუხი'};
+    right=matchesAnswer(given,reference);
+   }else if(state.mode==='correct'){
+    reference=correctionFor(germanLevel(),state.index).right;
+    const given=root.querySelector('#v170-answer')?.value||'';if(!given.trim())return {handled:true,message:'ჯერ ჩაწერე გასწორებული წინადადება'};
+    right=matchesAnswer(given,reference);
+   }else{
+    const word=orderSource(),tiles=sentenceTokens(word?.example,state.index);
+    if(!tiles.length||state.orderIds.length!==tiles.length)return {handled:true,message:'ჯერ ყველა სიტყვა დაალაგე'};
+    reference=word.example;right=isCorrectOrder(state.orderIds,tiles.length);
+   }
+   state.answered=true;state.selected=right?'correct':'wrong';if(right)state.score+=10;
+   message=right?'სწორია! +10 ქულა':'სწორი პასუხი: '+reference;
+   break;
   }
   case 'exercise-match':{
    if(state.mode!=='games'||state.matches.length===3)return {handled:true};

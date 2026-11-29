@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8318/",
+  "errors": []
+}

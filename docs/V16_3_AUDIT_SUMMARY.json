@@ -1,0 +1,73 @@
+{
+  "version": "16.3",
+  "sourceVersion": "16.2",
+  "totalWordRecords": 6938,
+  "totalLessons": 467,
+  "editedBilingualExamples": 1397,
+  "correctedNominalForms": 3,
+  "remainingA1A2GenericHeuristicMatches": 0,
+  "missingA1A2SentencePhonetics": 1792,
+  "byLevel": {
+    "A1": {
+      "wordRecords": 2133,
+      "lessons": 143,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 1215,
+      "v163ContextEdits": 977,
+      "v163NominalFormsEdited": 3,
+      "qaGenericExampleFlagLeft": 0
+    },
+    "A2": {
+      "wordRecords": 691,
+      "lessons": 47,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 577,
+      "v163ContextEdits": 420,
+      "v163NominalFormsEdited": 0,
+      "qaGenericExampleFlagLeft": 0
+    },
+    "B1": {
+      "wordRecords": 1037,
+      "lessons": 70,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 31,
+      "v163ContextEdits": 0,
+      "v163NominalFormsEdited": 0,
+      "qaGenericExampleFlagLeft": 0
+    },
+    "B2": {
+      "wordRecords": 1087,
+      "lessons": 73,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 54,
+      "v163ContextEdits": 0,
+      "v163NominalFormsEdited": 0,
+      "qaGenericExampleFlagLeft": 417
+    },
+    "C1": {
+      "wordRecords": 1296,
+      "lessons": 87,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 1194,
+      "v163ContextEdits": 0,
+      "v163NominalFormsEdited": 0,
+      "qaGenericExampleFlagLeft": 0
+    },
+    "C2": {
+      "wordRecords": 694,
+      "lessons": 47,
+      "remainingLegacyPatternMatches": 0,
+      "missingSentencePhonetic": 694,
+      "v163ContextEdits": 0,
+      "v163NominalFormsEdited": 0,
+      "qaGenericExampleFlagLeft": 278
+    }
+  },
+  "qualifications": [
+    "The older broad detector matched some natural examples (such as Was bedeutet dieses Zeichen?) and is not used as proof of error. This pass additionally replaces 82 function-word dictionary templates.",
+    "All V16.3 examples are human-authored draft material, not independently proofread by a qualified native speaker.",
+    "New sentence transcriptions are explicitly blank rather than synthesized or falsely labeled IPA.",
+    "Browser speech synthesis uses local voices/OS facilities, so audio quality and availability vary by device.",
+    "The level assignment is inherited from the V16.2 corpus; no verified alignment to Goethe A1/A2 official word lists has been asserted."
+  ]
+}

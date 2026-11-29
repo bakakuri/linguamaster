@@ -1,3 +1,35 @@
+## V16.9 · 2026-11-29 — ფუნქციური აუდიტი
+
+- Accounts: prevent stale remote vocabulary snapshots crossing auth boundaries; latest request wins and optimistic edits are retained.
+- Learning: pin lesson completion to the initiating language; guard asynchronous lesson/level transitions; restore CEFR level to a currently unlocked value.
+- Practice: ignore stale speech-recognition callbacks; reset exercises when changing language; handle empty vocabulary safely.
+- UI: tap the syllabus backdrop to close; resume updates refresh lesson locks; malformed URL fragments no longer crash routing.
+- PWA: update offline cache key to `linguaos-v169-static`.
+- Data: all supplied 6,938 vocabulary rows and 467 lesson maps remain bit-identical to V16.8.
+- Automated tests and limitation report: `TEST_REPORT_V16_9.md`.
+
+---
+
+# V16.5 — B1–C2 სასწავლო მაგალითები და IPA-ის მიზნობრივი შემოწმება
+
+იხილეთ [CHANGELOG_V16_5.md](CHANGELOG_V16_5.md) და [TEST_REPORT_V16_5.md](TEST_REPORT_V16_5.md).
+
+# V16.4 — ლინგვისტური რედაქტირების მეორე ეტაპი
+
+იხილეთ [CHANGELOG_V16_4.md](CHANGELOG_V16_4.md) და [TEST_REPORT_V16_4.md](TEST_REPORT_V16_4.md).
+
+## V16.3 — A1/A2 bilingual example corrections and slow pronunciation
+
+See [CHANGELOG_V16_3.md](CHANGELOG_V16_3.md) and [TEST_REPORT_V16_3.md](TEST_REPORT_V16_3.md).
+
+# V16.2 — A1/A2 contextual examples and pronunciation provenance
+
+See [CHANGELOG_V16_2.md](CHANGELOG_V16_2.md) and [TEST_REPORT_V16_2.md](TEST_REPORT_V16_2.md).
+
+# V16.1 — German linguistic QA
+
+See [CHANGELOG_V16_1.md](CHANGELOG_V16_1.md) for details.
+
 ## V16.0 — German curriculum
 
 See CHANGELOG_V16_0.md.
@@ -82,3 +114,14 @@ See `CHANGELOG_V14_7.md` and `README_V14_7.md`.
 - Fixed PWA precache omission for v14.3 offline styling; version bumped to v145
 - Source-derived QA flags for 3,292 German words and contextual warnings in lessons
 - No redesign to global shell, banners, header or sidebar
+
+### V17.0 — Integrated Speaking/Listening, Flashcards/SRS & Interactive Exercises
+See `CHANGELOG_V17_0.md` and `README_V17_0.md` for exact scope and limitations.
+
+## V17.1 — Gamification, Analytics & Secure Admin
+- Derived XP rank, six daily missions, achievements/streak enhancements.
+- Accurate lesson attempt analytics by CEFR with sanitized recent error history.
+- Authenticated, role-gated content editing with RLS-protected Supabase overrides.
+- Limited learner-profile administration; no privileged credentials or Auth actions in browser.
+- Additive SQL migration in `supabase/004_v17_1_gamification_analytics_admin.sql` (NOT applied remotely).
+- Offline/static compatibility, PWA cache `linguaos-v171-static`, regression tests and QA report.

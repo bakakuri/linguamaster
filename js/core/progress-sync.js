@@ -2,6 +2,8 @@
 // All important counts come from the RLS-protected SQL function, not sessionStorage.
 import {fetchProgressSummary,remoteUser} from './supabase.js';
 import {lessonCount,totalLessonCount} from '../data/curriculum-totals.js';
+import {setDailyMetrics,clearDailyMetrics} from './gamification-v171.js';
+import {fetchDailyGame} from './supabase.js';
 
 const empty = () => ({language:'de',learned:0,favorites:0,lessons:{},exercises:0,quizzes:0,modes:{},days:[],ready:false});
 let snapshot=empty();
@@ -9,7 +11,7 @@ let ownerKey='';
 let pending=null;
 
 export function progressSnapshot(){return snapshot}
-export function clearProgressSnapshot(){snapshot=empty();ownerKey='';pending=null}
+export function clearProgressSnapshot(){snapshot=empty();ownerKey='';pending=null;clearDailyMetrics()}
 export function progressStreak(days=snapshot.days){
  const set=new Set(days.filter(x=>x.count>0).map(x=>x.date));
  const day=new Date();day.setUTCHours(0,0,0,0);
@@ -37,14 +39,14 @@ export async function syncProgress(language='de',{force=false}={}){
  if(!force&&ownerKey===key&&snapshot.ready)return snapshot;
  if(pending?.key===key)return pending.promise;
  const req=(async()=>{
-  const data=await fetchProgressSummary(language);
+  const [data,daily]=await Promise.all([fetchProgressSummary(language),fetchDailyGame(language).catch(()=>null)]);
   // Do not let a stale response overwrite another user's/language's snapshot.
   if(remoteUser()?.id!==user.id)return snapshot;
   const result={language,learned:Number(data?.learned)||0,favorites:Number(data?.favorites)||0,
    lessons:data?.lessons||{},exercises:Number(data?.exercises)||0,quizzes:Number(data?.quizzes)||0,
    modes:data?.modes||{},days:Array.isArray(data?.days)?data.days:[],ready:true};
   if(ownerKey!==key && pending?.key!==key)return snapshot;
-  snapshot=result;ownerKey=key;
+  snapshot=result;ownerKey=key;setDailyMetrics(user.id,language,daily);
   document.dispatchEvent(new CustomEvent('linguamaster-progress-updated',{detail:{language}}));
   return result;
  })();

@@ -36,7 +36,7 @@ for f in files+[root/'sw.js']:
  assert r.returncode==0,(f,r.stderr)
 print('PASS',len(files),'JavaScript files: syntax and relative module imports')
 # Newly edited files target specific page content; core styles and shared banner unchanged.
-assert 'linguaos-v156-static' in (root/'sw.js').read_text()
+assert 'linguaos-v166-static' in (root/'sw.js').read_text()  # Updated active release cache (V16.5)
 assert 'study-settings-sync-now' in (root/'js/pages/study-settings.js').read_text()
 assert "'tabs'" in (root/'js/core/device-diagnostics.js').read_text()
 print('ALL V15.6 CONTENT AND SYNTAX CHECKS PASSED')

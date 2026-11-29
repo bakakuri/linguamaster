@@ -1,0 +1,94 @@
+{
+  "release": "16.5",
+  "from": "16.4",
+  "totalWordEntries": 6938,
+  "lessons": 467,
+  "newContextualExamples": 303,
+  "byLevel": {
+    "A1": {
+      "words": 2133,
+      "lessons": 143,
+      "recognizedTemplates": 0,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 1351,
+      "v165NewDrafts": 0,
+      "dudenGenderCorrections": 0,
+      "tapCandidates": 781,
+      "missingWordIPA": 0,
+      "ipaDelimitersToReview": 0
+    },
+    "A2": {
+      "words": 691,
+      "lessons": 47,
+      "recognizedTemplates": 0,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 582,
+      "v165NewDrafts": 0,
+      "dudenGenderCorrections": 0,
+      "tapCandidates": 197,
+      "missingWordIPA": 0,
+      "ipaDelimitersToReview": 0
+    },
+    "B1": {
+      "words": 1037,
+      "lessons": 70,
+      "recognizedTemplates": 525,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 181,
+      "v165NewDrafts": 75,
+      "dudenGenderCorrections": 0,
+      "tapCandidates": 470,
+      "missingWordIPA": 0,
+      "ipaDelimitersToReview": 0
+    },
+    "B2": {
+      "words": 1087,
+      "lessons": 73,
+      "recognizedTemplates": 603,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 203,
+      "v165NewDrafts": 60,
+      "dudenGenderCorrections": 1,
+      "tapCandidates": 535,
+      "missingWordIPA": 0,
+      "ipaDelimitersToReview": 0
+    },
+    "C1": {
+      "words": 1296,
+      "lessons": 87,
+      "recognizedTemplates": 833,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 1194,
+      "v165NewDrafts": 62,
+      "dudenGenderCorrections": 3,
+      "tapCandidates": 669,
+      "missingWordIPA": 1,
+      "ipaDelimitersToReview": 0
+    },
+    "C2": {
+      "words": 694,
+      "lessons": 47,
+      "recognizedTemplates": 143,
+      "missingBilingualExamples": 0,
+      "missingSentenceWrittenPronunciation": 694,
+      "v165NewDrafts": 106,
+      "dudenGenderCorrections": 0,
+      "tapCandidates": 259,
+      "missingWordIPA": 0,
+      "ipaDelimitersToReview": 0
+    }
+  },
+  "verifiedNounArticleChanges": 4,
+  "remainingRecognizedTemplates": 2104,
+  "missingSentenceWrittenPronunciations": 4205,
+  "ipaTapVariantCandidatesNotNecessarilyErrors": 2911,
+  "queueEntries": 5333,
+  "limitations": [
+    "Regex detection has false negatives; sample texts are editorial drafts awaiting independent native-level review.",
+    "The German IPA /r/ has regional/positional variants; the symbol [ɾ] alone does not prove an error.",
+    "Sentence-level written IPA is deliberately empty for rewritten examples until independently checked.",
+    "3 noun headwords had Duden headword IPA; their article pronunciation and Georgian reading are approximations.",
+    "Source CEFR assignments and progress mappings remain unchanged; not an official course certification.",
+    "Browser TTS output is device-dependent and not verified audio."
+  ]
+}

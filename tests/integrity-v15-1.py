@@ -30,7 +30,7 @@ for f in (root/'js').rglob('*.js'):
  r=subprocess.run(['node','--check',str(f)],text=True,capture_output=True)
  assert r.returncode==0,(str(f),r.stderr[:300])
 assert subprocess.run(['node','--check',str(root/'sw.js')]).returncode==0
-sw=(root/'sw.js').read_text();assert 'linguaos-v154-static' in sw
+sw=(root/'sw.js').read_text();assert 'linguaos-v162-static' in sw  # V16.1 cache revision
 assert 'v15-1-advanced-topics.css' in sw and 'lesson-topic-v15-1.js' in sw
 assert 'lesson-topic-v15-1' in (root/'js/pages/lesson-player.js').read_text()
 css=(root/'css/v15-1-advanced-topics.css').read_text()

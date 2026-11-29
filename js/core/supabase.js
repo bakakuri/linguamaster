@@ -4,7 +4,7 @@
 import {enqueue,pending,flush,conflicts,commitConflictDecision,writeSnapshot,readSnapshot,refreshOutboxStatus} from './offline-outbox.js';
 import {scheduleSrs} from './srs.js';
 export const SUPABASE_URL='https://ezqyjcfngcpfeikzdqcu.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_gzugaeifjx3KWqJbtccWhw_MOyicjhV';
+export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_2ey5iQiT-bSGJyyvVt6n4w_-qzUblBb';
 const DB='linguamaster-auth-v14';
 let session=null;
 let user=null;
@@ -159,8 +159,8 @@ function refreshAfterResume(){
  flushOutbox().then(()=>document.dispatchEvent(new CustomEvent('linguamaster-resume-refresh')))
   .catch(error=>console.warn('Background sync retry:',error.message));
 }
-window.addEventListener('online',refreshAfterResume);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshAfterResume()});
+if(typeof window!=='undefined'&&typeof window.addEventListener==='function')window.addEventListener('online',refreshAfterResume);
+if(typeof document!=='undefined'&&typeof document.addEventListener==='function')document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshAfterResume()});
 if(sessionChannel){
  sessionChannel.onmessage=async event=>{
   if(!['SIGNED_OUT','SIGNED_IN','SESSION_UPDATED'].includes(event.data?.type)||authTransition)return;
@@ -568,4 +568,16 @@ export async function checkWritingService(){
  if(response?.protocol!=='linguaos-assessment.v1'||response?.status!=='ready'||response?.text_received!==false)
   throw Error('წერის სერვისმა მოულოდნელი პასუხი დააბრუნა.');
  return response;
+}
+
+// V17.1: no service-role keys in the browser. Every admin call is RLS-protected.
+export async function adminQuery(table,opts={}){return query(table,opts)}
+export async function fetchDailyGame(language='de') {
+ if(!user||!validLanguages.has(language))return null;
+ try{return await query('rpc/lm_daily_game_v171',{method:'POST',body:{p_language:language}})}
+ catch(e){
+  // Before the additive migration runs, show only known aggregate counts.
+  if(e.httpStatus===404||e.errorCode==='PGRST202'||e.errorCode==='42P01')return null;
+  throw e;
+ }
 }

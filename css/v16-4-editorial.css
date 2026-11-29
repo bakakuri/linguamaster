@@ -1,0 +1,16 @@
+/* V16.4 — warn honestly about unrevised example text; keep UI warm and accessible. */
+.v164-quality-note,.v164-template-warning{
+ display:block; margin:.65rem 0; padding:.72rem .85rem;
+ background:#fff8dc; color:#583a0d; border:1px solid #e8c976;
+ border-radius:13px; font-size:.9rem; line-height:1.55;
+}
+.v163-practice-buttons button:disabled{
+ opacity:.55; cursor:not-allowed; box-shadow:none;
+ filter:grayscale(.22); transform:none !important;
+}
+.lm-lesson-word .v164-template-warning{
+ font-weight:600; overflow-wrap:anywhere;
+}
+@media(max-width:520px){
+ .v164-quality-note,.v164-template-warning{font-size:.86rem;line-height:1.55}
+}

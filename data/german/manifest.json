@@ -12,7 +12,7 @@
     "C2": 694
   },
   "wordsPerLesson": 15,
-  "version": "16.0",
+  "version": "16.8",
   "lessonCounts": {
     "A1": 143,
     "A2": 47,
@@ -25,5 +25,9 @@
   "wordsPerLessonTarget": 15,
   "curriculumMetadata": "curriculum-v16.json",
   "phoneticEditorialChanges": 66,
-  "officialCefrVerification": false
+  "officialCefrVerification": false,
+  "editorialVersion": "16.8",
+  "editorialReview": "Heuristic template count zero; revised examples are editorial drafts and NOT independently checked by native bilingual reviewers. Sentence IPA absent where changed. CEFR source not official.",
+  "independentLinguisticValidation": false,
+  "linguisticScope": "V16.8: 1,100 B2/C1 contextual example replacements, 3 dictionary-checked Georgian meanings and 2 HEADWORD-only IPA corrections."
 }

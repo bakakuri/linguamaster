@@ -1,0 +1,13 @@
+{
+  "source": "LinguaOS V16.4 provided archive",
+  "filesCompared": 6,
+  "result": "all six generated files identical SHA256",
+  "sha256": {
+    "data/german/B1.json": "8fb81727ff212bd9afdf9504a613b68602dfca3953a2ed9bac1d3bac448c3c31",
+    "data/german/B2.json": "9e574873c5adec2bf48e4d405858004d426ec560aee62f5f5b10c6e6645d5838",
+    "data/german/C1.json": "d9a44f801be416fba7ba3ed759c425b575ed073b4dd3988eacb2ac8c94e75de6",
+    "data/german/C2.json": "08dadaab7f1365667990b83cf8a61022b0712818f5a6ea75a2c7c1fa08b99b41",
+    "data/german/manifest.json": "43d1493f1a7335a87f9601cef74edf8fa22ea640cca7c777ce741c7ce81c5e6c",
+    "data/german/linguistic-edits-v16-5.json": "9ce0138b3174cf19d453ce893e50512096c38cbf62cbce0a5c5c99fdbd5f1f56"
+  }
+}

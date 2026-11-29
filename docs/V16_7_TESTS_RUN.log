@@ -1,0 +1,36 @@
+=== V16.7 QA ===
+{
+  "entries": 6938,
+  "lessons": 467,
+  "edited": 490,
+  "remaining": 1100,
+  "missingSentencePronunciation": 4895,
+  "missingWordIPA": 9,
+  "missingWordGeorgianReading": 11,
+  "rTapCandidatesNotErrors": 2904
+}
+Remaining by level: {'A1': 0, 'A2': 0, 'B1': 0, 'B2': 438, 'C1': 662, 'C2': 0}
+PASS 6,938 unchanged lexical IDs, 467 unchanged lesson maps, 490 limited bilingual edits, 7 linked headword corrections
+Changed fields: {'example': 490, 'qaFlags': 412, 'examplePhonetic': 409, 'exampleKa': 490, 'v167SentencePronunciation': 490, 'v167ExampleStatus': 490, 'phonetic': 7, 'v167HeadwordSource': 7, 'v167HeadwordStatus': 7, 'term': 7, 'v167IPAScope': 7, 'phoneticKa': 7, 'grammarTip': 7}
+PASS deterministic regeneration of 9 generated data/review files from pristine V16.6 ZIP
+PASS V16.7: 490 per-ID bilingual examples, 7 revised source forms, 1,100 blocked recognizable templates, transparent phonetic metadata
+PASS V16.7 Node ESM/HTML render, edited examples and translations, source corrections, placeholders hidden, vocabulary view
+PASS A1 2133 words 143 lessons; source indexes preserved
+PASS A2 691 words 47 lessons; source indexes preserved
+PASS B1 1037 words 70 lessons; source indexes preserved
+PASS B2 1087 words 73 lessons; source indexes preserved
+PASS C1 1296 words 87 lessons; source indexes preserved
+PASS C2 694 words 47 lessons; source indexes preserved
+PASS 6 levels, 467 lesson learning goals, 27 modules, 66 phonetics, 67 POS; JS syntax and imports 47
+PASS exact source word IDs, lesson numbering and word assignments match V15.6 ZIP
+PASS A1 2133 words 8 modules 143 lessons
+PASS A2 691 words 3 modules 47 lessons
+PASS B1 1037 words 4 modules 70 lessons
+PASS B2 1087 words 4 modules 73 lessons
+PASS C1 1296 words 5 modules 87 lessons
+PASS C2 694 words 3 modules 47 lessons
+PASS V16 ESM runtime, metadata and all lesson mappings
+PASS 11 positive/negative German grammar checks and server response contract
+PASS V16.3 TTS: availability, voice selection, slow/normal rates, cleanup, safe failure
+PASS V16.6 HTML render smoke: contextual examples in four levels, IPA scope notice, remaining C1 placeholder hidden, vocabulary functional
+PASS local HTTP 200 for 13 resources; PWA core 104 unique existing paths

@@ -2,6 +2,8 @@ import {progressSnapshot,progressXP,progressStreak,levelProgress} from '../core/
 import {lessonCount} from '../data/curriculum-totals.js';
 import {remoteProfile} from '../core/supabase.js';
 import {escapeHTML} from '../core/data.js';
+import {gameSnapshot} from '../core/gamification-v171.js';
+import {remoteUser} from '../core/supabase.js';
 
 const awardIcon=name=>`<img src="assets/achievements/${name}.png" alt="" loading="lazy">`;
 const awardFormatNumber=n=>Number(n||0).toLocaleString('en-US');
@@ -39,7 +41,7 @@ function collectionCard(item){return `<button class="award-collection-item" data
   <small>${Math.min(item.current,item.target)}/${item.target}</small>
  </button>`;}
 export function renderAchievements(){
- const s=achievementSnapshot(),recent=[s.items[0],s.items[1],s.items[2]],level=remoteProfile()?.current_level||'A1',nextLevel={A1:'A2',A2:'B1',B1:'B2',B2:'C1',C1:'C2',C2:'C2'}[level];
+ const s=achievementSnapshot(),game=gameSnapshot(remoteUser()?.id),recent=[s.items[0],s.items[1],s.items[2]],level=remoteProfile()?.current_level||'A1',nextLevel={A1:'A2',A2:'B1',B1:'B2',B2:'C1',C1:'C2',C2:'C2'}[level];
  return `<section class="achievements-workspace" aria-label="მიღწევების პანელი">
  <div class="awards-section-heading">${awardIcon('medal')}<h2>მიღწევები</h2></div>
  <div class="award-summary-grid">
@@ -47,6 +49,11 @@ export function renderAchievements(){
   <div class="award-summary purple"><div class="award-summary-awardIcon">${awardIcon('star')}</div><strong>${awardFormatNumber(s.xp)}</strong><span>XP ქულა</span></div>
   <div class="award-summary warm"><div class="award-summary-awardIcon">${awardIcon('fire')}</div><strong>${awardFormatNumber(s.streak)} <small>დღე</small></strong><span>სწავლის სერია</span></div>
  </div>
+ <section class="v171-level-panel" aria-label="XP დონე"><div><strong>⭐ მოთამაშის დონე ${game.rank.level}</strong><span>${game.rank.xp.toLocaleString('en-US')} XP · შემდეგ დონემდე ${game.rank.to-game.rank.xp} XP</span></div>
+ <div class="v171-track" role="progressbar" aria-valuenow="${game.rank.percent}" aria-valuemin="0" aria-valuemax="100"><i style="width:${game.rank.percent}%"></i></div></section>
+ <section class="v171-mission-panel" aria-label="დღიური მისიები"><div class="v171-section-title"><h3>🎯 დღიური მისიები</h3><span>${game.earned} / ${game.missions.length} შესრულებულია (UTC)</span></div>
+ <div class="v171-mission-grid">${game.missions.map(m=>`<article class="v171-mission ${m.completed?'done':''}"><b>${escapeHTML(m.name)} ${m.completed?'✓':''}</b><small>${escapeHTML(m.description)}</small><div class="v171-track"><i style="width:${m.percent}%"></i></div><span>${m.known?`${Math.min(m.current,m.target)} / ${m.target}`:'სერვერის მონაცემი ჯერ არ არის ხელმისაწვდომი'}</span></article>`).join('')}</div>
+ <p class="v171-note">მისიები და XP ითვლება შენახული მოქმედებებიდან. მისიის შესრულება დამატებით XP-ს ავტომატურად არ გასცემს; ქულები არ არის ანტი-ჩით რეიტინგი.</p></section>
  <div class="award-level-strip">
   <div class="award-level-emblem">${awardIcon('level-a1')}</div>
   <div class="award-level-content"><strong>მიმდინარე დონე: ${level}</strong><div class="award-level-row"><span class="award-level-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${s.p}"><i style="width:${s.p}%"></i></span><b>${s.p}%</b></div><small>შემდეგი დონე: ${nextLevel}</small></div>

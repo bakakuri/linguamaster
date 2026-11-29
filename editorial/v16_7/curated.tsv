@@ -1,0 +1,491 @@
+# level|last-four-id|German contextual sentence|Georgian contextual translation
+B1|0321|Die Integration neuer Mitarbeitender braucht Zeit und Geduld.|ახალი თანამშრომლების ინტეგრაციას დრო და მოთმინება სჭირდება.
+B1|0322|Hohe Intelligenz allein garantiert noch keinen beruflichen Erfolg.|მაღალი ინტელექტი თავისთავად პროფესიულ წარმატებას არ უზრუნველყოფს.
+B1|0323|Die Investition in neue Maschinen soll die Produktion verbessern.|ახალ დანადგარებში ინვესტიციამ წარმოება უნდა გააუმჯობესოს.
+B1|0325|Ihre Klage gegen die Entscheidung wurde vom Gericht geprüft.|მისი საჩივარი ამ გადაწყვეტილების წინააღმდეგ სასამართლომ განიხილა.
+B1|0326|Die Klimakrise verändert schon heute das Leben vieler Menschen.|კლიმატის კრიზისი უკვე დღეს ცვლის ბევრი ადამიანის ცხოვრებას.
+B1|0327|Gute Kommunikation verhindert viele Missverständnisse im Team.|კარგი კომუნიკაცია გუნდში ბევრ გაუგებრობას თავიდან გვარიდებს.
+B1|0328|Für diese Aufgabe braucht man technische Kompetenz.|ამ დავალებისთვის ტექნიკური კომპეტენცია აუცილებელია.
+B1|0329|Die Konkurrenz zwischen den beiden Firmen ist groß.|ამ ორ კომპანიას შორის კონკურენცია ძლიერია.
+B1|0330|Eine mögliche Konsequenz des Fehlers ist eine Verzögerung.|შეცდომის ერთ-ერთი შესაძლო შედეგი დაგვიანებაა.
+B1|0331|Vor dem Druck ist noch eine kleine Korrektur nötig.|დაბეჭდვამდე კიდევ ერთი მცირე შესწორებაა საჭირო.
+B1|0332|Für die Kostenerstattung müssen alle Belege eingereicht werden.|ხარჯების ანაზღაურებისთვის ყველა ქვითრის წარდგენაა საჭირო.
+B1|0334|Während der Krise verlor das Unternehmen viele Aufträge.|კრიზისის დროს კომპანიამ ბევრი შეკვეთა დაკარგა.
+B1|0337|Die Lebensbedingungen in der Region haben sich verbessert.|ამ რეგიონში ცხოვრების პირობები გაუმჯობესდა.
+B1|0340|Mit dieser Lernmethode kann ich mir Wörter besser merken.|ამ სასწავლო მეთოდით სიტყვებს უკეთ ვიმახსოვრებ.
+B1|0343|Die Meinungsfreiheit ist ein wichtiges Grundrecht.|აზრის გამოხატვის თავისუფლება მნიშვნელოვანი ძირითადი უფლებაა.
+B1|0345|Nach dem ersten Erfolg stieg ihre Motivation deutlich.|პირველი წარმატების შემდეგ მისი მოტივაცია საგრძნობლად გაიზარდა.
+B1|0346|Die Nachfrage nach günstigen Wohnungen bleibt hoch.|ხელმისაწვდომ ბინებზე მოთხოვნა კვლავ მაღალია.
+B1|0348|In der Nachrichtensendung wurde über das Unwetter berichtet.|საინფორმაციო გადაცემაში ძლიერ უამინდობაზე ისაუბრეს.
+B1|0350|Nach der Naturkatastrophe brauchten viele Familien Hilfe.|ბუნებრივი კატასტროფის შემდეგ ბევრ ოჯახს დახმარება სჭირდებოდა.
+B1|0351|Über die Notwendigkeit der Reparatur sind sich alle einig.|ყველა თანხმდება, რომ შეკეთება აუცილებელია.
+B1|0352|Die Öffentlichkeit wurde erst am Abend informiert.|საზოგადოებას ინფორმაცია მხოლოდ საღამოს მიაწოდეს.
+B1|0355|In der fremden Stadt fiel mir die Orientierung schwer.|უცხო ქალაქში გზის გაგნება გამიჭირდა.
+B1|0356|Aus dieser Perspektive sieht das Problem ganz anders aus.|ამ პერსპექტივიდან პრობლემა სრულიად სხვაგვარად ჩანს.
+B1|0360|Die Präsentation der Ergebnisse dauert etwa zwanzig Minuten.|შედეგების პრეზენტაცია დაახლოებით ოცი წუთი გრძელდება.
+B1|0361|Bei der Planung hat die Sicherheit höchste Priorität.|დაგეგმვისას უსაფრთხოებას უმაღლესი პრიორიტეტი აქვს.
+B1|0362|Für die Stelle ist eine anerkannte Qualifikation erforderlich.|ამ თანამდებობისთვის აღიარებული კვალიფიკაციაა საჭირო.
+B1|0364|Seine Reaktion auf die Nachricht hat mich überrascht.|მისმა რეაქციამ ამ ამბავზე გამაოცა.
+B1|0365|Die Realität war schwieriger als unsere Erwartungen.|რეალობა ჩვენს მოლოდინებზე რთული აღმოჩნდა.
+B1|0366|Die Rechnungsstellung erfolgt nach Abschluss des Auftrags.|ანგარიშის გამოწერა შეკვეთის დასრულების შემდეგ ხდება.
+B1|0367|Vor dem Vertragsabschluss sollte man die Rechtslage prüfen.|ხელშეკრულების დადებამდე სამართლებრივი მდგომარეობა უნდა შემოწმდეს.
+B1|0368|Die Rechtsprechung zu dieser Frage hat sich verändert.|ამ საკითხზე სასამართლო პრაქტიკა შეიცვალა.
+B1|0369|Die neue Regelung gilt ab dem ersten Januar.|ახალი რეგულაცია პირველი იანვრიდან მოქმედებს.
+B1|0370|Die Regierung stellte gestern einen neuen Plan vor.|მთავრობამ გუშინ ახალი გეგმა წარადგინა.
+B1|0372|Nach vielen Arbeitsjahren freut er sich auf die Rente.|მრავალი წლის მუშაობის შემდეგ ის პენსიაზე გასვლას ელოდება.
+B1|0373|Die Rentenversicherung informiert über die bisherigen Beiträge.|საპენსიო დაზღვევა გადახდილი შენატანების შესახებ ინფორმაციას იძლევა.
+B1|0377|Ihre Schilderung des Unfalls war sehr genau.|მისი აღწერა ავარიის შესახებ ძალიან ზუსტი იყო.
+B1|0378|Wer an dem Fehler Schuld hat, muss noch geklärt werden.|ჯერ კიდევ გასარკვევია, ვის მიუძღვის ბრალი ამ შეცდომაში.
+B1|0379|Hohe Zinsen können Menschen in eine Schuldenfalle treiben.|მაღალმა პროცენტებმა შეიძლება ადამიანები ვალის მახეში შეიყვანოს.
+B1|0381|Die Selbstständigkeit erfordert viel Eigenverantwortung.|დამოუკიდებელი საქმიანობა დიდ პირად პასუხისმგებლობას მოითხოვს.
+B1|0382|Bei der Veranstaltung steht die Sicherheit der Gäste im Mittelpunkt.|ღონისძიებაზე სტუმრების უსაფრთხოება მთავარი საზრუნავია.
+B1|0383|Ich verstehe deine Sichtweise, teile sie aber nicht ganz.|შენი ხედვა მესმის, თუმცა მთლიანად არ ვიზიარებ.
+B1|0385|Ihre größte Sorge gilt der Gesundheit ihres Kindes.|მისი ყველაზე დიდი წუხილი შვილის ჯანმრთელობას უკავშირდება.
+B1|0387|Die Behörde veröffentlichte eine schriftliche Stellungnahme.|უწყებამ წერილობითი პოზიცია გამოაქვეყნა.
+B1|0389|Wegen einer technischen Störung fuhren die Züge später ab.|ტექნიკური შეფერხების გამო მატარებლები გვიან გავიდნენ.
+B1|0390|Die Streitigkeit zwischen den Nachbarn konnte beigelegt werden.|მეზობლებს შორის დავის მოგვარება შესაძლებელი გახდა.
+B1|0391|Die Struktur des Berichts ist klar und leicht verständlich.|ანგარიშის სტრუქტურა მკაფიო და ადვილად გასაგებია.
+B1|0392|Für diesen Studiengang fällt keine Studiengebühr an.|ამ სასწავლო პროგრამაში სწავლის საფასურის გადახდა საჭირო არ არის.
+B1|0393|Eine Sucht kann den Alltag der ganzen Familie belasten.|დამოკიდებულებამ შეიძლება მთელი ოჯახის ყოველდღიურობა დაამძიმოს.
+B1|0395|Toleranz bedeutet nicht, jeder Meinung zustimmen zu müssen.|შემწყნარებლობა ყველა მოსაზრებაზე დათანხმებას არ ნიშნავს.
+B1|0398|Ständige Überforderung kann zu Erschöpfung führen.|მუდმივმა გადატვირთვამ შეიძლება გამოფიტვა გამოიწვიოს.
+B1|0399|Nach kurzer Überlegung nahm sie das Angebot an.|მცირე დაფიქრების შემდეგ მან შეთავაზება მიიღო.
+B1|0401|Die Überprüfung der Unterlagen dauert noch zwei Tage.|დოკუმენტების შემოწმებას კიდევ ორი დღე დასჭირდება.
+B1|0402|Die Überraschung zum Geburtstag ist uns gelungen.|დაბადების დღის სიურპრიზი კარგად გამოგვივიდა.
+B1|0403|Die Übertragung des Spiels beginnt um acht Uhr.|მატჩის ტრანსლაცია რვა საათზე იწყება.
+B1|0404|Aus Überzeugung verzichtet sie auf das Auto.|საკუთარი რწმენის გამო ის ავტომობილის გამოყენებაზე უარს ამბობს.
+B1|0406|Wegen der Baustelle müssen wir eine Umleitung nehmen.|სამშენებლო სამუშაოების გამო შემოვლითი გზით უნდა წავიდეთ.
+B1|0407|Die Umstellung auf das neue System verlief problemlos.|ახალ სისტემაზე გადასვლა უპრობლემოდ მოხდა.
+B1|0409|Nach einer kurzen Unterbrechung ging die Sitzung weiter.|ხანმოკლე შესვენების შემდეგ სხდომა გაგრძელდა.
+B1|0415|Die Verarbeitung persönlicher Daten unterliegt klaren Regeln.|პერსონალური მონაცემების დამუშავება მკაფიო წესებს ექვემდებარება.
+B1|0419|Wir haben bereits eine deutliche Verbesserung festgestellt.|ჩვენ უკვე შესამჩნევი გაუმჯობესება დავაფიქსირეთ.
+B1|0420|Die Verbreitung falscher Informationen kann Schaden anrichten.|მცდარი ინფორმაციის გავრცელებამ შეიძლება ზიანი გამოიწვიოს.
+B1|0421|Sein Verdienst reicht kaum für die Miete und die Rechnungen.|მისი შემოსავალი ქირასა და გადასახადებს ძლივს ჰყოფნის.
+B1|0422|Die Vereinfachung des Formulars spart allen Beteiligten Zeit.|ფორმის გამარტივება ყველას დროს უზოგავს.
+B1|0423|Die Verfassung schützt grundlegende Rechte der Bürger.|კონსტიტუცია მოქალაქეთა ძირითად უფლებებს იცავს.
+B1|0425|Die Vergütung wird am Monatsende überwiesen.|ანაზღაურება თვის ბოლოს ირიცხება.
+B1|0426|Die Verhandlung über den Vertrag dauerte mehrere Stunden.|ხელშეკრულებაზე მოლაპარაკება რამდენიმე საათს გაგრძელდა.
+B1|0428|Dank ihrer Vermittlung fanden beide Seiten eine Lösung.|მისი შუამავლობის წყალობით ორივე მხარემ გამოსავალი იპოვა.
+B1|0429|Die Vermutung konnte durch weitere Beweise bestätigt werden.|დამატებითმა მტკიცებულებებმა ვარაუდი დაადასტურა.
+B1|0430|Mit der Unterschrift übernehmen Sie eine rechtliche Verpflichtung.|ხელმოწერით თქვენ სამართლებრივ ვალდებულებას იღებთ.
+B1|0432|Die Verschmutzung des Flusses gefährdet viele Tiere.|მდინარის დაბინძურება ბევრ ცხოველს საფრთხეს უქმნის.
+B1|0433|Nach dem Sturm war die Versorgung mit Strom unterbrochen.|ქარიშხლის შემდეგ ელექტროენერგიის მიწოდება შეწყვეტილი იყო.
+B1|0435|Eine gute Verständigung ist ohne gegenseitigen Respekt schwer.|ურთიერთპატივისცემის გარეშე კარგი ურთიერთგაგება რთულია.
+B1|0437|Die Verteilung der Lebensmittel beginnt am Vormittag.|საკვების განაწილება დილის საათებში იწყება.
+B1|0438|Die Verwandtschaft trifft sich jedes Jahr zu Weihnachten.|ნათესაობა ყოველ წელს შობისთვის იკრიბება.
+B1|0439|Die Verwaltung bearbeitet den Antrag in der nächsten Woche.|ადმინისტრაცია განაცხადს მომავალ კვირას განიხილავს.
+B1|0440|Die Verwendung dieses Materials ist nur im Innenbereich erlaubt.|ამ მასალის გამოყენება მხოლოდ შენობაშია ნებადართული.
+B1|0442|Eine gründliche Vorbereitung macht die Prüfung leichter.|საფუძვლიანი მომზადება გამოცდის ჩაბარებას აადვილებს.
+B1|0443|Sie hat eine besondere Vorliebe für alte Bücher.|მას ძველი წიგნები განსაკუთრებულად უყვარს.
+B1|0444|Kinder entwickeln ihre Vorstellungskraft beim freien Spielen.|ბავშვები თავისუფალი თამაშის დროს წარმოსახვის უნარს ავითარებენ.
+B1|0447|Die Weltanschauung eines Menschen verändert sich oft im Laufe des Lebens.|ადამიანის მსოფლმხედველობა ცხოვრების განმავლობაში ხშირად იცვლება.
+B1|0449|Die Wettbewerbsfähigkeit des Betriebs hängt von der Qualität ab.|საწარმოს კონკურენტუნარიანობა ხარისხზეა დამოკიდებული.
+B1|0451|Die Wirkung des Medikaments setzt nach etwa einer Stunde ein.|მედიკამენტის მოქმედება დაახლოებით ერთ საათში იწყება.
+B1|0455|Die Zahlungsaufforderung kam per Post und enthält eine Frist.|გადახდის მოთხოვნა ფოსტით მოვიდა და ვადას შეიცავს.
+B1|0456|Durch Zeitarbeit lernte er verschiedene Betriebe kennen.|დროებითი დასაქმების შედეგად მან სხვადასხვა საწარმო გაიცნო.
+B1|0457|Unsere Zielgruppe sind Erwachsene, die Deutsch lernen.|ჩვენი სამიზნე ჯგუფი ის ზრდასრულები არიან, რომლებიც გერმანულს სწავლობენ.
+B1|0458|Der Zins für diesen Kredit ist im Vergleich sehr hoch.|ამ სესხის საპროცენტო განაკვეთი შედარებით მაღალია.
+B1|0459|Die Zufriedenheit der Kunden wird regelmäßig erfragt.|მომხმარებელთა კმაყოფილებას რეგულარულად იკვლევენ.
+B1|0461|Am Ende des Vortrags gab sie eine kurze Zusammenfassung.|მოხსენების ბოლოს მან მოკლე შეჯამება გააკეთა.
+B1|0462|Für diese Entscheidung liegt die Zuständigkeit beim Amt.|ამ გადაწყვეტილების მიღება უწყების კომპეტენციაში შედის.
+B1|0463|Die Zuverlässigkeit des Lieferdienstes hat sich verbessert.|მიტანის სერვისის საიმედოობა გაუმჯობესდა.
+B1|0464|Zuwanderung stellt Städte vor neue Aufgaben und eröffnet Chancen.|იმიგრაცია ქალაქებს ახალ ამოცანებს უქმნის და შესაძლებლობებსაც აჩენს.
+B1|0465|In ihrer Zwangslage konnte sie kaum eine freie Entscheidung treffen.|გამოუვალ მდგომარეობაში მას თავისუფალი გადაწყვეტილების მიღება უჭირდა.
+B1|0466|Das Abkommen zwischen den beiden Ländern wurde verlängert.|ორ ქვეყანას შორის შეთანხმება გახანგრძლივდა.
+B1|0467|Das Abteilungsbüro liegt im dritten Stock des Gebäudes.|განყოფილების ოფისი შენობის მესამე სართულზეა.
+B1|0468|Das Angebotsverfahren endet am kommenden Freitag.|შეთავაზებების წარდგენის პროცედურა მომავალ პარასკევს სრულდება.
+B1|0469|Bitte schildern Sie Ihr Anliegen möglichst genau.|გთხოვთ, თქვენი თხოვნა რაც შეიძლება ზუსტად აღწეროთ.
+B1|0470|Sein Ansehen bei den Kollegen ist durch den Vorfall gesunken.|ამ შემთხვევის გამო მისი რეპუტაცია კოლეგებს შორის დაეცა.
+B1|0471|Beim Arbeitsamt kann sie sich über freie Stellen informieren.|დასაქმების სამსახურში მას ვაკანსიების შესახებ ინფორმაციის მიღება შეუძლია.
+B1|0472|Das Arbeitsverhältnis beginnt am ersten September.|შრომითი ურთიერთობა პირველი სექტემბრიდან იწყება.
+B1|0473|Für deine Meinung gibt es ein überzeugendes Argument.|შენს მოსაზრებას დამაჯერებელი არგუმენტი აქვს.
+B1|0474|Die Familie beantragte Asyl, nachdem sie geflohen war.|გაქცევის შემდეგ ოჯახმა თავშესაფარი მოითხოვა.
+B1|0475|Mein neues Aufgabengebiet umfasst die Beratung von Kunden.|ჩემი ახალი მოვალეობების სფერო კლიენტების კონსულტირებას მოიცავს.
+B1|0476|Sein ruhiges Auftreten machte einen guten Eindruck.|მისმა მშვიდმა მანერამ კარგი შთაბეჭდილება დატოვა.
+B1|0477|Im zweiten Ausbildungsjahr übernimmt sie mehr Verantwortung.|სწავლის მეორე წელს ის მეტ პასუხისმგებლობას იღებს.
+B1|0478|Sie verbringt ihr Auslandssemester an einer Universität in Wien.|საზღვარგარეთ სწავლის სემესტრს ის ვენის უნივერსიტეტში ატარებს.
+B1|0479|Das Ausmaß des Schadens wurde erst am Morgen sichtbar.|ზიანის მასშტაბი მხოლოდ დილით გამოჩნდა.
+B1|0480|Jeder Mensch hat das Bedürfnis, sich sicher zu fühlen.|ყველა ადამიანს აქვს მოთხოვნილება, თავი უსაფრთხოდ იგრძნოს.
+B1|0481|Die Ärztin erkundigte sich nach seinem Befinden.|ექიმმა მისი თვითგრძნობის შესახებ ჰკითხა.
+B1|0482|Das Beispielmaterial hilft den Teilnehmenden beim Üben.|საილუსტრაციო მასალა მონაწილეებს ვარჯიშში ეხმარება.
+B1|0483|Nach dem Passwortwechsel war mein Benutzerkonto wieder sicher.|პაროლის შეცვლის შემდეგ ჩემი მომხმარებლის ანგარიში ისევ დაცული იყო.
+B1|0484|Im Berufsleben sind Zuverlässigkeit und Teamarbeit wichtig.|პროფესიულ ცხოვრებაში საიმედოობა და გუნდური მუშაობა მნიშვნელოვანია.
+B1|0485|Ein offenes Gespräch kann das Betriebsklima verbessern.|გულწრფელმა საუბარმა შეიძლება სამუშაო გარემოს ატმოსფერო გააუმჯობესოს.
+B1|0486|Das Bewusstsein für Umweltschutz ist in der Stadt gewachsen.|ქალაქში გარემოს დაცვის მნიშვნელობის გაცნობიერება გაიზარდა.
+B1|0487|Das Bildungsniveau allein sagt wenig über einen Menschen aus.|მხოლოდ განათლების დონე ადამიანის შესახებ ბევრს ვერაფერს გვეუბნება.
+B1|0488|Niedersachsen ist ein Bundesland im Norden Deutschlands.|ქვემო საქსონია გერმანიის ჩრდილოეთ ნაწილში მდებარე ფედერალური მიწაა.
+B1|0489|Das Computernetzwerk fiel kurz vor der Sitzung aus.|კომპიუტერული ქსელი სხდომის დაწყებამდე ცოტა ხნით ადრე გაითიშა.
+B1|0490|Das Datenschutzgesetz schützt persönliche Informationen.|მონაცემთა დაცვის კანონი პირად ინფორმაციას იცავს.
+B1|0491|Vor dem Rathaus steht ein Denkmal für die Stadtgründer.|მერიის წინ ქალაქის დამფუძნებლების ძეგლი დგას.
+B1|0492|Ein kleines Detail im Vertrag hatte große Folgen.|ხელშეკრულების ერთმა მცირე დეტალმა დიდი შედეგები გამოიწვია.
+B1|0493|Sie steht vor dem Dilemma, Familie und Beruf zu vereinbaren.|ის დილემის წინაშე დგას, როგორ შეუთავსოს ერთმანეთს ოჯახი და სამსახური.
+B1|0495|Ihr monatliches Einkommen reicht für die wichtigsten Ausgaben.|მისი ყოველთვიური შემოსავალი ძირითად ხარჯებს ფარავს.
+B1|0497|Ohne dein Einverständnis werde ich das Foto nicht veröffentlichen.|შენი თანხმობის გარეშე ამ ფოტოს არ გამოვაქვეყნებ.
+B1|0498|Beim Einwohnermeldeamt muss er seine neue Adresse anmelden.|მოსახლეობის რეგისტრაციის სამსახურში მან ახალი მისამართი უნდა დაარეგისტრიროს.
+B1|0499|Ihr ehrenamtliches Engagement hilft vielen älteren Menschen.|მისი მოხალისეობრივი საქმიანობა ბევრ ხანდაზმულ ადამიანს ეხმარება.
+B1|0501|Das Ereignis hat in der ganzen Stadt für Aufsehen gesorgt.|ამ მოვლენამ მთელ ქალაქში დიდი ყურადღება მიიპყრო.
+B1|0502|Die Bergwanderung war für uns ein besonderes Erlebnis.|მთაში ლაშქრობა ჩვენთვის განსაკუთრებული გამოცდილება იყო.
+B1|0503|Zu meinem Erstaunen war der Zug pünktlich angekommen.|ჩემდა გასაოცრად, მატარებელი დროულად ჩამოვიდა.
+B1|0504|Im Experiment wurden zwei verschiedene Methoden getestet.|ექსპერიმენტში ორი განსხვავებული მეთოდი გამოცადეს.
+B1|0505|Nach dem schweren Verstoß erhielt er ein Fahrverbot.|სერიოზული დარღვევის შემდეგ მას ავტომობილის მართვა აეკრძალა.
+B1|0506|Das Fehlverhalten wurde im Gespräch offen angesprochen.|არასწორ ქცევაზე საუბრისას ღიად მიუთითეს.
+B1|0508|Im Flüchtlingslager wurden zusätzliche Unterkünfte eingerichtet.|ლტოლვილთა ბანაკში დამატებითი საცხოვრებელი ადგილები მოაწყვეს.
+B1|0510|Das Fahrrad ist für kurze Wege ein praktisches Fortbewegungsmittel.|მოკლე მანძილზე ველოსიპედი გადაადგილების პრაქტიკული საშუალებაა.
+B1|0512|Vertrauen bildet das Fundament einer guten Zusammenarbeit.|ნდობა კარგი თანამშრომლობის საფუძველია.
+B1|0514|Sie vertraute ihrer Freundin ein lang gehütetes Geheimnis an.|მან მეგობარს დიდი ხნის დამალული საიდუმლო გაანდო.
+B1|0515|Das Geldinstitut verlangt einen aktuellen Einkommensnachweis.|საფინანსო დაწესებულება შემოსავლის მოქმედ ცნობას ითხოვს.
+B1|0517|Das neue Gesetz tritt im nächsten Monat in Kraft.|ახალი კანონი მომდევნო თვეში ამოქმედდება.
+B1|0518|Sein Gewissen ließ ihm nach der Lüge keine Ruhe.|ტყუილის შემდეგ სინდისი მოსვენებას არ აძლევდა.
+B1|0519|Nach der Verletzung musste sie ihr Gleichgewicht neu trainieren.|ტრავმის შემდეგ მას წონასწორობის ხელახლა ვარჯიში დასჭირდა.
+B1|0520|Die Menschenwürde ist ein grundlegendes Grundrecht.|ადამიანის ღირსება ძირითადი უფლებაა.
+B1|0521|Das Hauptthema der Diskussion war der öffentliche Verkehr.|დისკუსიის მთავარი თემა საზოგადოებრივი ტრანსპორტი იყო.
+B1|0522|Ein unerwartetes Hindernis verzögerte den Beginn der Arbeiten.|მოულოდნელმა დაბრკოლებამ სამუშაოების დაწყება შეაფერხა.
+B1|0523|Ein Wörterbuch ist beim Lernen ein nützliches Hilfsmittel.|სწავლისას ლექსიკონი სასარგებლო დამხმარე საშუალებაა.
+B1|0524|Alle Besucher erhalten am Eingang ein Informationsblatt.|ყველა ვიზიტორი შესასვლელში საინფორმაციო ფურცელს იღებს.
+B1|0526|Im Interview erklärte die Forscherin ihre Ergebnisse.|ინტერვიუში მკვლევარმა თავისი შედეგები განმარტა.
+B1|0527|Das Jugendamt berät Familien in schwierigen Situationen.|ბავშვთა და ახალგაზრდობის სამსახური რთულ სიტუაციებში ოჯახებს კონსულტაციას უწევს.
+B1|0528|Das Kaufverhalten vieler Menschen hat sich online verändert.|ინტერნეტში ბევრი ადამიანის ყიდვის ჩვევა შეიცვალა.
+B1|0529|Vor der Unterschrift solltest du das Kleingedruckte lesen.|ხელმოწერამდე წვრილი შრიფტით დაწერილი პირობები უნდა წაიკითხო.
+B1|0530|Ein ehrliches Kompliment kann jemandem den Tag verschönern.|გულწრფელმა კომპლიმენტმა შეიძლება ვინმეს დღე გაულამაზოს.
+B1|0531|Das Konzept für den neuen Kurs wird noch überarbeitet.|ახალი კურსის კონცეფცია ჯერ კიდევ მუშავდება.
+B1|0532|Bei der Auswahl ist Erfahrung ein wichtiges Kriterium.|შერჩევისას გამოცდილება მნიშვნელოვანი კრიტერიუმია.
+B1|0533|Das Kunstwerk wurde nach der Ausstellung sorgfältig verpackt.|გამოფენის შემდეგ ხელოვნების ნიმუში გულდასმით შეფუთეს.
+B1|0534|Das Lagebild änderte sich nach den neuen Informationen.|ახალი ინფორმაციის შემდეგ ვითარების საერთო სურათი შეიცვალა.
+B1|0535|Das Lernziel dieser Woche ist ein freies Gespräch auf Deutsch.|ამ კვირის სასწავლო მიზანი გერმანულად თავისუფალი საუბარია.
+B1|0538|In dieser schwierigen Situation zeigte sie viel Mitgefühl.|ამ რთულ ვითარებაში მან დიდი თანაგრძნობა გამოავლინა.
+B1|0539|Die Beschäftigten fordern ein Mitspracherecht bei wichtigen Entscheidungen.|თანამშრომლები მნიშვნელოვან გადაწყვეტილებებში მონაწილეობის უფლებას ითხოვენ.
+B1|0540|Ein respektvolles Miteinander erleichtert den Schulalltag.|ურთიერთპატივისცემაზე დაფუძნებული თანაცხოვრება სასკოლო ყოველდღიურობას აადვილებს.
+B1|0541|Das Motiv des Täters ist bislang nicht bekannt.|დამნაშავის მოტივი ჯერჯერობით უცნობია.
+B1|0542|Nach einigem Nachdenken fand er eine Lösung.|ცოტა დაფიქრების შემდეგ მან გამოსავალი იპოვა.
+B1|0543|Dieses Nachschlagewerk erklärt die wichtigsten Fachbegriffe.|ეს საცნობარო გამოცემა ძირითად პროფესიულ ტერმინებს განმარტავს.
+B1|0544|Ein kurzes Nachsehen im Kalender brachte Klarheit.|კალენდარში სწრაფმა გადამოწმებამ საკითხი გაარკვია.
+B1|0545|Frische Nahrungsmittel sollten richtig gelagert werden.|ახალი საკვები პროდუქტები სწორად უნდა შეინახონ.
+B1|0546|Durch sein berufliches Netzwerk fand er eine neue Stelle.|პროფესიული კონტაქტების ქსელის მეშვეობით მან ახალი სამსახური იპოვა.
+B1|0547|Das Niveau des Unterrichts passt gut zu unserer Gruppe.|გაკვეთილის დონე ჩვენს ჯგუფს კარგად შეესაბამება.
+B1|0548|Wir sollten zuerst das Notwendige erledigen.|ჯერ აუცილებელი საქმეები უნდა შევასრულოთ.
+B1|0550|Das Personal wurde über die neuen Regeln informiert.|პერსონალს ახალი წესების შესახებ აცნობეს.
+B1|0551|Ihre Großmutter lebt seit einem Jahr in einem Pflegeheim.|მისი ბებია უკვე ერთი წელია მოვლის სახლში ცხოვრობს.
+B1|0552|Während des Praktikums sammelte er wichtige Erfahrungen.|პრაქტიკის განმავლობაში მან მნიშვნელოვანი გამოცდილება მიიღო.
+B1|0553|Der Bericht zeigt ein bisher wenig beachtetes Problemfeld.|ანგარიში აქამდე ნაკლებად შესწავლილ პრობლემურ სფეროს აჩვენებს.
+B1|0554|Das Programmangebot der Volkshochschule ist sehr vielfältig.|სახალხო უნივერსიტეტის პროგრამების არჩევანი ძალიან მრავალფეროვანია.
+B1|0556|Durch Recycling lassen sich viele Rohstoffe wiederverwenden.|გადამუშავების შედეგად მრავალი ნედლეულის ხელახლა გამოყენებაა შესაძლებელი.
+B1|0557|Wir sollten das Risiko vor der Entscheidung sorgfältig abwägen.|გადაწყვეტილებამდე რისკი გულდასმით უნდა შევაფასოთ.
+B1|0558|Der Händler bietet ein Rückgaberecht von dreißig Tagen an.|გამყიდველი საქონლის დაბრუნების ოცდაათდღიან უფლებას იძლევა.
+B1|0559|Im Rundschreiben wurden alle Mitarbeitenden informiert.|ცირკულარული წერილით ყველა თანამშრომელს აცნობეს.
+B1|0560|Das Sachgebiet umfasst mehrere Aufgaben der Verwaltung.|ეს სფერო ადმინისტრაციის რამდენიმე ამოცანას მოიცავს.
+B1|0562|Bitte schicken Sie das unterschriebene Schreiben an die Behörde.|გთხოვთ, ხელმოწერილი წერილი უწყებას გაუგზავნოთ.
+B1|0563|Das Schulsystem unterscheidet sich von Bundesland zu Bundesland.|სასკოლო სისტემა ფედერალური მიწების მიხედვით განსხვავდება.
+B1|0564|Für die Bewerbung brauchst du dein letztes Schulzeugnis.|განაცხადისთვის შენი ბოლო სასკოლო მოწმობა გჭირდება.
+B1|0565|Nach der Frage entstand ein unangenehmes Schweigen.|შეკითხვის შემდეგ უხერხული სიჩუმე ჩამოვარდა.
+B1|0566|Mit der Zeit gewann sie mehr Selbstbewusstsein.|დროთა განმავლობაში მას მეტი თავდაჯერებულობა გაუჩნდა.
+B1|0567|Ein Erfolgserlebnis kann das Selbstvertrauen stärken.|წარმატების განცდამ შეიძლება საკუთარ თავში რწმენა გაამყაროს.
+B1|0568|Das rote Signal zeigte an, dass die Tür geschlossen bleiben muss.|წითელი სიგნალი მიუთითებდა, რომ კარი დახურული უნდა დარჩენილიყო.
+B1|0570|Durch regelmäßiges Lesen entwickelt man ein besseres Sprachgefühl.|რეგულარული კითხვით ენის უკეთესი ინტუიციური გრძნობა ყალიბდება.
+B1|0571|Mein Sprachniveau reicht für einfache Gespräche im Beruf.|ჩემი ენის დონე სამსახურში მარტივი საუბრისთვის საკმარისია.
+B1|0572|Für die Gründung des Geschäfts fehlte ihm noch Startkapital.|ბიზნესის დასაწყებად მას ჯერ კიდევ საწყისი კაპიტალი აკლდა.
+B1|0573|Die Statistik zeigt einen deutlichen Anstieg der Besucherzahlen.|სტატისტიკა ვიზიტორთა რაოდენობის მკვეთრ ზრდას აჩვენებს.
+B1|0574|Im Steuerrecht ändern sich manche Vorschriften regelmäßig.|საგადასახადო სამართალში ზოგი დებულება რეგულარულად იცვლება.
+B1|0575|Dank eines Stipendiums kann sie im Ausland studieren.|სტიპენდიის წყალობით მას საზღვარგარეთ სწავლა შეუძლია.
+B1|0577|Fieber kann ein Symptom verschiedener Erkrankungen sein.|ცხელება შეიძლება სხვადასხვა დაავადების სიმპტომი იყოს.
+B1|0578|Das neue System erleichtert die Anmeldung für den Kurs.|ახალი სისტემა კურსზე რეგისტრაციას აადვილებს.
+B1|0579|Im Radio wird über das aktuelle Tagesgeschehen berichtet.|რადიოში დღის მიმდინარე მოვლენებზე საუბრობენ.
+B1|0580|Ihr Talent für Musik wurde schon früh erkannt.|მისი მუსიკალური ნიჭი ადრეულ ასაკშივე შეამჩნიეს.
+B1|0581|Die Forschung konzentriert sich auf ein kleines Teilgebiet.|კვლევა ერთ ვიწრო ქვესფეროზეა კონცენტრირებული.
+B1|0583|Nach dem Training fühlte er sich deutlich fitter.|ვარჯიშის შემდეგ თავს გაცილებით მხნედ გრძნობდა.
+B1|0584|Ein ruhiges Umfeld hilft mir beim konzentrierten Arbeiten.|მშვიდი გარემო კონცენტრირებულ მუშაობაში მეხმარება.
+B1|0585|Das Unternehmen eröffnet im Frühjahr eine neue Filiale.|საწარმო გაზაფხულზე ახალ ფილიალს ხსნის.
+B1|0586|Mathematik ist ihr liebstes Unterrichtsfach.|მათემატიკა მისი საყვარელი სასკოლო საგანია.
+B1|0587|Wegen des Unwetters wurden mehrere Straßen gesperrt.|ძლიერი უამინდობის გამო რამდენიმე ქუჩა გადაკეტეს.
+B1|0588|Das Verbot gilt auch am Wochenende.|აკრძალვა შაბათ-კვირასაც მოქმედებს.
+B1|0589|Das Verfahren zur Anerkennung des Abschlusses dauert mehrere Wochen.|დიპლომის აღიარების პროცედურა რამდენიმე კვირას გრძელდება.
+B1|0593|Er hat sein Vermögen über viele Jahre langsam aufgebaut.|მან თავისი ქონება მრავალი წლის განმავლობაში თანდათან დააგროვა.
+B1|0594|Sie hielt ihr Versprechen und kam pünktlich zurück.|მან დაპირება შეასრულა და დროულად დაბრუნდა.
+B1|0595|Bei der Erklärung gab es ein Verständnisproblem.|განმარტებისას გაგების პრობლემა წარმოიშვა.
+B1|0596|Ohne Vertrauen ist eine enge Zusammenarbeit schwierig.|ნდობის გარეშე მჭიდრო თანამშრომლობა რთულია.
+B1|0597|Das Videoportal bietet auch kostenlose Lernvideos an.|ვიდეოპორტალი უფასო სასწავლო ვიდეოებსაც სთავაზობს მომხმარებლებს.
+B1|0598|Für das Gespräch muss ich mein Vokabular erweitern.|საუბრისთვის ჩემი ლექსიკური მარაგი უნდა გავაფართოო.
+B1|0599|Meine Lehrerin ist für mich ein wichtiges Vorbild.|ჩემი მასწავლებელი ჩემთვის მნიშვნელოვანი მისაბაძი მაგალითია.
+B1|0600|Für unser Vorhaben brauchen wir einen klaren Zeitplan.|ჩვენი გეგმის განსახორციელებლად მკაფიო დროითი გრაფიკი გვჭირდება.
+B1|0601|Ein Vorurteil kann entstehen, wenn man Menschen vorschnell beurteilt.|წინასწარი უარყოფითი განწყობა შეიძლება გაჩნდეს, როცა ადამიანებს ნაჩქარევად ვაფასებთ.
+B1|0602|Das Wachstum der Stadt erhöht den Bedarf an Wohnungen.|ქალაქის ზრდა ბინებზე მოთხოვნას ზრდის.
+B1|0603|Das Warenangebot im neuen Geschäft ist überraschend groß.|ახალ მაღაზიაში საქონლის ასორტიმენტი მოულოდნელად დიდია.
+B1|0605|Das Wesen dieser Entscheidung wurde lange diskutiert.|ამ გადაწყვეტილების არსს დიდი ხნის განმავლობაში განიხილავდნენ.
+B1|0607|Regelmäßige Bewegung kann das Wohlbefinden verbessern.|რეგულარულმა მოძრაობამ შეიძლება უკეთ ყოფნის განცდა გააძლიეროს.
+B1|0608|In diesem Wohngebiet gibt es viele Spielplätze.|ამ საცხოვრებელ უბანში ბევრი საბავშვო მოედანია.
+B1|0612|Zum Gerät gehört auch nützliches Zubehör.|მოწყობილობას სასარგებლო აქსესუარებიც მოჰყვება.
+B1|0613|Beide Seiten mussten ein Zugeständnis machen.|ორივე მხარეს დათმობაზე წასვლა მოუწია.
+B1|0614|Das Zusammenspiel von Theorie und Praxis ist besonders hilfreich.|თეორიისა და პრაქტიკის ურთიერთქმედება განსაკუთრებით სასარგებლოა.
+B1|0615|Für Kinder gibt es ein kostenloses Zusatzangebot.|ბავშვებისთვის დამატებითი უფასო შეთავაზებაც არსებობს.
+B1|0617|Das Zwischenergebnis zeigt bereits eine positive Entwicklung.|შუალედური შედეგი უკვე დადებით განვითარებაზე მიუთითებს.
+B1|1012|Inhaltlich passt dein Vorschlag gut zum Thema der Sitzung.|შინაარსობრივად შენი წინადადება სხდომის თემას კარგად შეესაბამება.
+B1|1013|Sie war innerlich sehr aufgeregt, blieb aber ruhig.|შინაგანად ძალიან ღელავდა, თუმცა სიმშვიდე შეინარჩუნა.
+B1|1014|Vor der Prüfung hat er mehrere Wochen intensiv gelernt.|გამოცდის წინ რამდენიმე კვირა ინტენსიურად სწავლობდა.
+B1|1015|Im interkulturellen Austausch lernten alle neue Perspektiven kennen.|კულტურათაშორისი გაცვლისას ყველამ ახალი ხედვები გაიცნო.
+B1|1016|Die Kundin stellte eine kritische Frage zum Vertrag.|კლიენტმა ხელშეკრულებასთან დაკავშირებით კრიტიკული კითხვა დასვა.
+B1|1018|Sauberes Trinkwasser ist für Menschen lebenswichtig.|სუფთა სასმელი წყალი ადამიანებისთვის სასიცოცხლოდ მნიშვნელოვანია.
+B1|1019|Unser neuer Computer ist auch bei großen Dateien leistungsfähig.|ჩვენი ახალი კომპიუტერი დიდი ფაილების დამუშავების დროსაც მძლავრია.
+B1|1020|Der lange Weg hat sich wegen der Aussicht als lohnend erwiesen.|ხანგრძლივი გზა ხედის გამო ღირებული აღმოჩნდა.
+B1|1021|Ihre Erfahrung war für die Entscheidung maßgeblich.|მისი გამოცდილება გადაწყვეტილებისთვის გადამწყვეტი აღმოჩნდა.
+B1|1022|Diese Aussage ist mehrdeutig und lässt zwei Deutungen zu.|ეს განცხადება მრავალმნიშვნელოვანია და ორ ინტერპრეტაციას იძლევა.
+B1|1023|In dieser Situation wäre eine menschliche Reaktion wichtig.|ამ სიტუაციაში ადამიანური რეაქცია მნიშვნელოვანი იქნებოდა.
+B1|1024|Minderjährige benötigen für die Reise manchmal die Zustimmung der Eltern.|არასრულწლოვნებს მგზავრობისთვის ზოგჯერ მშობლების თანხმობა სჭირდებათ.
+B1|1025|Die Formulierung im Brief ist missverständlich.|წერილის ფორმულირება ორაზროვანია.
+B1|1027|Seine Entscheidung ist nach der Erklärung gut nachvollziehbar.|განმარტების შემდეგ მისი გადაწყვეტილება ადვილად გასაგებია.
+B1|1028|Er arbeitete nachlässig und übersah wichtige Details.|მან უყურადღებოდ იმუშავა და მნიშვნელოვანი დეტალები გამორჩა.
+B1|1029|Die lange Wartezeit ist für die Kunden nachteilig.|ხანგრძლივი ლოდინი კლიენტებისთვის არახელსაყრელია.
+B1|1030|Nebenberuflich arbeitet sie als Übersetzerin.|ძირითად სამსახურთან ერთად ის დამატებით თარჯიმნად მუშაობს.
+B1|1031|Diese App ist besonders für Anfänger nützlich.|ეს აპლიკაცია განსაკუთრებით სასარგებლოა დამწყებთათვის.
+B1|1032|Versuche, die Situation möglichst objektiv zu beurteilen.|ეცადე, სიტუაცია რაც შეიძლება ობიექტურად შეაფასო.
+B1|1033|Offensichtlich hat niemand die geänderte Uhrzeit bemerkt.|აშკარაა, რომ შეცვლილი დრო ვერავინ შეამჩნია.
+B1|1034|Die Dokumente müssen ordnungsgemäß aufbewahrt werden.|დოკუმენტები წესის შესაბამისად უნდა ინახებოდეს.
+B1|1035|Die ortsübliche Miete liegt über unserem Budget.|ამ ადგილას მიღებული ქირა ჩვენს ბიუჯეტს აღემატება.
+B1|1036|Die beiden Projekte laufen parallel und nutzen dieselben Daten.|ორივე პროექტი პარალელურად მიმდინარეობს და ერთსა და იმავე მონაცემებს იყენებს.
+B1|1038|Für diese Beratung brauchen wir qualifiziertes Personal.|ამ კონსულტაციისთვის კვალიფიციური პერსონალი გვჭირდება.
+B1|1039|Wir sollten einen realistischen Termin vereinbaren.|რეალისტური ვადა უნდა შევათანხმოთ.
+B1|1040|Sie besucht regelmäßig einen Deutschkurs.|ის რეგულარულად დადის გერმანული ენის კურსზე.
+B1|1042|Auch bei Streit bleibt er respektvoll.|კამათის დროსაც ის პატივისცემით იქცევა.
+B1|1044|Bitte bleiben Sie in der Diskussion sachlich.|გთხოვთ, დისკუსიის დროს ფაქტებზე დაფუძნებულად ისაუბროთ.
+B1|1045|Zu wenig Schlaf kann der Gesundheit schädlich sein.|ძილის ნაკლებობა შეიძლება ჯანმრთელობისთვის საზიანო იყოს.
+B1|1047|Bei ihrem ersten Vortrag wirkte sie erstaunlich selbstbewusst.|პირველი მოხსენებისას ის საოცრად თავდაჯერებულად გამოიყურებოდა.
+B1|1048|Selbstverständlich helfe ich dir beim Umzug.|რა თქმა უნდა, გადასვლაში დაგეხმარები.
+B1|1051|Das Projekt hat auch eine soziale Bedeutung.|პროექტს სოციალური მნიშვნელობაც აქვს.
+B1|1052|Lies den Vertrag sorgfältig, bevor du unterschreibst.|ხელმოწერამდე ხელშეკრულება გულდასმით წაიკითხე.
+B1|1053|Nach dem Urlaub war ihre Stimmung spürbar besser.|შვებულების შემდეგ მისი განწყობა შესამჩნევად უკეთესი იყო.
+B1|1054|Für manche Ausbildungen gibt es staatliche Unterstützung.|ზოგი პროფესიული სწავლისთვის სახელმწიფო მხარდაჭერა არსებობს.
+B1|1055|Er ist ständig unterwegs und hat selten Zeit zu Hause.|ის მუდმივად გზაშია და სახლში იშვიათად აქვს დრო.
+B1|1056|Für diese Behauptung gibt es keine stichhaltigen Beweise.|ამ მტკიცებისთვის საფუძვლიანი მტკიცებულებები არ არსებობს.
+B1|1057|Die Regeln für den Zugang sind ziemlich streng.|დაშვების წესები საკმაოდ მკაცრია.
+B1|1058|Sie erklärte das Problem klar und strukturiert.|მან პრობლემა მკაფიოდ და სტრუქტურირებულად განმარტა.
+B1|1059|Wegen eines technischen Fehlers wurde die Sitzung unterbrochen.|ტექნიკური შეცდომის გამო სხდომა შეწყდა.
+B1|1060|Theoretisch ist der Plan möglich, praktisch aber sehr teuer.|თეორიულად გეგმა შესაძლებელია, პრაქტიკულად კი ძალიან ძვირია.
+B1|1061|Die Entscheidung hatte tiefgreifende Folgen für die Region.|ამ გადაწყვეტილებამ რეგიონზე ღრმა გავლენა მოახდინა.
+B1|1062|In unserer Gruppe gehen wir tolerant miteinander um.|ჩვენს ჯგუფში ერთმანეთს შემწყნარებლობით ვექცევით.
+B1|1064|Nach mehreren Nachtschichten fühlte sie sich überfordert.|რამდენიმე ღამის ცვლის შემდეგ თავს გადატვირთულად გრძნობდა.
+B1|1065|Diese zusätzliche Kontrolle ist in dem Fall überflüssig.|ამ შემთხვევაში დამატებითი შემოწმება ზედმეტია.
+B1|1066|Seine Erklärung war verständlich und überzeugend.|მისი განმარტება გასაგები და დამაჯერებელი იყო.
+B1|1067|Für das umfangreiche Projekt benötigen wir mehr Zeit.|მასშტაბური პროექტისთვის მეტი დრო გვჭირდება.
+B1|1068|Die Untersuchung soll alle wichtigen Aspekte umfassend betrachten.|კვლევამ ყველა მნიშვნელოვანი ასპექტი სრულყოფილად უნდა განიხილოს.
+B1|1069|Bitte informieren Sie uns umgehend über Änderungen.|გთხოვთ, ცვლილებების შესახებ დაუყოვნებლივ გვაცნობოთ.
+B1|1072|Du musst unbedingt vor der Abfahrt deine Fahrkarte prüfen.|გამგზავრებამდე ბილეთი აუცილებლად უნდა შეამოწმო.
+B1|1073|Der unerwartete Besuch hat uns sehr gefreut.|მოულოდნელმა სტუმრობამ ძალიან გაგვახარა.
+B1|1074|Die Entscheidung war gegenüber den anderen Bewerbern ungerecht.|ეს გადაწყვეტილება სხვა კანდიდატების მიმართ უსამართლო იყო.
+B1|1076|Bei diesem Sturm war die Verspätung unvermeidlich.|ამ ქარიშხლის პირობებში დაგვიანება გარდაუვალი იყო.
+B1|1077|Die Erklärung blieb für die Anfänger unverständlich.|განმარტება დამწყებთათვის გაუგებარი დარჩა.
+B1|1080|Die Maßnahme muss verhältnismäßig sein.|ზომა პროპორციული უნდა იყოს.
+B1|1081|Unsere Ansprechpartnerin ist freundlich und verlässlich.|ჩვენი საკონტაქტო პირი მეგობრული და საიმედოა.
+B1|1082|Es wäre vernünftig, vor dem Kauf die Preise zu vergleichen.|გონივრული იქნებოდა, ყიდვამდე ფასები შეგვედარებინა.
+B1|1085|Bitte behandeln Sie diese Informationen vertraulich.|გთხოვთ, ამ ინფორმაციას კონფიდენციალურად მოეპყროთ.
+B1|1086|Die beiden Familien sind miteinander verwandt.|ეს ორი ოჯახი ერთმანეთის ნათესავია.
+B1|1087|Das kulturelle Angebot in der Stadt ist vielfältig.|ქალაქის კულტურული შეთავაზებები მრავალფეროვანია.
+B1|1089|Alle benötigten Unterlagen sind bereits vorhanden.|ყველა საჭირო დოკუმენტი უკვე არსებობს.
+B1|1090|Die vorläufige Entscheidung wird nächste Woche überprüft.|დროებით გადაწყვეტილებას მომავალ კვირას გადაამოწმებენ.
+B1|1091|Der Zug kommt voraussichtlich mit zehn Minuten Verspätung an.|მატარებელი სავარაუდოდ ათი წუთით დაიგვიანებს.
+B1|1092|Für den Erfolg ist die Zusammenarbeit wesentlich.|წარმატებისთვის თანამშრომლობა არსებითად მნიშვნელოვანია.
+B1|1093|Dieses Material ist besonders widerstandsfähig gegen Feuchtigkeit.|ეს მასალა ტენის მიმართ განსაკუთრებით გამძლეა.
+B1|1094|Die neue Behandlung war bei vielen Patienten wirksam.|ახალი მკურნალობა ბევრ პაციენტთან ეფექტური აღმოჩნდა.
+B1|1097|Die zeitliche Planung muss an die Prüfungstermine angepasst werden.|დროითი გეგმა გამოცდების თარიღებს უნდა მოერგოს.
+B1|1098|Sie arbeitet zielgerichtet auf ihren Abschluss hin.|ის მიზანმიმართულად მუშაობს დიპლომის მისაღებად.
+B1|1100|Für die Reparatur ist der Vermieter zuständig.|შეკეთებაზე პასუხისმგებელი გამქირავებელია.
+B1|1101|Für kurze Strecken ist das Fahrrad eine zweckmäßige Lösung.|მოკლე მანძილებისთვის ველოსიპედი მიზანშეწონილი გამოსავალია.
+B1|1134|Entgegen unserer Erwartung blieb das Wetter trocken.|ჩვენი მოლოდინის საწინააღმდეგოდ ამინდი უნალექო დარჩა.
+B1|1135|Entsprechend der Vereinbarung bezahlen wir in zwei Raten.|შეთანხმების შესაბამისად თანხას ორ ნაწილად გადავიხდით.
+B1|1137|Genauso habe ich es gemacht, und es hat funktioniert.|ზუსტად ასე გავაკეთე და იმუშავა.
+B1|1138|Du wünschst mir viel Erfolg? Danke, gleichfalls!|წარმატებას მისურვებ? მადლობა, შენც ასევე!
+B1|1140|Ich bin grad im Bus und rufe später zurück.|ახლა ავტობუსში ვარ და მოგვიანებით გადმოგირეკავ.
+B1|1142|Hierbei ist besonders auf den Datenschutz zu achten.|ამ შემთხვევაში განსაკუთრებული ყურადღება მონაცემთა დაცვას უნდა მიექცეს.
+B1|1144|Hinsichtlich der Kosten brauchen wir weitere Informationen.|რაც შეეხება ხარჯებს, დამატებითი ინფორმაცია გვჭირდება.
+B1|1146|Die Straße war gesperrt; infolgedessen kamen wir zu spät.|გზა გადაკეტილი იყო და ამის შედეგად დავაგვიანეთ.
+B1|1148|Jedenfalls werde ich mich noch einmal bei dir melden.|ყოველ შემთხვევაში, კიდევ ერთხელ დაგიკავშირდები.
+B1|1153|Der Vorschlag wurde mehrheitlich angenommen.|წინადადება ხმათა უმრავლესობით მიიღეს.
+B1|1156|Nebenbei erfährt man beim Praktikum viele nützliche Dinge.|სხვათა შორის, პრაქტიკის დროს ბევრ სასარგებლო რამეს სწავლობ.
+B1|1157|Ich kann heute nicht kommen; ich bin nämlich krank.|დღეს მოსვლა არ შემიძლია, რადგან ავად ვარ.
+B1|1161|Sie war regelrecht begeistert von dem Konzert.|კონცერტით ის მართლაც აღფრთოვანებული იყო.
+B1|1162|Nach der Renovierung fühlten wir uns rundum wohl.|რემონტის შემდეგ თავს ყოველმხრივ კომფორტულად ვგრძნობდით.
+B1|1163|Die Lösung ist scheinbar einfach, aber in Wirklichkeit kompliziert.|გამოსავალი ერთი შეხედვით მარტივია, სინამდვილეში კი რთული.
+B1|1165|Sie hat den Bericht selbst verfasst.|ანგარიში მან თავად დაწერა.
+B1|1170|Soweit ich weiß, beginnt der Kurs im Oktober.|რამდენადაც ვიცი, კურსი ოქტომბერში იწყება.
+B1|1171|Wir sind sowieso in der Nähe und können vorbeikommen.|ისედაც ახლოს ვართ და შეგვიძლია შემოვიაროთ.
+B1|1177|Üblicherweise dauert die Bearbeitung etwa eine Woche.|ჩვეულებრივ განაცხადის დამუშავება დაახლოებით ერთ კვირას გრძელდება.
+B1|1181|Die neue Wohnung ist vergleichsweise günstig.|ახალი ბინა შედარებით იაფია.
+B1|1183|Vor allem brauchen wir jetzt eine klare Entscheidung.|უპირველეს ყოვლისა, ახლა მკაფიო გადაწყვეტილება გვჭირდება.
+B1|1184|Vorerst bleibt die Schule wegen der Bauarbeiten geschlossen.|ჯერჯერობით სკოლა სამშენებლო სამუშაოების გამო დაკეტილი რჩება.
+B1|1187|Wenigstens haben wir den letzten Zug noch erreicht.|მაინც მოვასწარით ბოლო მატარებელს.
+B1|1188|Die Eltern helfen den Kindern, die wiederum ihren Großeltern helfen.|მშობლები შვილებს ეხმარებიან, შვილები კი თავის მხრივ ბებია-ბაბუას.
+B1|1189|Sie studiert und arbeitet zugleich in einem Café.|ის სწავლობს და ამავე დროს კაფეშიც მუშაობს.
+B1|1192|Zunehmend entscheiden sich Menschen für das Fahrrad.|თანდათან უფრო მეტი ადამიანი ირჩევს ველოსიპედს.
+B1|1193|Für das Seminar müssen wir zusätzlich einen Raum buchen.|სემინარისთვის დამატებით ოთახი უნდა დავჯავშნოთ.
+B1|1194|Zwischendurch machte sie eine kurze Pause.|შუალედში მან მცირე შესვენება გააკეთა.
+B1|1232|Viele Menschen entscheiden sich gegen ein eigenes Auto.|ბევრი ადამიანი პირადი ავტომობილის ყიდვაზე უარს ამბობს.
+B1|1244|Nach langer Diskussion kamen wir zum Schluss, dass der Plan zu teuer ist.|ხანგრძლივი განხილვის შემდეგ დავასკვნათ, რომ გეგმა მეტისმეტად ძვირია.
+B1|1252|Dass wir den Fehler korrigieren müssen, steht außer Frage.|ეჭვს არ იწვევს, რომ შეცდომა უნდა გამოვასწოროთ.
+B1|1253|Bei der Sitzung stand die Sicherheit der Kinder im Mittelpunkt.|სხდომაზე ყურადღების ცენტრში ბავშვების უსაფრთხოება იყო.
+B1|1255|Unter diesen Umständen können wir das Treffen nicht durchführen.|ამ გარემოებებში შეხვედრას ვერ ჩავატარებთ.
+B1|1256|Auf Dauer ist die tägliche Fahrt von drei Stunden zu anstrengend.|ხანგრძლივ პერსპექტივაში ყოველდღიურად სამი საათის მგზავრობა მეტისმეტად დამღლელია.
+B1|1257|In erster Linie geht es uns um die Gesundheit der Mitarbeitenden.|ჩვენთვის უპირველეს ყოვლისა თანამშრომლების ჯანმრთელობაა მნიშვნელოვანი.
+B1|1258|Du kannst das Projekt auf eigene Verantwortung durchführen.|პროექტის განხორციელება საკუთარი პასუხისმგებლობით შეგიძლია.
+B1|1261|In der Zwischenzeit hat sich die Lage deutlich verbessert.|ამასობაში მდგომარეობა საგრძნობლად გაუმჯობესდა.
+B1|1262|Am Ende des Tages müssen wir eine gemeinsame Lösung finden.|საბოლოო ჯამში საერთო გამოსავალი უნდა ვიპოვოთ.
+B1|1263|Zu diesem Zweck haben wir eine zusätzliche Schulung organisiert.|ამ მიზნით დამატებითი ტრენინგი მოვაწყვეთ.
+B1|1266|Die Behörde nahm die Beschwerde zur Kenntnis.|უწყებამ საჩივარი ცნობად მიიღო.
+B1|1270|Im Bus gibt es auf jeden zweiten Sitzplatz einen Hinweis.|ავტობუსში ყოველ მეორე დასაჯდომ ადგილზე საინფორმაციო წარწერაა.
+B1|1273|Nimm für alle Fälle einen Regenschirm mit.|ყოველი შემთხვევისთვის ქოლგა წაიღე.
+B2|0406|Ihre Neigung zu komplizierten Lösungen macht die Planung schwierig.|მისი მიდრეკილება რთული გამოსავლებისკენ დაგეგმვას ართულებს.
+B2|0407|Die Neugestaltung des Parks soll mehr Platz für Kinder schaffen.|პარკის ხელახალი დიზაინით ბავშვებისთვის მეტი სივრცე უნდა შეიქმნას.
+B2|0408|Die Neutralität der Vermittlerin war für beide Seiten entscheidend.|შუამავლის ნეიტრალიტეტი ორივე მხარისთვის გადამწყვეტი იყო.
+B2|0411|Als weitere Option kommt eine digitale Beratung infrage.|კიდევ ერთ ვარიანტად ონლაინ კონსულტაცია განიხილება.
+B2|0412|Die Orientierungshilfe erklärt den neuen Studierenden den Campus.|საორიენტაციო გზამკვლევი ახალ სტუდენტებს კამპუსს აცნობს.
+B2|0413|Die Partnerschaft zwischen den Schulen besteht seit zehn Jahren.|სკოლებს შორის პარტნიორობა უკვე ათი წელია არსებობს.
+B2|0414|Die Personalabteilung prüft die eingegangenen Bewerbungen.|კადრების განყოფილება შემოსულ განაცხადებს ამოწმებს.
+B2|0415|Gezielte Personalentwicklung fördert die Fähigkeiten der Beschäftigten.|პერსონალის მიზნობრივი განვითარება თანამშრომლების უნარებს აძლიერებს.
+B2|0417|Die Pflegebedürftigkeit wird anhand des individuellen Hilfebedarfs beurteilt.|მოვლის საჭიროებას ინდივიდუალური დახმარების საჭიროების მიხედვით აფასებენ.
+B2|0418|Die Planbarkeit des Projekts hängt von zuverlässigen Lieferungen ab.|პროექტის წინასწარ დაგეგმვის შესაძლებლობა საიმედო მიწოდებაზეა დამოკიდებული.
+B2|0419|Langfristige Verträge schaffen mehr Planungssicherheit.|გრძელვადიანი ხელშეკრულებები დაგეგმვის მეტ სტაბილურობას ქმნის.
+B2|0420|Die Plattform ermöglicht den Austausch zwischen Forschenden.|პლატფორმა მკვლევრებს შორის ინფორმაციის გაცვლას უზრუნველყოფს.
+B2|0421|Prävention spielt bei vielen Erkrankungen eine wichtige Rolle.|პრევენციას მრავალი დაავადების შემთხვევაში მნიშვნელოვანი როლი აქვს.
+B2|0423|Auch am Arbeitsplatz muss die Privatsphäre respektiert werden.|სამუშაო ადგილზეც უნდა იყოს პატივცემული პირადი სივრცე.
+B2|0425|Die Projektarbeit verlangt eine gute Abstimmung im Team.|პროექტზე მუშაობა გუნდში კარგ კოორდინაციას მოითხოვს.
+B2|0427|Die Qualitätssicherung überprüft jeden Produktionsschritt.|ხარისხის უზრუნველყოფის სამსახური წარმოების ყოველ ეტაპს ამოწმებს.
+B2|0430|Welche Rechtsfolge ein Verstoß hat, hängt vom Einzelfall ab.|დარღვევის სამართლებრივი შედეგი კონკრეტულ შემთხვევაზეა დამოკიდებული.
+B2|0431|Für die Datennutzung fehlt noch eine eindeutige Rechtsgrundlage.|მონაცემების გამოყენებისთვის ჯერ მკაფიო სამართლებრივი საფუძველი არ არსებობს.
+B2|0433|Die Rechtsvorschrift enthält besondere Anforderungen für Betriebe.|სამართლებრივი ნორმა საწარმოებისთვის სპეციალურ მოთხოვნებს შეიცავს.
+B2|0434|Die Rechtswidrigkeit der Maßnahme wird derzeit gerichtlich geprüft.|ამ ზომის უკანონობას ამჟამად სასამართლო ამოწმებს.
+B2|0435|Durch die Regelmäßigkeit des Trainings verbesserte sich ihre Ausdauer.|ვარჯიშის რეგულარულობის შედეგად მისი გამძლეობა გაუმჯობესდა.
+B2|0436|Nach dem Unfall begann für ihn eine längere Rehabilitation.|ავარიის შემდეგ მისთვის ხანგრძლივი რეაბილიტაცია დაიწყო.
+B2|0439|Seine hohe Risikobereitschaft führte nicht immer zu guten Entscheidungen.|რისკზე წასვლის მაღალი მზადყოფნა მას ყოველთვის კარგ გადაწყვეტილებებამდე არ მიჰყავდა.
+B2|0440|Rücksichtnahme auf andere macht das Zusammenleben einfacher.|სხვების გათვალისწინება თანაცხოვრებას აადვილებს.
+B2|0441|Ihre Rücktrittserklärung überraschte die gesamte Belegschaft.|მისმა გადადგომის განცხადებამ მთელი კოლექტივი გააოცა.
+B2|0442|Für die Bewertung der Unterlagen ist besondere Sachkenntnis nötig.|დოკუმენტების შესაფასებლად განსაკუთრებული პროფესიული ცოდნაა საჭირო.
+B2|0443|Bevor wir entscheiden, müssen wir die Sachlage vollständig klären.|გადაწყვეტილებამდე საქმის ვითარება სრულად უნდა გავარკვიოთ.
+B2|0444|Die Schadstoffbelastung der Luft wird täglich gemessen.|ჰაერის მავნე ნივთიერებებით დაბინძურებას ყოველდღიურად ზომავენ.
+B2|0446|Die Schwankung des Wechselkurses erschwert die Kalkulation.|გაცვლითი კურსის რყევა გამოთვლას ართულებს.
+B2|0449|Selbstdisziplin hilft dabei, langfristige Ziele zu erreichen.|თვითდისციპლინა გრძელვადიანი მიზნების მიღწევაში გვეხმარება.
+B2|0450|Selbstverantwortung bedeutet auch, eigene Fehler zuzugeben.|პირადი პასუხისმგებლობა საკუთარი შეცდომების აღიარებასაც ნიშნავს.
+B2|0451|Durch das Feedback änderte sich ihre Selbstwahrnehmung.|უკუკავშირის შედეგად საკუთარი თავის აღქმა შეეცვალა.
+B2|0453|Als zusätzliche Sicherheitsmaßnahme wurde der Zugang kontrolliert.|უსაფრთხოების დამატებითი ზომის სახით შესასვლელი გააკონტროლეს.
+B2|0454|Bei der Prüfung der Anträge ist besondere Sorgfalt erforderlich.|განაცხადების შემოწმებისას განსაკუთრებული გულისხმიერებაა საჭირო.
+B2|0456|Ihre Sprachkompetenz ermöglicht ihr die Mitarbeit in internationalen Teams.|ენობრივი კომპეტენცია მას საერთაშორისო გუნდებში მუშაობის საშუალებას აძლევს.
+B2|0457|Die Stabilität des Systems wurde nach dem Update erneut getestet.|განახლების შემდეგ სისტემის სტაბილურობა ხელახლა გამოცადეს.
+B2|0459|Für die Studie wurde eine Stichprobe von hundert Personen ausgewählt.|კვლევისთვის ასი ადამიანისგან შემდგარი შერჩევითი ნიმუში შეარჩიეს.
+B2|0463|Zur Stressbewältigung helfen ihr feste Pausen und Bewegung.|სტრესთან გამკლავებაში მას დაგეგმილი შესვენებები და მოძრაობა ეხმარება.
+B2|0464|Die Strukturschwäche der Region zeigt sich am Mangel an Arbeitsplätzen.|რეგიონის სტრუქტურული სისუსტე სამუშაო ადგილების ნაკლებობაში ჩანს.
+B2|0465|Die Subvention für den öffentlichen Verkehr wurde verlängert.|საზოგადოებრივი ტრანსპორტის სუბსიდია გახანგრძლივდა.
+B2|0466|Eine Teilnahmebedingung ist die rechtzeitige Anmeldung.|მონაწილეობის ერთ-ერთი პირობა დროული რეგისტრაციაა.
+B2|0467|Die Teilzeitbeschäftigung lässt ihm mehr Zeit für die Familie.|ნახევარ განაკვეთზე მუშაობა ოჯახისთვის მეტ დროს უტოვებს.
+B2|0468|Die Tendenz zu steigenden Preisen hält weiter an.|ფასების ზრდის ტენდენცია გრძელდება.
+B2|0473|Die Übereinstimmung der beiden Berichte hat uns überrascht.|ორი ანგარიშის დამთხვევამ გაგვაოცა.
+B2|0475|Die Umgestaltung des Platzes beginnt nach den Sommerferien.|მოედნის გარდაქმნა ზაფხულის არდადეგების შემდეგ დაიწყება.
+B2|0477|Finanzielle Unabhängigkeit ist eines ihrer wichtigsten Ziele.|ფინანსური დამოუკიდებლობა მისი ერთ-ერთი მთავარი მიზანია.
+B2|0478|Die Ungleichheit beim Zugang zu Bildung muss verringert werden.|განათლებაზე ხელმისაწვდომობის უთანასწორობა უნდა შემცირდეს.
+B2|0479|Die Unklarheit über den Termin führte zu mehreren Rückfragen.|თარიღის გაურკვევლობამ რამდენიმე დამატებითი შეკითხვა გამოიწვია.
+B2|0481|Dauernde Unterforderung kann ebenso belastend sein wie Überforderung.|მუდმივი არასაკმარისი დატვირთვაც შეიძლება ისეთივე დამღლელი იყოს, როგორც გადატვირთვა.
+B2|0482|Der Unterstützungsbedarf wird in einem persönlichen Gespräch ermittelt.|დახმარების საჭიროებას პირადი გასაუბრების დროს ადგენენ.
+B2|0483|Die Unterversorgung mit Medikamenten belastet die Region.|მედიკამენტებით არასაკმარისი უზრუნველყოფა რეგიონს მძიმე მდგომარეობაში აყენებს.
+B2|0485|Die Veränderungsbereitschaft im Team ist deutlich gestiegen.|გუნდში ცვლილებებისადმი მზაობა საგრძნობლად გაიზარდა.
+B2|0486|Seine Veranlagung für Musik zeigte sich schon als Kind.|მისი მუსიკისადმი მიდრეკილება ბავშვობაშივე გამოვლინდა.
+B2|0487|Das Verantwortungsbewusstsein der Mitarbeitenden ist stark ausgeprägt.|თანამშრომლების პასუხისმგებლობის გრძნობა ძლიერია.
+B2|0488|Die Verbindlichkeit der Zusage wurde schriftlich bestätigt.|დაპირების სავალდებულო ხასიათი წერილობით დაადასტურეს.
+B2|0489|Der Verbesserungsvorschlag wird im nächsten Teamtreffen besprochen.|გაუმჯობესების წინადადებას გუნდის მომდევნო შეხვედრაზე განიხილავენ.
+B2|0491|Eine Grafik kann zur Verdeutlichung der Ergebnisse beitragen.|გრაფიკი შეიძლება შედეგების უფრო ნათლად ახსნას დაეხმაროს.
+B2|0492|Die Vereinbarkeit von Familie und Beruf ist ihr sehr wichtig.|ოჯახისა და პროფესიის შეთავსება მისთვის ძალიან მნიშვნელოვანია.
+B2|0497|Zur Verhütung von Unfällen werden Schutzmaßnahmen eingeführt.|უბედური შემთხვევების თავიდან ასაცილებლად დამცავ ზომებს იღებენ.
+B2|0498|Seine Verletzlichkeit zeigte sich erst in dem vertraulichen Gespräch.|მისი მოწყვლადობა მხოლოდ კონფიდენციალურ საუბარში გამოჩნდა.
+B2|0499|Die Vernachlässigung der Wartung führte zu einem Defekt.|ტექნიკური მოვლის უგულებელყოფამ დაზიანება გამოიწვია.
+B2|0500|Die Vernetzung der Einrichtungen erleichtert den Informationsaustausch.|დაწესებულებების დაკავშირება ინფორმაციის გაცვლას აადვილებს.
+B2|0504|Eine verlässliche Vertrauensbasis entsteht nicht über Nacht.|საიმედო ნდობის საფუძველი ერთ ღამეში არ იქმნება.
+B2|0506|Die Verweigerung der Auskunft wurde schriftlich begründet.|ინფორმაციის გაცემაზე უარი წერილობით დაასაბუთეს.
+B2|0507|Die Verwertung alter Geräte muss umweltgerecht erfolgen.|ძველი მოწყობილობების გადამუშავება გარემოს დაცვითი წესების შესაბამისად უნდა მოხდეს.
+B2|0508|Die Vielfalt der Meinungen bereichert die Diskussion.|მოსაზრებების მრავალფეროვნება დისკუსიას ამდიდრებს.
+B2|0510|Vorbeugung ist bei manchen Krankheiten besonders wirksam.|ზოგი დაავადების შემთხვევაში პრევენცია განსაკუთრებით ეფექტურია.
+B2|0511|Die Vorhersage für das Wochenende ist noch unsicher.|შაბათ-კვირის პროგნოზი ჯერ გაურკვეველია.
+B2|0513|Die Wahrscheinlichkeit eines Ausfalls ist laut Bericht gering.|ანგარიშის მიხედვით შეფერხების ალბათობა მცირეა.
+B2|0514|Die Wechselwirkung zwischen Schlaf und Stress wird intensiv erforscht.|ძილსა და სტრესს შორის ურთიერთზემოქმედება ინტენსიურად იკვლევა.
+B2|0517|Die Widersprüchlichkeit seiner Aussagen fiel sofort auf.|მისი განცხადებების ურთიერთგამომრიცხავი ხასიათი მაშინვე შესამჩნევი გახდა.
+B2|0518|Ihre Willensstärke half ihr durch eine schwierige Zeit.|მისი ნებისყოფა რთული პერიოდის გადალახვაში დაეხმარა.
+B2|0520|Die Wissenschaftlichkeit der Methode wird kritisch geprüft.|მეთოდის მეცნიერულობას კრიტიკულად ამოწმებენ.
+B2|0521|Die Zahlungsfähigkeit des Unternehmens wird regelmäßig überprüft.|კომპანიის გადახდისუნარიანობა რეგულარულად მოწმდება.
+B2|0522|Eine klare Zielsetzung erleichtert die Zusammenarbeit.|მიზნის მკაფიო განსაზღვრა თანამშრომლობას აადვილებს.
+B2|0523|Die Zivilgesellschaft beteiligte sich aktiv an der Debatte.|სამოქალაქო საზოგადოება დებატებში აქტიურად მონაწილეობდა.
+B2|0524|Das Gefühl der Zugehörigkeit stärkt den Zusammenhalt der Gruppe.|კუთვნილების განცდა ჯგუფის ერთიანობას აძლიერებს.
+B2|0527|Vor der Anschaffung müssen wir die Zweckmäßigkeit prüfen.|შეძენამდე მიზანშეწონილობა უნდა შევამოწმოთ.
+B2|0528|Die Zwischenbilanz fällt nach sechs Monaten positiv aus.|ექვსი თვის შემდეგ შუალედური შედეგების შეჯამება დადებითია.
+C1|0164|Der Kostenrahmen für die Sanierung wurde deutlich überschritten.|რეკონსტრუქციისთვის განსაზღვრულ ხარჯების ლიმიტს საგრძნობლად გადააჭარბეს.
+C1|0180|Als Meinungsführer beeinflusst er die öffentliche Debatte.|როგორც საზოგადოებრივი აზრის ლიდერი, ის საჯარო დებატებზე გავლენას ახდენს.
+C1|0182|Der Merkmalskatalog enthält alle Kriterien für die Auswahl.|ნიშან-თვისებების ჩამონათვალი შერჩევის ყველა კრიტერიუმს შეიცავს.
+C1|0187|Der Mitwirkungsanspruch der Betroffenen wird im Verfahren geprüft.|პროცედურაში დაზარალებულთა მონაწილეობის უფლების მოთხოვნას ამოწმებენ.
+C1|0190|Der Nachvollzug des Rechenwegs machte den Fehler sichtbar.|გამოთვლის ეტაპების გააზრებულმა გამეორებამ შეცდომა გამოავლინა.
+C1|0197|Der Oberbegriff umfasst mehrere unterschiedliche Erscheinungsformen.|ზოგადი ცნება რამდენიმე განსხვავებულ გამოვლინებას მოიცავს.
+C1|0204|Für diesen Problemfall wurde eine eigene Lösung entwickelt.|ამ პრობლემური შემთხვევისთვის ცალკე გამოსავალი შეიმუშავეს.
+C1|0206|Der Querschnitt des Baumstamms zeigt mehrere Jahresringe.|ხის ღეროს განივ ჭრილზე რამდენიმე წლიური რგოლი ჩანს.
+C1|0210|Der Rechtsgrundsatz wurde bei der Entscheidung ausdrücklich berücksichtigt.|გადაწყვეტილების მიღებისას სამართლის პრინციპი პირდაპირ გაითვალისწინეს.
+C1|0217|Ein möglicher Regressanspruch wird erst nach der Prüfung bewertet.|შესაძლო რეგრესულ მოთხოვნის უფლებას მხოლოდ შემოწმების შემდეგ შეაფასებენ.
+C1|0219|Die Universität soll ein Resonanzraum für neue gesellschaftliche Ideen sein.|უნივერსიტეტი ახალი საზოგადოებრივი იდეების გამოხმაურების სივრცე უნდა იყოს.
+C1|0220|Der Richtungswechsel in der Strategie kam für viele unerwartet.|სტრატეგიის მიმართულების ცვლილება ბევრისთვის მოულოდნელი აღმოჩნდა.
+C1|0225|Ohne klaren Sachbezug bleibt das Argument wenig überzeugend.|მკაფიო საგნობრივი კავშირის გარეშე არგუმენტი ნაკლებად დამაჯერებელია.
+C1|0227|Der Schadenersatzanspruch wurde im Verfahren gesondert behandelt.|ზიანის ანაზღაურების მოთხოვნის უფლება პროცესში ცალკე განიხილეს.
+C1|0228|Mit diesem Satz setzte die Autorin einen deutlichen Schlusspunkt.|ამ წინადადებით ავტორმა მკაფიო დასკვნითი წერტილი დასვა.
+C1|0231|Im Schwerpunktsatz fasst der Autor seine zentrale These zusammen.|მთავარი აზრის წინადადებაში ავტორი ცენტრალურ თეზისს აჯამებს.
+C1|0233|Der Sinngehalt dieser Aussage erschließt sich erst aus dem Kontext.|ამ განცხადების შინაარსობრივი აზრი მხოლოდ კონტექსტიდან ხდება გასაგები.
+C1|0234|Ohne den Sinnzusammenhang lässt sich die Passage leicht missverstehen.|აზრობრივი კავშირის გარეშე ეს მონაკვეთი ადვილად შეიძლება არასწორად გაიგო.
+C1|0235|Für diesen Sonderfall gelten abweichende Bestimmungen.|ამ გამონაკლის შემთხვევაში განსხვავებული დებულებები მოქმედებს.
+C1|0236|Der befürchtete Sozialabbau führte zu öffentlichen Protesten.|სოციალური დაცვის მოსალოდნელმა შემცირებამ საჯარო პროტესტი გამოიწვია.
+C1|0237|Ein Sozialausgleich soll besonders belastete Haushalte entlasten.|სოციალური კომპენსაცია განსაკუთრებით დატვირთულ ოჯახებს უნდა დაეხმაროს.
+C1|0239|Erst ein Standpunktwechsel machte den Kompromiss möglich.|მხოლოდ პოზიციის შეცვლამ გახადა კომპრომისი შესაძლებელი.
+C1|0241|Der Steuerungsmechanismus reagiert auf Veränderungen der Temperatur.|მართვის მექანიზმი ტემპერატურის ცვლილებებზე რეაგირებს.
+C1|0244|Der geplante Subventionsabbau stößt bei den Betrieben auf Kritik.|დაგეგმილი სუბსიდიების შემცირება საწარმოების კრიტიკას იწვევს.
+C1|0246|Der Technologietransfer zwischen Forschung und Industrie wurde ausgebaut.|კვლევასა და ინდუსტრიას შორის ტექნოლოგიების გადაცემა გააფართოეს.
+C1|0247|Dieser Teilaspekt wird im Abschlussbericht ausführlicher behandelt.|ამ ცალკეულ ასპექტს საბოლოო ანგარიშში უფრო ვრცლად განიხილავენ.
+C1|0248|Ein möglicher Teilhabeanspruch muss im jeweiligen Kontext geprüft werden.|მონაწილეობის შესაძლო უფლების მოთხოვნა შესაბამის კონტექსტში უნდა შემოწმდეს.
+C1|0249|Der Teilnehmerkreis wurde auf Fachleute aus drei Ländern erweitert.|მონაწილეთა წრე სამი ქვეყნის სპეციალისტებით გააფართოეს.
+C1|0250|Dieser Themenkomplex wird in mehreren Seminaren behandelt.|საკითხთა ეს ჯგუფი რამდენიმე სემინარში განიხილება.
+C1|0251|Der plötzliche Themenwechsel irritierte einige Zuhörer.|თემის მოულოდნელმა შეცვლამ ზოგი მსმენელი დააბნია.
+C1|0252|Der Toleranzspielraum der Messung ist sehr gering.|გაზომვის დასაშვები გადახრის ფარგლები ძალიან მცირეა.
+C1|0254|Dieser Umkehrschluss ist ohne weitere Begründung nicht zwingend.|ასეთი საპირისპირო დასკვნა დამატებითი დასაბუთების გარეშე აუცილებელი არ არის.
+C1|0255|Der Umsetzungsbedarf ist nach der Evaluation deutlich gestiegen.|შეფასების შემდეგ განხორციელების საჭიროება საგრძნობლად გაიზარდა.
+C1|0256|Der Umsetzungsplan enthält konkrete Termine und Zuständigkeiten.|განხორციელების გეგმა კონკრეტულ ვადებსა და პასუხისმგებელ პირებს შეიცავს.
+C1|0257|Dem Reformvorschlag fehlt noch ein tragfähiger theoretischer Unterbau.|რეფორმის წინადადებას ჯერ მყარი თეორიული საფუძველი აკლია.
+C1|0258|Der Unterlassungsanspruch soll in einem gesonderten Verfahren geprüft werden.|ქმედების შეწყვეტის მოთხოვნის უფლებას ცალკე პროცესში შეამოწმებენ.
+C1|0260|Der Unterrichtsentwurf berücksichtigt unterschiedliche Lernvoraussetzungen.|გაკვეთილის გეგმის მონახაზი სწავლის განსხვავებულ წინაპირობებს ითვალისწინებს.
+C1|0261|Der Untersuchungsgegenstand wurde vor Beginn der Studie klar definiert.|კვლევის საგანი კვლევის დაწყებამდე მკაფიოდ განსაზღვრეს.
+C1|0262|Ein direkter Ursachenzusammenhang ließ sich nicht nachweisen.|პირდაპირი მიზეზობრივი კავშირის დამტკიცება ვერ მოხერხდა.
+C1|0263|Der Verantwortungsbereich jeder Abteilung ist schriftlich festgelegt.|თითოეული განყოფილების პასუხისმგებლობის სფერო წერილობითაა განსაზღვრული.
+C1|0265|Der Verfahrensablauf wurde für alle Beteiligten transparent dargestellt.|პროცედურის მიმდინარეობა ყველა მონაწილისთვის გამჭვირვალედ წარმოადგინეს.
+C1|0266|Ein Verfahrensfehler führte zur erneuten Prüfung des Antrags.|პროცედურულმა შეცდომამ განაცხადის ხელახალი შემოწმება გამოიწვია.
+C1|0267|Der Verfassungsgrundsatz wurde in der Debatte mehrfach angeführt.|დებატებში კონსტიტუციური პრინციპი რამდენჯერმე მოიხსენიეს.
+C1|0268|Ohne gemeinsamen Vergleichsmaßstab sind die Ergebnisse schwer zu bewerten.|შედარების საერთო საზომის გარეშე შედეგების შეფასება რთულია.
+C1|0269|Beide Seiten nutzten den verbleibenden Verhandlungsspielraum.|ორივე მხარემ მოლაპარაკების დარჩენილი შესაძლებლობები გამოიყენა.
+C1|0270|Der Verhältnismäßigkeitsgrundsatz spielt bei der Beurteilung eine zentrale Rolle.|შეფასებისას პროპორციულობის პრინციპს ცენტრალური როლი აქვს.
+C1|0271|Das wichtigste Verkaufsargument ist die lange Lebensdauer des Produkts.|გაყიდვის მთავარი არგუმენტი პროდუქტის ხანგრძლივი ექსპლუატაციის ვადაა.
+C1|0272|Ein langfristiger Vermögensaufbau erfordert Geduld und Planung.|ქონების გრძელვადიან დაგროვებას მოთმინება და დაგეგმვა სჭირდება.
+C1|0273|Der Vermögensschaden wurde von unabhängigen Fachleuten geschätzt.|ქონებრივი ზიანი დამოუკიდებელმა სპეციალისტებმა შეაფასეს.
+C1|0274|Der Verpflichtungsgrad der Vereinbarung ist noch unklar.|შეთანხმების სავალდებულოობის ხარისხი ჯერ გაურკვეველია.
+C1|0275|Der Versorgungsausfall betraf mehrere Stadtteile gleichzeitig.|მომარაგების შეწყვეტამ ერთდროულად რამდენიმე უბანი დააზარალა.
+C1|0276|Der Versorgungsträger wurde frühzeitig über den Vorfall informiert.|მომსახურებაზე პასუხისმგებელ ორგანიზაციას შემთხვევის შესახებ დროულად აცნობეს.
+C1|0277|Der Verteilungskampf um knappe Mittel verschärfte sich.|შეზღუდული რესურსების განაწილებისთვის ბრძოლა გამწვავდა.
+C1|0278|Sie betrachtete das Angebot als besonderen Vertrauensbeweis.|მან შეთავაზება ნდობის განსაკუთრებულ გამოვლინებად მიიჩნია.
+C1|0279|Der Verwendungszweck muss auf dem Überweisungsträger angegeben werden.|გადარიცხვის დანიშნულება საგადახდო დოკუმენტზე უნდა მიეთითოს.
+C1|0280|Der Veränderungsdruck in der Branche hat deutlich zugenommen.|ამ დარგში ცვლილების ზეწოლა საგრძნობლად გაიზარდა.
+C1|0282|Der gesamte Vorgang wurde sorgfältig dokumentiert.|მთელი პროცესი გულდასმით დააფიქსირეს დოკუმენტებში.
+C1|0283|Das Vorstellungsvermögen der Kinder wird durch Geschichten angeregt.|ისტორიები ბავშვების წარმოსახვის უნარს ასტიმულირებს.
+C1|0284|Ein Vorzug dieser Lösung ist ihre einfache Anwendung.|ამ გამოსავლის ერთ-ერთი უპირატესობა მარტივი გამოყენებაა.
+C1|0285|Der Wahrheitsgehalt der Aussage muss unabhängig überprüft werden.|განცხადების სიმართლე დამოუკიდებლად უნდა გადამოწმდეს.
+C1|0287|Der Warenbestand wird am Ende jedes Monats erfasst.|საქონლის მარაგს ყოველი თვის ბოლოს აღრიცხავენ.
+C1|0288|Der Wertewandel wird in der Gesellschaft kontrovers diskutiert.|საზოგადოებაში ღირებულებების ცვლილება წინააღმდეგობრივად განიხილება.
+C1|0289|Die hohe Energieeffizienz ist ein klarer Wettbewerbsvorteil.|მაღალი ენერგოეფექტიანობა აშკარა კონკურენტული უპირატესობაა.
+C1|0290|Das Widerspruchsrecht wird im Vertrag gesondert erläutert.|გასაჩივრების უფლება ხელშეკრულებაში ცალკეა განმარტებული.
+C1|0291|Sein Wirkungsbereich erstreckt sich auf mehrere Standorte.|მისი მოქმედების არეალი რამდენიმე ადგილს მოიცავს.
+C1|0292|Der Wissensbestand der Organisation wurde systematisch dokumentiert.|ორგანიზაციის ცოდნის მარაგი სისტემურად დააფიქსირეს.
+C1|0293|Ein regelmäßiger Wissenstransfer verhindert den Verlust von Erfahrung.|ცოდნის რეგულარული გადაცემა გამოცდილების დაკარგვას თავიდან გვაცილებს.
+C1|0294|Der genaue Wortlaut des Gesetzes ist für die Auslegung wichtig.|კანონის ზუსტი ფორმულირება განმარტებისთვის მნიშვნელოვანია.
+C1|0295|Der Zeitgeist prägt häufig Kunst, Sprache und Mode.|ეპოქის სული ხშირად ხელოვნებას, ენასა და მოდას აყალიბებს.
+C1|0296|Durch die Automatisierung entstand ein erheblicher Zeitgewinn.|ავტომატიზაციამ დროის მნიშვნელოვანი მოგება მოიტანა.
+C1|0297|Der Zeitverlust durch die Umleitung war erheblich.|შემოვლითი გზის გამო დროის დანაკარგი მნიშვნელოვანი იყო.
+C1|0299|Der Zielkorridor wurde vor Beginn der Verhandlungen festgelegt.|მიზნების დასაშვები დიაპაზონი მოლაპარაკებამდე განსაზღვრეს.
+C1|0300|Ein einheitlicher Zielmaßstab macht die Bewertung fairer.|მიზნის შეფასების ერთიანი საზომი შეფასებას უფრო სამართლიანს ხდის.
+C1|0301|Der vereinbarte Zielwert wurde im dritten Quartal erreicht.|შეთანხმებულ სამიზნე მაჩვენებელს მესამე კვარტალში მიაღწიეს.
+C1|0302|Ihr Zukunftsentwurf verbindet berufliche Ziele mit sozialem Engagement.|მისი მომავლის ხედვის მონახაზი პროფესიულ მიზნებს სოციალურ აქტიურობას უთავსებს.
+C1|0305|Mehrere Gemeinden arbeiten in einem Zweckverband zusammen.|რამდენიმე მუნიციპალიტეტი მიზნობრივ გაერთიანებაში თანამშრომლობს.
+C1|0306|Ein kleiner Zwischenschritt erleichterte die spätere Umsetzung.|მცირე შუალედურმა ნაბიჯმა შემდგომი განხორციელება გააადვილა.
+C1|0307|Der theoretische Überbau der Studie wurde kritisch hinterfragt.|კვლევის თეორიული ზედნაშენი კრიტიკულად შეაფასეს.
+C1|0309|Für den Übergangszeitraum wurden besondere Regeln vereinbart.|გარდამავალი პერიოდისთვის სპეციალურ წესებზე შეთანხმდნენ.
+C1|0310|Durch den Personalüberhang entstanden zusätzliche Kosten.|ჭარბი პერსონალის გამო დამატებითი ხარჯები წარმოიშვა.
+C1|0311|Ihr Überlebenswille blieb trotz aller Schwierigkeiten ungebrochen.|ყველა სირთულის მიუხედავად მისი გადარჩენის ნება შეურყეველი დარჩა.

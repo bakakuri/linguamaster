@@ -1,0 +1,75 @@
+{
+  "version": "16.7",
+  "previousVersion": "16.6",
+  "counts": {
+    "entries": 6938,
+    "lessons": 467,
+    "edited": 490,
+    "remaining": 1100,
+    "missingSentencePronunciation": 4895,
+    "missingWordIPA": 9,
+    "missingWordGeorgianReading": 11,
+    "rTapCandidatesNotErrors": 2904
+  },
+  "byLevel": {
+    "A1": {
+      "words": 2133,
+      "tapRVariantCandidatesNotErrors": 781,
+      "missingSentenceWrittenPronunciation": 1351,
+      "lessons": 143
+    },
+    "A2": {
+      "words": 691,
+      "tapRVariantCandidatesNotErrors": 197,
+      "missingSentenceWrittenPronunciation": 582,
+      "lessons": 47
+    },
+    "B1": {
+      "words": 1037,
+      "missingSentenceWrittenPronunciation": 706,
+      "tapRVariantCandidatesNotErrors": 469,
+      "missingWordGeorgianReading": 2,
+      "v167EditedExamples": 330,
+      "missingWordIPA": 1,
+      "sourcedHeadwordCorrections": 1,
+      "lessons": 70
+    },
+    "B2": {
+      "words": 1087,
+      "missingSentenceWrittenPronunciation": 368,
+      "tapRVariantCandidatesNotErrors": 532,
+      "missingWordGeorgianReading": 5,
+      "v167EditedExamples": 79,
+      "missingWordIPA": 4,
+      "sourcedHeadwordCorrections": 3,
+      "templatesRemaining": 438,
+      "lessons": 73
+    },
+    "C1": {
+      "words": 1296,
+      "missingSentenceWrittenPronunciation": 1194,
+      "tapRVariantCandidatesNotErrors": 666,
+      "missingWordIPA": 4,
+      "missingWordGeorgianReading": 4,
+      "v167EditedExamples": 81,
+      "sourcedHeadwordCorrections": 3,
+      "templatesRemaining": 662,
+      "lessons": 87
+    },
+    "C2": {
+      "words": 694,
+      "missingSentenceWrittenPronunciation": 694,
+      "tapRVariantCandidatesNotErrors": 259,
+      "lessons": 47
+    }
+  },
+  "status": "heuristic audit, not independent native-language validation",
+  "notes": [
+    "Known regex patterns only: there can be other weak sentences and grammar errors.",
+    "Georgian script readings are approximations and can be wrong; written IPA is not automatically verified.",
+    "The [ɾ] sound in German is an acceptable /r/ variant and its presence is NOT by itself a fault.",
+    "Prior-to-edit phonetic strings for corrected nouns were cleared; source words need lexicographer validation.",
+    "New contexts need review by German and Georgian native editors. TTS is device-dependent and synthetic.",
+    "Original CEFR assignments are not officially verified. Live Supabase and browser E2E are not covered."
+  ]
+}

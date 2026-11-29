@@ -125,3 +125,9 @@ See `CHANGELOG_V17_0.md` and `README_V17_0.md` for exact scope and limitations.
 - Limited learner-profile administration; no privileged credentials or Auth actions in browser.
 - Additive SQL migration in `supabase/004_v17_1_gamification_analytics_admin.sql` (NOT applied remotely).
 - Offline/static compatibility, PWA cache `linguaos-v171-static`, regression tests and QA report.
+
+## V17.2 (2026-11-29)
+- Live LinguaMaster Supabase schema 004 applied; RLS tables and daily mission RPC verified.
+- Migration 005: profile management restricted to owner, editor restricted to content; server-updated override timestamps.
+- Frontend owner-only profile management, stronger ID validation, PWA cache bump, regression tests and Android checklist.
+- Original educational data and learning progress preserved.

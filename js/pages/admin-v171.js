@@ -1,6 +1,6 @@
 // V17.1 protected course / lesson / vocabulary / learner profile editor.
 import {escapeHTML as esc} from '../core/data.js';
-import {isAdmin,adminRoleName,readOverrides,writeOverride,deleteOverride,getProfiles,updateProfile} from '../core/admin-api-v171.js';
+import {isAdmin,isOwner,adminRoleName,readOverrides,writeOverride,deleteOverride,getProfiles,updateProfile} from '../core/admin-api-v171.js';
 import {ensureGermanLevel,germanCurriculum,germanLesson,germanVocabulary,refreshGermanOverrides} from '../data/german-course.js';
 const levels=['A1','A2','B1','B2','C1','C2'];
 const fields={
@@ -20,7 +20,7 @@ export function renderAdmin(){
  <div class="v171-admin-head"><h2>🛠️ ადმინისტრატორის პანელი</h2><p>როლი: ${esc(adminRoleName())} · უსაფრთხო Supabase RLS</p></div>
  <div class="v171-admin-tabs" role="group" aria-label="მართვის განყოფილებები">
  <button type="button" data-action="admin-show-content" class="gold-button">კურსები / გაკვეთილები / სიტყვები</button>
- <button type="button" data-action="admin-users" class="text-button">მომხმარებლები</button></div>
+ <button type="button" data-action="admin-users" class="text-button" ${isOwner()?'':'hidden'}>მომხმარებლები (owner)</button></div>
  <p id="admin-status" role="status" aria-live="polite"></p>
  <div id="admin-content-area"><div class="v171-admin-form">
  <label>მასალის ტიპი<select id="admin-kind"><option value="course">კურსი</option><option value="lesson">გაკვეთილი</option><option value="word">სიტყვა</option></select></label>
@@ -111,7 +111,7 @@ export async function adminAction(action,data,root=document){
  try{
   switch(action){
    case 'admin-show-content':w.querySelector('#admin-content-area').hidden=false;w.querySelector('#admin-users-area').hidden=true;break;
-   case 'admin-users':w.querySelector('#admin-content-area').hidden=true;w.querySelector('#admin-users-area').hidden=false;usersOffset=0;await showUsers(root);break;
+   case 'admin-users':if(!isOwner())throw Error('მომხმარებლების მართვა მხოლოდ owner როლს შეუძლია');w.querySelector('#admin-content-area').hidden=true;w.querySelector('#admin-users-area').hidden=false;usersOffset=0;await showUsers(root);break;
    case 'admin-load':await showEditor(root);break;
    case 'admin-save':await saveEditor(root);break;
    case 'admin-delete':if(window.confirm('წავშალოთ მხოლოდ ეს რედაქცია?'))await removeEditor(root);break;

@@ -11,7 +11,7 @@ const html=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;
 const snapshots={language:'de',learned:40,favorites:8,lessons:{A1:5},exercises:10,quizzes:5,modes:{vocabulary:4,grammar:6,listening:2},days:[{date:new Date().toISOString().slice(0,10),count:8}],ready:true};
 const admin=await load('../js/pages/admin-v171.js',{
  '../core/data.js':{escapeHTML:html},
- '../core/admin-api-v171.js':{isAdmin:()=>true,adminRoleName:()=> 'owner',readOverrides:async()=>[],writeOverride:async()=>{},deleteOverride:async()=>{},getProfiles:async()=>[],updateProfile:async()=>{}},
+ '../core/admin-api-v171.js':{isAdmin:()=>true,isOwner:()=>true,adminRoleName:()=> 'owner',readOverrides:async()=>[],writeOverride:async()=>{},deleteOverride:async()=>{},getProfiles:async()=>[],updateProfile:async()=>{}},
  '../data/german-course.js':{ensureGermanLevel:async()=>{},germanCurriculum:()=>({label:'A1'}),germanLesson:()=>({title:'hello'}),germanVocabulary:()=>[],refreshGermanOverrides:async()=>{}}
 });
 assert.match(admin.renderAdmin(),/admin-kind/);

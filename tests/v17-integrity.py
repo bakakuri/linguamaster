@@ -38,7 +38,7 @@ for f in [*files,ROOT/'sw.js']:
 html=(ROOT/'index.html').read_text()
 assert 'css/v17-practice.css' in html
 sw=(ROOT/'sw.js').read_text()
-assert "const CACHE='linguaos-v171-static'" in sw
+assert "const CACHE='linguaos-v172-static'" in sw
 core=json.loads(re.search(r'const CORE=(\[[^;]+\]);',sw).group(1))
 assert len(core)==len(set(core))
 for source in core:
@@ -54,4 +54,4 @@ if len(sys.argv)>1:
   for key in critical:
    assert hashlib.sha256((ROOT/key).read_bytes()).digest()==hashlib.sha256(z.read(originals[key])).digest(),key
   print('PASS PRESERVED',len(critical),'original datasets/assets/backend files byte-identical')
-print('PASS V17.1 INTEGRITY')
+print('PASS V17.2 INTEGRITY')

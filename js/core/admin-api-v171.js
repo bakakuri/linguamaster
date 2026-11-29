@@ -3,6 +3,8 @@ import {remoteUser,adminQuery} from './supabase.js';
 let roleOwner='',adminRole='';
 export function isAdmin(){return !!remoteUser()?.id&&remoteUser().id===roleOwner&&['owner','editor'].includes(adminRole)}
 export function adminRoleName(){return isAdmin()?adminRole:''}
+// Editors manage course content; only the owner manages other learners.
+export function isOwner(){return isAdmin()&&adminRole==='owner'}
 export function resetAdmin(){roleOwner='';adminRole=''}
 export async function loadAdminRole(){
  const owner=remoteUser()?.id;resetAdmin();if(!owner)return false;
@@ -18,7 +20,7 @@ const kinds={course:['label','summary'],lesson:['title','focus','description'],w
 export function validateOverride(kind,level,id,payload){
  if(!isAdmin())throw Error('ადმინისტრატორის უფლებები აუცილებელია');
  if(!LEVELS.has(level)||!kinds[kind])throw Error('კურსის ტიპი ან დონე არასწორია');
- if(typeof id!=='string'||!id||id.length>150)throw Error('მასალის ID არასწორია');
+ if(typeof id!=='string'||!id||id.length>150||/[<>"\s]/.test(id))throw Error('მასალის ID არასწორია');
  if(kind==='course'&&id!==level)throw Error('კურსის ID არასწორია');
  if(kind==='lesson'&&(!/^\d+$/.test(id)||Number(id)<1||Number(id)>1000))throw Error('გაკვეთილის ნომერი არასწორია');
  if(!payload||typeof payload!=='object'||Array.isArray(payload))throw Error('მასალის მონაცემები არასწორია');
@@ -50,9 +52,9 @@ export async function deleteOverride(kind,level,id){
  validateOverride(kind,level,id,kind==='course'?{label:''}:kind==='lesson'?{title:''}:{term:''});
  return adminQuery('lm_content_overrides',{method:'DELETE',filter:`?kind=eq.${kind}&language=eq.de&level=eq.${level}&content_id=eq.${encodeURIComponent(id)}`});
 }
-export async function getProfiles(offset=0){if(!isAdmin())throw Error('წვდომა შეზღუდულია');return adminQuery('lm_profiles',{filter:`?select=user_id,display_name,target_language,current_level,daily_goal,updated_at&order=updated_at.desc&limit=30&offset=${Math.max(0,Number(offset)||0)}`});}
+export async function getProfiles(offset=0){if(!isOwner())throw Error('მომხმარებლების მართვა მხოლოდ owner როლს შეუძლია');return adminQuery('lm_profiles',{filter:`?select=user_id,display_name,target_language,current_level,daily_goal,updated_at&order=updated_at.desc&limit=30&offset=${Math.max(0,Number(offset)||0)}`});}
 export async function updateProfile(userId,fields){
- if(!isAdmin()||!/^[-\da-f]{36}$/i.test(userId))throw Error('მომხმარებლის ID არასწორია');
+ if(!isOwner()||!/^[-\da-f]{36}$/i.test(userId))throw Error('მომხმარებლის ID არასწორია');
  const payload={};
  if(fields.display_name!==undefined){const name=String(fields.display_name).trim();if(!name||name.length>120||/[<>]/.test(name))throw Error('სახელი არასწორია');payload.display_name=name;}
  if(fields.daily_goal!==undefined){const n=Number(fields.daily_goal);if(!Number.isInteger(n)||n<1||n>100)throw Error('დღიური მიზანი უნდა იყოს 1–100');payload.daily_goal=n;}

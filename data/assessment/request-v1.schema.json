@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "LinguaOS explicit-consent evaluation envelope v1",
+  "required": [
+    "protocol",
+    "mode",
+    "level",
+    "lesson_id",
+    "language",
+    "response_text",
+    "consent",
+    "requested_rubric",
+    "client_claimed_score"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "linguaos-assessment.v1"
+    },
+    "mode": {
+      "enum": [
+        "writing",
+        "pronunciation"
+      ]
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "lesson_id": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "language": {
+      "const": "de"
+    },
+    "response_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    },
+    "requested_rubric": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "consent": {
+      "const": true
+    },
+    "client_claimed_score": {
+      "type": "null"
+    }
+  }
+}

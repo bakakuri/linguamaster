@@ -1,0 +1,242 @@
+[
+  {
+    "id": "de-b2-0026",
+    "level": "B2",
+    "term": "der Befund",
+    "before": {
+      "example": "Der Befund wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: კვლევის დასკვნა.",
+      "examplePhonetic": "დერ ბეფუნტ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Der ärztliche Befund liegt seit gestern vor.",
+      "exampleKa": "ექიმის დასკვნა გუშინდლიდან ხელმისაწვდომია.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0027",
+    "level": "B2",
+    "term": "der Beifall",
+    "before": {
+      "example": "Der Beifall wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: ტაში.",
+      "examplePhonetic": "დერ ბაიფალ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Nach dem Vortrag bekam die Rednerin viel Beifall.",
+      "exampleKa": "გამოსვლის შემდეგ მომხსენებელ ქალს დიდი აპლოდისმენტები მოჰყვა.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0028",
+    "level": "B2",
+    "term": "der Beitritt",
+    "before": {
+      "example": "Der Beitritt wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: გაწევრიანება.",
+      "examplePhonetic": "დერ ბაიტრიტ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Der Beitritt zum Verein ist ab 18 Jahren möglich.",
+      "exampleKa": "გაერთიანებაში გაწევრიანება 18 წლიდან არის შესაძლებელი.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0029",
+    "level": "B2",
+    "term": "der Belang",
+    "before": {
+      "example": "Der Belang wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: ინტერესი.",
+      "examplePhonetic": "დერ ბელანგ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Bei dieser Entscheidung müssen wir die Belange der Anwohner berücksichtigen.",
+      "exampleKa": "ამ გადაწყვეტილების მიღებისას ადგილობრივი მცხოვრებლების ინტერესები უნდა გავითვალისწინოთ.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0030",
+    "level": "B2",
+    "term": "der Berührungspunkt",
+    "before": {
+      "example": "Der Berührungspunkt wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: შეხების წერტილი.",
+      "examplePhonetic": "დერ ბერიურუნგსპუნგკტ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Die beiden Forschungsprojekte haben mehrere Berührungspunkte.",
+      "exampleKa": "ორ კვლევით პროექტს რამდენიმე საერთო საკითხი აკავშირებს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0031",
+    "level": "B2",
+    "term": "der Bestand",
+    "before": {
+      "example": "Der Bestand wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: მარაგი.",
+      "examplePhonetic": "დერ ბეშტანტ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Der aktuelle Bestand reicht noch für zwei Wochen.",
+      "exampleKa": "ამჟამინდელი მარაგი კიდევ ორი კვირისთვის არის საკმარისი.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0033",
+    "level": "B2",
+    "term": "der Betreiber",
+    "before": {
+      "example": "Der Betreiber wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: ოპერატორი.",
+      "examplePhonetic": "დერ ბეტრაიბე ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Der Betreiber der Anlage muss regelmäßige Kontrollen durchführen.",
+      "exampleKa": "დანადგარის ოპერატორმა რეგულარული შემოწმებები უნდა ჩაატაროს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-b2-0034",
+    "level": "B2",
+    "term": "der Betriebsausfall",
+    "before": {
+      "example": "Der Betriebsausfall wurde im Bericht erwähnt.",
+      "exampleKa": "ანგარიშში ნახსენები იყო: საქმიანობის შეფერხება.",
+      "examplePhonetic": "დერ ბეტრიბზაუსფალ ვუადე იმ ბერიხტ ერვენტ"
+    },
+    "after": {
+      "example": "Der Betriebsausfall dauerte wegen eines Stromproblems drei Stunden.",
+      "exampleKa": "ელექტროენერგიასთან დაკავშირებული პრობლემის გამო საწარმოს მუშაობა სამი საათით შეწყდა.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0037",
+    "level": "C2",
+    "term": "der Grenzfall",
+    "before": {
+      "example": "Der Bericht behandelt den Grenzfall.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: ზღვრული შემთხვევა.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "In diesem Grenzfall lässt sich die Regel nicht eindeutig anwenden.",
+      "exampleKa": "ამ ზღვრულ შემთხვევაში წესის ერთმნიშვნელოვნად გამოყენება შეუძლებელია.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0038",
+    "level": "C2",
+    "term": "die Hermeneutik",
+    "before": {
+      "example": "Der Bericht behandelt die Hermeneutik.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: ჰერმენევტიკა, ინტერპრეტაციის თეორია.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Hermeneutik untersucht, wie Texte verstanden und ausgelegt werden.",
+      "exampleKa": "ჰერმენევტიკა იკვლევს, როგორ ხდება ტექსტების გაგება და ინტერპრეტაცია.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0039",
+    "level": "C2",
+    "term": "die Heuristik",
+    "before": {
+      "example": "Der Bericht behandelt die Heuristik.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: ამოცანის გადაწყვეტის ევრისტიკული მეთოდი.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Heuristik hilft, komplexe Probleme mit Näherungsverfahren zu lösen.",
+      "exampleKa": "ევრისტიკა რთული პრობლემების მიახლოებითი მეთოდებით გადაწყვეტას უწყობს ხელს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0040",
+    "level": "C2",
+    "term": "die Inkohärenz",
+    "before": {
+      "example": "Der Bericht behandelt die Inkohärenz.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: შინაგანი არათანმიმდევრულობა.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Inkohärenz seiner Argumentation wurde in der Diskussion deutlich.",
+      "exampleKa": "დისკუსიისას მისი არგუმენტაციის არათანმიმდევრულობა აშკარა გახდა.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0041",
+    "level": "C2",
+    "term": "die Interdependenz",
+    "before": {
+      "example": "Der Bericht behandelt die Interdependenz.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: ურთიერთდამოკიდებულება.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Interdependenz der Märkte verstärkt die Folgen globaler Krisen.",
+      "exampleKa": "ბაზრების ურთიერთდამოკიდებულება გლობალური კრიზისების შედეგებს აძლიერებს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0042",
+    "level": "C2",
+    "term": "die Intersubjektivität",
+    "before": {
+      "example": "Der Bericht behandelt die Intersubjektivität.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: ინტერსუბიექტურობა.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Intersubjektivität setzt voraus, dass Erfahrungen geteilt und verstanden werden.",
+      "exampleKa": "ინტერსუბიექტურობა გულისხმობს, რომ გამოცდილება გაზიარებული და გაგებული იყოს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0043",
+    "level": "C2",
+    "term": "die Kausalitätskette",
+    "before": {
+      "example": "Der Bericht behandelt die Kausalitätskette.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: მიზეზშედეგობრივი ჯაჭვი.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Studie rekonstruiert die Kausalitätskette zwischen den Ereignissen.",
+      "exampleKa": "კვლევა მოვლენებს შორის მიზეზშედეგობრივ ჯაჭვს აღადგენს.",
+      "examplePhonetic": ""
+    }
+  },
+  {
+    "id": "de-c2-0047",
+    "level": "C2",
+    "term": "die Konvergenz",
+    "before": {
+      "example": "Der Bericht behandelt die Konvergenz.",
+      "exampleKa": "ანგარიში განიხილავს ცნებას: დაახლოება, კონვერგენცია.",
+      "examplePhonetic": ""
+    },
+    "after": {
+      "example": "Die Konvergenz der beiden Ansätze zeigte sich erst in der Praxis.",
+      "exampleKa": "ორი მიდგომის დაახლოება მხოლოდ პრაქტიკაში გამოჩნდა.",
+      "examplePhonetic": ""
+    }
+  }
+]

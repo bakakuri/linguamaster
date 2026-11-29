@@ -1,0 +1,37 @@
+{
+  "version": "V15.3",
+  "totalEntries": 6938,
+  "editsThisRelease": 16,
+  "levels": {
+    "A1": {
+      "entries": 2133,
+      "flagged": 941
+    },
+    "A2": {
+      "entries": 691,
+      "flagged": 0
+    },
+    "B1": {
+      "entries": 1037,
+      "flagged": 0
+    },
+    "B2": {
+      "entries": 1087,
+      "flagged": 471
+    },
+    "C1": {
+      "entries": 1296,
+      "flagged": 1194
+    },
+    "C2": {
+      "entries": 694,
+      "flagged": 694
+    }
+  },
+  "qualityFlags": {
+    "foreign_ka_phonetic": 66,
+    "generic_example": 1632,
+    "missing_example_phonetic": 1925
+  },
+  "note": "Flags are heuristic; new examples edited without independently verified IPA or native-speaker certification."
+}

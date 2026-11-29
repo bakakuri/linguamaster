@@ -1,0 +1,18 @@
+{
+  "rule_version": "de-rules-v15.5.0",
+  "rule_count": 47,
+  "total": 204,
+  "wrong": 83,
+  "clean": 121,
+  "tp": 83,
+  "fn": 0,
+  "fp": 0,
+  "tn": 121,
+  "precision": 1,
+  "sensitivity": 1,
+  "specificity": 1,
+  "exceptions": [],
+  "scope": "newly authored 204-sentence target-pattern corpus, not authentic random CEFR benchmark",
+  "training_overlap_policy": "no exact V15.4 fixture sentences reused intentionally",
+  "caveat": "no guarantee on arbitrary learner writing"
+}

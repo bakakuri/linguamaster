@@ -1,0 +1,337 @@
+{
+  "release": "16.0",
+  "method": "structural audit; counts are NOT a linguistic proof",
+  "levels": {
+    "A1": {
+      "words": 2133,
+      "lessons": 143,
+      "qaFlagged": 877,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    },
+    "A2": {
+      "words": 691,
+      "lessons": 47,
+      "qaFlagged": 0,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    },
+    "B1": {
+      "words": 1037,
+      "lessons": 70,
+      "qaFlagged": 0,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    },
+    "B2": {
+      "words": 1087,
+      "lessons": 73,
+      "qaFlagged": 471,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    },
+    "C1": {
+      "words": 1296,
+      "lessons": 87,
+      "qaFlagged": 1194,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    },
+    "C2": {
+      "words": 694,
+      "lessons": 47,
+      "qaFlagged": 694,
+      "missingGeorgianPronunciation": 0,
+      "missingPartOfSpeech": 0,
+      "missingIPA": 0,
+      "missingGermanExample": 0,
+      "missingGeorgianExample": 0
+    }
+  },
+  "uniqueLemmasAcrossLevels": 6755,
+  "sameWrittenTermAcrossLevels": 112,
+  "exampleCrossLevelTerms": {
+    "ähnlich": [
+      [
+        "A1",
+        "de-adj-0001"
+      ],
+      [
+        "A2",
+        "de-a2-1319"
+      ]
+    ],
+    "beliebt": [
+      [
+        "A1",
+        "de-adj-0011"
+      ],
+      [
+        "A2",
+        "de-a2-0184"
+      ]
+    ],
+    "bereit": [
+      [
+        "A1",
+        "de-adj-0013"
+      ],
+      [
+        "A2",
+        "de-a2-0193"
+      ]
+    ],
+    "beschäftigt": [
+      [
+        "A1",
+        "de-adj-0014"
+      ],
+      [
+        "A2",
+        "de-a2-0204"
+      ]
+    ],
+    "doppelt": [
+      [
+        "A1",
+        "de-adj-0028"
+      ],
+      [
+        "A1",
+        "de-num-0008"
+      ],
+      [
+        "A2",
+        "de-a2-0302"
+      ]
+    ],
+    "fleissig": [
+      [
+        "A1",
+        "de-adj-0049"
+      ],
+      [
+        "A2",
+        "de-a2-0449"
+      ]
+    ],
+    "frisch": [
+      [
+        "A1",
+        "de-adj-0053"
+      ],
+      [
+        "A2",
+        "de-a2-0475"
+      ]
+    ],
+    "ganz": [
+      [
+        "A1",
+        "de-adj-0056"
+      ],
+      [
+        "A1",
+        "de-adv-0042"
+      ],
+      [
+        "A2",
+        "de-a2-0494"
+      ]
+    ],
+    "gemütlich": [
+      [
+        "A1",
+        "de-adj-0064"
+      ],
+      [
+        "A2",
+        "de-a2-0525"
+      ]
+    ],
+    "glücklich": [
+      [
+        "A1",
+        "de-adj-0074"
+      ],
+      [
+        "A2",
+        "de-a2-0560"
+      ]
+    ],
+    "kompliziert": [
+      [
+        "A1",
+        "de-adj-0100"
+      ],
+      [
+        "A2",
+        "de-a2-0686"
+      ]
+    ],
+    "kühl": [
+      [
+        "A1",
+        "de-adj-0104"
+      ],
+      [
+        "A2",
+        "de-a2-0714"
+      ]
+    ],
+    "laut": [
+      [
+        "A1",
+        "de-adj-0109"
+      ],
+      [
+        "A1",
+        "de-adv-0073"
+      ],
+      [
+        "C1",
+        "de-c1-1701"
+      ]
+    ],
+    "lebendig": [
+      [
+        "A1",
+        "de-adj-0110"
+      ],
+      [
+        "A2",
+        "de-a2-0727"
+      ]
+    ],
+    "nass": [
+      [
+        "A1",
+        "de-adj-0125"
+      ],
+      [
+        "A2",
+        "de-a2-0821"
+      ]
+    ],
+    "reich": [
+      [
+        "A1",
+        "de-adj-0144"
+      ],
+      [
+        "A2",
+        "de-a2-0908"
+      ]
+    ],
+    "unmöglich": [
+      [
+        "A1",
+        "de-adj-0187"
+      ],
+      [
+        "A2",
+        "de-a2-1110"
+      ]
+    ],
+    "unzufrieden": [
+      [
+        "A1",
+        "de-adj-0190"
+      ],
+      [
+        "A2",
+        "de-a2-1128"
+      ]
+    ],
+    "verschieden": [
+      [
+        "A1",
+        "de-adj-0194"
+      ],
+      [
+        "A2",
+        "de-a2-1176"
+      ]
+    ],
+    "bestimmt": [
+      [
+        "A1",
+        "de-adv-0009"
+      ],
+      [
+        "C1",
+        "de-c1-1332"
+      ]
+    ],
+    "bloss": [
+      [
+        "A1",
+        "de-adv-0011"
+      ],
+      [
+        "A2",
+        "de-a2-0244"
+      ]
+    ],
+    "darum": [
+      [
+        "A1",
+        "de-adv-0018"
+      ],
+      [
+        "A2",
+        "de-a2-0281"
+      ]
+    ],
+    "direkt": [
+      [
+        "A1",
+        "de-adv-0021"
+      ],
+      [
+        "A2",
+        "de-a2-0298"
+      ]
+    ],
+    "fast": [
+      [
+        "A1",
+        "de-adv-0039"
+      ],
+      [
+        "A2",
+        "de-a2-0430"
+      ]
+    ],
+    "früher": [
+      [
+        "A1",
+        "de-adv-0041"
+      ],
+      [
+        "A2",
+        "de-a2-0478"
+      ]
+    ]
+  },
+  "cautions": [
+    "ერთსა და იმავე სიტყვას შესაძლოა რამდენიმე CEFR დონე მიენიჭოს წყაროს მიხედვით; ავტომატურად არ გაერთიანებულა.",
+    "ქართული ფონეტიკა მიახლოებითია; IPA ლექსიკოგრაფიული სერტიფიცირება არ ჩატარებულა.",
+    "qaFlags-ის არსებობა მიუთითებს შემდგომ სარედაქციო შემოწმებაზე და არ ნიშნავს, რომ ყველა ასეთი ჩანაწერი მცდარია."
+  ]
+}

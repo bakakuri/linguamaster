@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "LinguaOS evaluation result v1",
+  "required": [
+    "protocol",
+    "status",
+    "mode",
+    "rubric_scores",
+    "feedback_ka",
+    "evidence_spans",
+    "model_version",
+    "reviewer_type",
+    "confidence"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "linguaos-assessment.v1"
+    },
+    "status": {
+      "enum": [
+        "not_assessed",
+        "structure_checked",
+        "awaiting_human_review",
+        "expert_reviewed"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "writing",
+        "pronunciation"
+      ]
+    },
+    "rubric_scores": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "feedback_ka": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "corrected_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_spans": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "model_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

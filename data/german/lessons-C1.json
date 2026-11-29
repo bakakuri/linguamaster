@@ -20,7 +20,32 @@
       "de-c1-0719"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 14
+    "themeMatches": 14,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Geltungsanspruch",
+        "der Gesinnungswandel",
+        "der Kollateralschaden"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Geltungsanspruch / der Gesinnungswandel); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 2,
@@ -43,7 +68,32 @@
       "de-c1-0929"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "abbedingen",
+        "abbringen von",
+        "abflachen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, abbedingen / abbringen von); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 3,
@@ -66,7 +116,32 @@
       "de-c1-1291"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "abfällig",
+        "abgebrüht",
+        "abgehoben"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, abfällig / abgebrüht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 4,
@@ -89,7 +164,32 @@
       "de-c1-0722"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 13
+    "themeMatches": 13,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Bestandsschutz",
+        "der Ermessensspielraum",
+        "der Vorbehalt"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Bestandsschutz / der Ermessensspielraum); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 5,
@@ -112,7 +212,32 @@
       "de-c1-0953"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "abtreten",
+        "abwägen",
+        "abwälzen auf"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, abtreten / abwägen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 6,
@@ -135,7 +260,32 @@
       "de-c1-0747"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 1
+    "themeMatches": 1,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Lesart",
+        "das Alltagsbewusstsein",
+        "das Argumentationsmuster"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Lesart / das Alltagsbewusstsein); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 7,
@@ -158,7 +308,32 @@
       "de-c1-1314"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "angebracht",
+        "angezeigt",
+        "anschlussfähig"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, angebracht / angezeigt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 8,
@@ -181,7 +356,32 @@
       "de-c1-0977"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 1
+    "themeMatches": 1,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "dementieren",
+        "antasten",
+        "anvertrauen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, dementieren / antasten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Einerseits ... andererseits“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 16,
+        "topic": "Einerseits ... andererseits",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 9,
@@ -204,7 +404,32 @@
       "de-c1-0765"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Bindeglied",
+        "das Bündnis",
+        "das Dasein"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Bindeglied / das Bündnis); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Geschriebene Modalität mit sein + zu“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 16,
+        "topic": "Geschriebene Modalität mit sein + zu",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 10,
@@ -227,7 +452,32 @@
       "de-c1-1718"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა, შერეული ლექსიკა, ზმნიზედა",
+      "vocabularyExamples": [
+        "alles in allem",
+        "als ob",
+        "an erster Stelle stehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, alles in allem / als ob); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Futur II für Vermutungen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 16,
+        "topic": "Futur II für Vermutungen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 11,
@@ -250,7 +500,32 @@
       "de-c1-0788"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 1
+    "themeMatches": 1,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Nachhaltigkeitsstrategie",
+        "das Erkenntnispotenzial",
+        "das Erklärungsmodell"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Nachhaltigkeitsstrategie / das Erkenntnispotenzial); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von sollen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von sollen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 12,
@@ -273,7 +548,32 @@
       "de-c1-0996"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "ausdifferenzieren",
+        "auseinanderdriften",
+        "auseinandergehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, ausdifferenzieren / auseinanderdriften); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von müssen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von müssen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 13,
@@ -296,7 +596,32 @@
       "de-c1-1341"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "bedingungslos",
+        "behelfsmäßig",
+        "beispielhaft"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, bedingungslos / behelfsmäßig); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konsekutivsätze mit sodass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 16,
+        "topic": "Konsekutivsätze mit sodass",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 14,
@@ -319,7 +644,32 @@
       "de-c1-0812"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Gesetzesvorhaben",
+        "das Gestaltungsprinzip",
+        "das Grundbedürfnis"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Gesetzesvorhaben / das Gestaltungsprinzip); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präpositionale Konnektoren“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 16,
+        "topic": "Präpositionale Konnektoren",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 15,
@@ -342,7 +692,32 @@
       "de-c1-1026"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "ausstrahlen",
+        "aussöhnen",
+        "ausweiten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, ausstrahlen / aussöhnen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv II als Distanzierung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 16,
+        "topic": "Konjunktiv II als Distanzierung",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 16,
@@ -365,7 +740,32 @@
       "de-c1-1693"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა, შერეული ლექსიკა, ზმნიზედა",
+      "vocabularyExamples": [
+        "auf etwas hinauslaufen",
+        "auf etwas zurückzuführen sein",
+        "auf lange Sicht"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, auf etwas hinauslaufen / auf etwas zurückzuführen sein); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Rhetorische Abwägung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 16,
+        "topic": "Rhetorische Abwägung",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 17,
@@ -388,7 +788,32 @@
       "de-c1-0839"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Machtverhältnis",
+        "das Maßnahmenpaket",
+        "das Maßnehmen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Machtverhältnis / das Maßnahmenpaket); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 18,
@@ -411,7 +836,32 @@
       "de-c1-1058"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "bewerkstelligen",
+        "bewilligen",
+        "bezeugen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, bewerkstelligen / bewilligen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 19,
@@ -434,11 +884,36 @@
       "de-c1-0859"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Reizthema",
+        "das Risikobewusstsein",
+        "das Rollenverständnis"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Reizthema / das Risikobewusstsein); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 20,
-    "title": "დონის შემაჯამებელი შერეული ლექსიკა",
+    "title": "C1 · პირველი 20 გაკვეთილის განმტკიცება",
     "wordIds": [
       "de-c1-1694",
       "de-c1-1601",
@@ -457,11 +932,36 @@
       "de-c1-0870"
     ],
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "C1-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი, მდგრადი გამოთქმა, ზმნიზედა",
+      "vocabularyExamples": [
+        "binnen",
+        "bisweilen",
+        "Da liegt der Hase im Pfeffer."
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, binnen / bisweilen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 21,
-    "title": "არსებითი სახელები — ბლოკი 1",
+    "title": "არსებითი სახელები: das Unterstützungsangebot · das Unvermögen",
     "wordIds": [
       "de-c1-0872",
       "de-c1-0873",
@@ -482,11 +982,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Unterstützungsangebot",
+        "das Unvermögen",
+        "das Verantwortungsgefühl"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Unterstützungsangebot / das Unvermögen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 22,
-    "title": "არსებითი სახელები — ბლოკი 2",
+    "title": "არსებითი სახელები: das Wortspiel · das Zielbewusstsein",
     "wordIds": [
       "de-c1-0898",
       "de-c1-0899",
@@ -507,11 +1032,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Wortspiel",
+        "das Zielbewusstsein",
+        "das Zielverständnis"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Wortspiel / das Zielbewusstsein); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 23,
-    "title": "არსებითი სახელები — ბლოკი 3",
+    "title": "არსებითი სახელები: der Anachronismus · der Anfangsverdacht",
     "wordIds": [
       "de-c1-0011",
       "de-c1-0012",
@@ -532,11 +1082,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Anachronismus",
+        "der Anfangsverdacht",
+        "der Anhalt"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Anachronismus / der Anfangsverdacht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 24,
-    "title": "არსებითი სახელები — ბლოკი 4",
+    "title": "არსებითი სახელები: der Aufklärungsbedarf · der Aufschrei",
     "wordIds": [
       "de-c1-0027",
       "de-c1-0028",
@@ -557,11 +1132,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Aufklärungsbedarf",
+        "der Aufschrei",
+        "der Ausgangspunkt"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Aufklärungsbedarf / der Aufschrei); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Einerseits ... andererseits“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 16,
+        "topic": "Einerseits ... andererseits",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 25,
-    "title": "არსებითი სახელები — ბლოკი 5",
+    "title": "არსებითი სახელები: der Beteiligungsgrad · der Betriebsrat",
     "wordIds": [
       "de-c1-0043",
       "de-c1-0044",
@@ -582,11 +1182,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Beteiligungsgrad",
+        "der Betriebsrat",
+        "der Beweggrund"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Beteiligungsgrad / der Betriebsrat); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Geschriebene Modalität mit sein + zu“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 16,
+        "topic": "Geschriebene Modalität mit sein + zu",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 26,
-    "title": "არსებითი სახელები — ბლოკი 6",
+    "title": "არსებითი სახელები: der Denkstil · der Deutungsrahmen",
     "wordIds": [
       "de-c1-0060",
       "de-c1-0061",
@@ -607,11 +1232,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Denkstil",
+        "der Deutungsrahmen",
+        "der Deutungsversuch"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Denkstil / der Deutungsrahmen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Futur II für Vermutungen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 16,
+        "topic": "Futur II für Vermutungen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 27,
-    "title": "არსებითი სახელები — ბლოკი 7",
+    "title": "არსებითი სახელები: der Erfahrungsschatz · der Ergänzungsbedarf",
     "wordIds": [
       "de-c1-0078",
       "de-c1-0079",
@@ -632,11 +1282,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Erfahrungsschatz",
+        "der Ergänzungsbedarf",
+        "der Erkenntnisgewinn"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Erfahrungsschatz / der Ergänzungsbedarf); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von sollen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von sollen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 28,
-    "title": "არსებითი სახელები — ბლოკი 8",
+    "title": "არსებითი სახელები: der Fernblick · der Finanzierungsbedarf",
     "wordIds": [
       "de-c1-0097",
       "de-c1-0098",
@@ -657,11 +1332,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Fernblick",
+        "der Finanzierungsbedarf",
+        "der Forschungsansatz"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Fernblick / der Finanzierungsbedarf); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von müssen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von müssen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 29,
-    "title": "არსებითი სახელები — ბლოკი 9",
+    "title": "არსებითი სახელები: der Gegenstandswert · der Gegenvorschlag",
     "wordIds": [
       "de-c1-0114",
       "de-c1-0115",
@@ -682,11 +1382,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Gegenstandswert",
+        "der Gegenvorschlag",
+        "der Gemeinwohlbezug"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Gegenstandswert / der Gegenvorschlag); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konsekutivsätze mit sodass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 16,
+        "topic": "Konsekutivsätze mit sodass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 30,
-    "title": "არსებითი სახელები — ბლოკი 10",
+    "title": "არსებითი სახელები: der Handlungsentwurf · der Hauptgesichtspunkt",
     "wordIds": [
       "de-c1-0134",
       "de-c1-0136",
@@ -707,11 +1432,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Handlungsentwurf",
+        "der Hauptgesichtspunkt",
+        "der Hintergrundbericht"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Handlungsentwurf / der Hauptgesichtspunkt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präpositionale Konnektoren“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 16,
+        "topic": "Präpositionale Konnektoren",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 31,
-    "title": "არსებითი სახელები — ბლოკი 11",
+    "title": "არსებითი სახელები: der Kausalzusammenhang · der Kernbegriff",
     "wordIds": [
       "de-c1-0151",
       "de-c1-0152",
@@ -732,11 +1482,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Kausalzusammenhang",
+        "der Kernbegriff",
+        "der Kernbereich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Kausalzusammenhang / der Kernbegriff); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv II als Distanzierung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 16,
+        "topic": "Konjunktiv II als Distanzierung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 32,
-    "title": "არსებითი სახელები — ბლოკი 12",
+    "title": "არსებითი სახელები: der Leitsatz · der Lernfortschritt",
     "wordIds": [
       "de-c1-0173",
       "de-c1-0174",
@@ -757,11 +1532,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Leitsatz",
+        "der Lernfortschritt",
+        "der Lichtblick"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Leitsatz / der Lernfortschritt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Rhetorische Abwägung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 16,
+        "topic": "Rhetorische Abwägung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 33,
-    "title": "არსებითი სახელები — ბლოკი 13",
+    "title": "არსებითი სახელები: der Nährboden · der Oberbegriff",
     "wordIds": [
       "de-c1-0196",
       "de-c1-0197",
@@ -782,11 +1582,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Nährboden",
+        "der Oberbegriff",
+        "der Perspektivwechsel"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Nährboden / der Oberbegriff); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 34,
-    "title": "არსებითი სახელები — ბლოკი 14",
+    "title": "არსებითი სახელები: der Redebeitrag · der Referenzrahmen",
     "wordIds": [
       "de-c1-0214",
       "de-c1-0215",
@@ -807,11 +1632,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Redebeitrag",
+        "der Referenzrahmen",
+        "der Regressanspruch"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Redebeitrag / der Referenzrahmen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 35,
-    "title": "არსებითი სახელები — ბლოკი 15",
+    "title": "არსებითი სახელები: der Sinnzusammenhang · der Sonderfall",
     "wordIds": [
       "de-c1-0234",
       "de-c1-0235",
@@ -832,11 +1682,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Sinnzusammenhang",
+        "der Sonderfall",
+        "der Sozialabbau"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Sinnzusammenhang / der Sonderfall); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 36,
-    "title": "არსებითი სახელები — ბლოკი 16",
+    "title": "არსებითი სახელები: der Themenwechsel · der Toleranzspielraum",
     "wordIds": [
       "de-c1-0251",
       "de-c1-0252",
@@ -857,11 +1732,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Themenwechsel",
+        "der Toleranzspielraum",
+        "der Trugschluss"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Themenwechsel / der Toleranzspielraum); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 37,
-    "title": "არსებითი სახელები — ბლოკი 17",
+    "title": "არსებითი სახელები: der Vergleichsmaßstab · der Verhandlungsspielraum",
     "wordIds": [
       "de-c1-0268",
       "de-c1-0269",
@@ -882,11 +1782,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Vergleichsmaßstab",
+        "der Verhandlungsspielraum",
+        "der Verhältnismäßigkeitsgrundsatz"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Vergleichsmaßstab / der Verhandlungsspielraum); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 38,
-    "title": "არსებითი სახელები — ბლოკი 18",
+    "title": "არსებითი სახელები: der Vorzug · der Wahrheitsgehalt",
     "wordIds": [
       "de-c1-0284",
       "de-c1-0285",
@@ -907,11 +1832,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Vorzug",
+        "der Wahrheitsgehalt",
+        "der Warenbestand"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Vorzug / der Wahrheitsgehalt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 39,
-    "title": "არსებითი სახელები — ბლოკი 19",
+    "title": "არსებითი სახელები: der Zukunftsentwurf · der Zusammenhalt",
     "wordIds": [
       "de-c1-0302",
       "de-c1-0303",
@@ -932,11 +1882,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Zukunftsentwurf",
+        "der Zusammenhalt",
+        "der Zweckverband"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Zukunftsentwurf / der Zusammenhalt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 40,
-    "title": "არსებითი სახელები — ბლოკი 20",
+    "title": "არსებითი სახელები: die Allgemeingültigkeit · die Alltagsbewältigung",
     "wordIds": [
       "de-c1-0324",
       "de-c1-0325",
@@ -957,11 +1932,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M02",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Allgemeingültigkeit",
+        "die Alltagsbewältigung",
+        "die Anfechtung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Allgemeingültigkeit / die Alltagsbewältigung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Einerseits ... andererseits“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 16,
+        "topic": "Einerseits ... andererseits",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 41,
-    "title": "არსებითი სახელები — ბლოკი 21",
+    "title": "არსებითი სახელები: die Arbeitsniederlegung · die Argumentationskette",
     "wordIds": [
       "de-c1-0344",
       "de-c1-0345",
@@ -982,11 +1982,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Arbeitsniederlegung",
+        "die Argumentationskette",
+        "die Aufarbeitung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Arbeitsniederlegung / die Argumentationskette); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Geschriebene Modalität mit sein + zu“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 16,
+        "topic": "Geschriebene Modalität mit sein + zu",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 42,
-    "title": "არსებითი სახელები — ბლოკი 22",
+    "title": "არსებითი სახელები: die Ausgewogenheit · die Auslagerung",
     "wordIds": [
       "de-c1-0359",
       "de-c1-0360",
@@ -1007,11 +2032,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Ausgewogenheit",
+        "die Auslagerung",
+        "die Ausnahmeregelung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Ausgewogenheit / die Auslagerung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Futur II für Vermutungen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 16,
+        "topic": "Futur II für Vermutungen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 43,
-    "title": "არსებითი სახელები — ბლოკი 23",
+    "title": "არსებითი სახელები: die Belastungsprobe · die Belehrung",
     "wordIds": [
       "de-c1-0382",
       "de-c1-0383",
@@ -1032,11 +2082,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Belastungsprobe",
+        "die Belehrung",
+        "die Bemessungsgrundlage"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Belastungsprobe / die Belehrung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von sollen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von sollen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 44,
-    "title": "არსებითი სახელები — ბლოკი 24",
+    "title": "არსებითი სახელები: die Bildungsgerechtigkeit · die Bildungsungleichheit",
     "wordIds": [
       "de-c1-0402",
       "de-c1-0403",
@@ -1057,11 +2132,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Bildungsgerechtigkeit",
+        "die Bildungsungleichheit",
+        "die Bindungswirkung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Bildungsgerechtigkeit / die Bildungsungleichheit); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von müssen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von müssen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 45,
-    "title": "არსებითი სახელები — ბლოკი 25",
+    "title": "არსებითი სახელები: die Effizienzsteigerung · die Eigenverantwortung",
     "wordIds": [
       "de-c1-0425",
       "de-c1-0426",
@@ -1082,11 +2182,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Effizienzsteigerung",
+        "die Eigenverantwortung",
+        "die Einbindung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Effizienzsteigerung / die Eigenverantwortung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konsekutivsätze mit sodass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 16,
+        "topic": "Konsekutivsätze mit sodass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 46,
-    "title": "არსებითი სახელები — ბლოკი 26",
+    "title": "არსებითი სახელები: die Entstehungsgeschichte · die Entwertung",
     "wordIds": [
       "de-c1-0447",
       "de-c1-0448",
@@ -1107,11 +2232,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Entstehungsgeschichte",
+        "die Entwertung",
+        "die Entwicklungstendenz"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Entstehungsgeschichte / die Entwertung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präpositionale Konnektoren“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 16,
+        "topic": "Präpositionale Konnektoren",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 47,
-    "title": "არსებითი სახელები — ბლოკი 27",
+    "title": "არსებითი სახელები: die Fehlinterpretation · die Fehlwahrnehmung",
     "wordIds": [
       "de-c1-0466",
       "de-c1-0467",
@@ -1132,11 +2282,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Fehlinterpretation",
+        "die Fehlwahrnehmung",
+        "die Festlegung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Fehlinterpretation / die Fehlwahrnehmung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv II als Distanzierung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 16,
+        "topic": "Konjunktiv II als Distanzierung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 48,
-    "title": "არსებითი სახელები — ბლოკი 28",
+    "title": "არსებითი სახელები: die Genauigkeit · die Genehmigungspflicht",
     "wordIds": [
       "de-c1-0484",
       "de-c1-0485",
@@ -1157,11 +2332,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Genauigkeit",
+        "die Genehmigungspflicht",
+        "die Gerechtigkeitsfrage"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Genauigkeit / die Genehmigungspflicht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Rhetorische Abwägung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 16,
+        "topic": "Rhetorische Abwägung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 49,
-    "title": "არსებითი სახელები — ბლოკი 29",
+    "title": "არსებითი სახელები: die Grundsatzfrage · die Handlungsfähigkeit",
     "wordIds": [
       "de-c1-0504",
       "de-c1-0505",
@@ -1182,11 +2382,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Grundsatzfrage",
+        "die Handlungsfähigkeit",
+        "die Handlungslogik"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Grundsatzfrage / die Handlungsfähigkeit); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 50,
-    "title": "არსებითი სახელები — ბლოკი 30",
+    "title": "არსებითი სახელები: die Individualisierung · die Infragestellung",
     "wordIds": [
       "de-c1-0520",
       "de-c1-0521",
@@ -1207,11 +2432,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Individualisierung",
+        "die Infragestellung",
+        "die Innovationskraft"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Individualisierung / die Infragestellung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 51,
-    "title": "არსებითი სახელები — ბლოკი 31",
+    "title": "არსებითი სახელები: die Kontinuität · die Kontroverse",
     "wordIds": [
       "de-c1-0537",
       "de-c1-0538",
@@ -1232,11 +2482,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Kontinuität",
+        "die Kontroverse",
+        "die Kooperationsbereitschaft"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Kontinuität / die Kontroverse); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 52,
-    "title": "არსებითი სახელები — ბლოკი 32",
+    "title": "არსებითი სახელები: die Massenbewegung · die Mehrdeutigkeit",
     "wordIds": [
       "de-c1-0556",
       "de-c1-0557",
@@ -1257,11 +2532,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Massenbewegung",
+        "die Mehrdeutigkeit",
+        "die Meinungsbildung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Massenbewegung / die Mehrdeutigkeit); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 53,
-    "title": "არსებითი სახელები — ბლოკი 33",
+    "title": "არსებითი სახელები: die Objektivität · die Offenlegung",
     "wordIds": [
       "de-c1-0578",
       "de-c1-0579",
@@ -1282,11 +2582,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Objektivität",
+        "die Offenlegung",
+        "die Pauschalisierung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Objektivität / die Offenlegung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 54,
-    "title": "არსებითი სახელები — ბლოკი 34",
+    "title": "არსებითი სახელები: die Redegewandtheit · die Regelkonformität",
     "wordIds": [
       "de-c1-0597",
       "de-c1-0598",
@@ -1307,11 +2632,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Redegewandtheit",
+        "die Regelkonformität",
+        "die Reichweite"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Redegewandtheit / die Regelkonformität); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 55,
-    "title": "არსებითი სახელები — ბლოკი 35",
+    "title": "არსებითი სახელები: die Selbstreflexion · die Selbstverständlichkeit",
     "wordIds": [
       "de-c1-0616",
       "de-c1-0617",
@@ -1332,11 +2682,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Selbstreflexion",
+        "die Selbstverständlichkeit",
+        "die Sicherungspflicht"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Selbstreflexion / die Selbstverständlichkeit); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 56,
-    "title": "არსებითი სახელები — ბლოკი 36",
+    "title": "არსებითი სახელები: die Systematik · die Tatsachenbehauptung",
     "wordIds": [
       "de-c1-0635",
       "de-c1-0636",
@@ -1357,11 +2732,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Systematik",
+        "die Tatsachenbehauptung",
+        "die Teilhabe"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Systematik / die Tatsachenbehauptung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Einerseits ... andererseits“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 16,
+        "topic": "Einerseits ... andererseits",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 57,
-    "title": "არსებითი სახელები — ბლოკი 37",
+    "title": "არსებითი სახელები: die Ursachenzuschreibung · die Verallgemeinerung",
     "wordIds": [
       "de-c1-0652",
       "de-c1-0653",
@@ -1382,11 +2782,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Ursachenzuschreibung",
+        "die Verallgemeinerung",
+        "die Veranschaulichung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Ursachenzuschreibung / die Verallgemeinerung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Geschriebene Modalität mit sein + zu“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 16,
+        "topic": "Geschriebene Modalität mit sein + zu",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 58,
-    "title": "არსებითი სახელები — ბლოკი 38",
+    "title": "არსებითი სახელები: die Verselbstständigung · die Versäumnis",
     "wordIds": [
       "de-c1-0673",
       "de-c1-0675",
@@ -1407,11 +2832,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Verselbstständigung",
+        "die Versäumnis",
+        "die Verteidigungshaltung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Verselbstständigung / die Versäumnis); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Futur II für Vermutungen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 16,
+        "topic": "Futur II für Vermutungen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 59,
-    "title": "არსებითი სახელები — ბლოკი 39",
+    "title": "არსებითი სახელები: die Wortbedeutung · die Wortwahl",
     "wordIds": [
       "de-c1-0694",
       "de-c1-0695",
@@ -1432,11 +2882,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Wortbedeutung",
+        "die Wortwahl",
+        "die Würdigung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Wortbedeutung / die Wortwahl); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von sollen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von sollen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 60,
-    "title": "ზედსართავი სახელები — ბლოკი 1",
+    "title": "ზედსართავები: die Überlagerung · die Überprüfungspflicht",
     "wordIds": [
       "de-c1-0715",
       "de-c1-0716",
@@ -1457,11 +2932,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 13,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M03",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი / ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "die Überlagerung",
+        "die Überprüfungspflicht",
+        "diskriminierend"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Überlagerung / die Überprüfungspflicht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von müssen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von müssen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 61,
-    "title": "ზედსართავი სახელები — ბლოკი 2",
+    "title": "ზედსართავები: fehleranfällig · fehlerfrei",
     "wordIds": [
       "de-c1-1376",
       "de-c1-1377",
@@ -1482,11 +2982,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "fehleranfällig",
+        "fehlerfrei",
+        "festgefahren"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, fehleranfällig / fehlerfrei); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konsekutivsätze mit sodass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 16,
+        "topic": "Konsekutivsätze mit sodass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 62,
-    "title": "ზედსართავი სახელები — ბლოკი 3",
+    "title": "ზედსართავები: gerissen · gesellschaftspolitisch",
     "wordIds": [
       "de-c1-1396",
       "de-c1-1397",
@@ -1507,11 +3032,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "gerissen",
+        "gesellschaftspolitisch",
+        "gesetzeskonform"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, gerissen / gesellschaftspolitisch); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präpositionale Konnektoren“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 16,
+        "topic": "Präpositionale Konnektoren",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 63,
-    "title": "ზედსართავი სახელები — ბლოკი 4",
+    "title": "ზედსართავები: hochgradig · hypothetisch",
     "wordIds": [
       "de-c1-1420",
       "de-c1-1421",
@@ -1532,11 +3082,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "hochgradig",
+        "hypothetisch",
+        "ideologisch"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, hochgradig / hypothetisch); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv II als Distanzierung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 16,
+        "topic": "Konjunktiv II als Distanzierung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 64,
-    "title": "ზედსართავი სახელები — ბლოკი 5",
+    "title": "ზედსართავები: konsistent · konstitutiv",
     "wordIds": [
       "de-c1-1441",
       "de-c1-1442",
@@ -1557,11 +3132,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "konsistent",
+        "konstitutiv",
+        "kontextabhängig"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, konsistent / konstitutiv); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Rhetorische Abwägung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 16,
+        "topic": "Rhetorische Abwägung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 65,
-    "title": "ზედსართავი სახელები — ბლოკი 6",
+    "title": "ზედსართავები: offenkundig · pragmatisch",
     "wordIds": [
       "de-c1-1468",
       "de-c1-1471",
@@ -1582,11 +3182,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "offenkundig",
+        "pragmatisch",
+        "prinzipiell"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, offenkundig / pragmatisch); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 66,
-    "title": "ზედსართავი სახელები — ბლოკი 7",
+    "title": "ზედსართავები: risikobehaftet · sachbezogen",
     "wordIds": [
       "de-c1-1493",
       "de-c1-1495",
@@ -1607,11 +3232,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "risikobehaftet",
+        "sachbezogen",
+        "sachgerecht"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, risikobehaftet / sachbezogen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 67,
-    "title": "ზედსართავი სახელები — ბლოკი 8",
+    "title": "ზედსართავები: umweltverträglich · unangebracht",
     "wordIds": [
       "de-c1-1529",
       "de-c1-1532",
@@ -1632,11 +3282,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "umweltverträglich",
+        "unangebracht",
+        "unaufdringlich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, umweltverträglich / unangebracht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 68,
-    "title": "ზედსართავი სახელები — ბლოკი 9",
+    "title": "ზედსართავები: verallgemeinernd · verantwortungsbewusst",
     "wordIds": [
       "de-c1-1552",
       "de-c1-1553",
@@ -1657,11 +3332,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "verallgemeinernd",
+        "verantwortungsbewusst",
+        "verbreitet"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, verallgemeinernd / verantwortungsbewusst); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 69,
-    "title": "შერეული ლექსიკა — ბლოკი 1",
+    "title": "ზედსართავები: wohlüberlegt · zukunftsfähig",
     "wordIds": [
       "de-c1-1581",
       "de-c1-1582",
@@ -1682,11 +3382,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 8,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი / ზმნა",
+      "vocabularyExamples": [
+        "wohlüberlegt",
+        "zukunftsfähig",
+        "zweckdienlich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, wohlüberlegt / zukunftsfähig); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 70,
-    "title": "ზმნები — ბლოკი 1",
+    "title": "ზმნები: erwidern · fehlgehen",
     "wordIds": [
       "de-c1-1077",
       "de-c1-1079",
@@ -1707,11 +3432,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "erwidern",
+        "fehlgehen",
+        "folgern"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, erwidern / fehlgehen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 71,
-    "title": "ზმნები — ბლოკი 2",
+    "title": "ზმნები: herausarbeiten · herauskristallisieren",
     "wordIds": [
       "de-c1-1101",
       "de-c1-1103",
@@ -1732,11 +3482,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "herausarbeiten",
+        "herauskristallisieren",
+        "herausstellen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, herausarbeiten / herauskristallisieren); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 72,
-    "title": "ზმნები — ბლოკი 3",
+    "title": "ზმნები: missbilligen · missdeuten",
     "wordIds": [
       "de-c1-1129",
       "de-c1-1130",
@@ -1757,11 +3532,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "missbilligen",
+        "missdeuten",
+        "missverstehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, missbilligen / missdeuten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Einerseits ... andererseits“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 16,
+        "topic": "Einerseits ... andererseits",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 73,
-    "title": "ზმნები — ბლოკი 4",
+    "title": "ზმნები: richtigstellen · rückgängig machen",
     "wordIds": [
       "de-c1-1152",
       "de-c1-1153",
@@ -1782,11 +3582,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "richtigstellen",
+        "rückgängig machen",
+        "sich abzeichnen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, richtigstellen / rückgängig machen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Geschriebene Modalität mit sein + zu“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 16,
+        "topic": "Geschriebene Modalität mit sein + zu",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 74,
-    "title": "ზმნები — ბლოკი 5",
+    "title": "ზმნები: sich niederschlagen in · sich rechtfertigen",
     "wordIds": [
       "de-c1-1171",
       "de-c1-1172",
@@ -1807,11 +3632,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "sich niederschlagen in",
+        "sich rechtfertigen",
+        "sich rächen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, sich niederschlagen in / sich rechtfertigen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Futur II für Vermutungen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 16,
+        "topic": "Futur II für Vermutungen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 75,
-    "title": "ზმნები — ბლოკი 6",
+    "title": "ზმნები: thematisieren · umdeuten",
     "wordIds": [
       "de-c1-1187",
       "de-c1-1188",
@@ -1832,11 +3682,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "thematisieren",
+        "umdeuten",
+        "umgestalten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, thematisieren / umdeuten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von sollen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von sollen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 76,
-    "title": "ზმნები — ბლოკი 7",
+    "title": "ზმნები: verleiten zu · verordnen",
     "wordIds": [
       "de-c1-1219",
       "de-c1-1223",
@@ -1857,11 +3732,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "verleiten zu",
+        "verordnen",
+        "verorten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, verleiten zu / verordnen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Subjektive Bedeutung von müssen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 16,
+        "topic": "Subjektive Bedeutung von müssen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 77,
-    "title": "ზმნიზედები — ბლოკი 1",
+    "title": "ზმნიზედები: zuwiderhandeln · überstehen",
     "wordIds": [
       "de-c1-1261",
       "de-c1-1269",
@@ -1882,11 +3782,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 12,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა / ზმნიზედა",
+      "vocabularyExamples": [
+        "zuwiderhandeln",
+        "überstehen",
+        "übertreffen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, zuwiderhandeln / überstehen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konsekutivsätze mit sodass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 16,
+        "topic": "Konsekutivsätze mit sodass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 78,
-    "title": "ზმნიზედები — ბლოკი 2",
+    "title": "ზმნიზედები: mitunter · mutmaßlich",
     "wordIds": [
       "de-c1-1638",
       "de-c1-1639",
@@ -1907,11 +3832,36 @@
     "description": "C1 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნიზედა",
+      "vocabularyExamples": [
+        "mitunter",
+        "mutmaßlich",
+        "nachweislich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, mitunter / mutmaßlich); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präpositionale Konnektoren“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 16,
+        "topic": "Präpositionale Konnektoren",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 79,
-    "title": "შერეული ლექსიკა — ბლოკი 2",
+    "title": "შერეული ლექსიკა: unverändert · vornehmlich",
     "wordIds": [
       "de-c1-1658",
       "de-c1-1660",
@@ -1931,11 +3881,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 7,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნიზედა, ზედსართავი სახელი, ზმნა",
+      "vocabularyExamples": [
+        "unverändert",
+        "vornehmlich",
+        "weitaus"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, unverändert / vornehmlich); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv II als Distanzierung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 16,
+        "topic": "Konjunktiv II als Distanzierung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 80,
-    "title": "შერეული ლექსიკა — ბლოკი 3",
+    "title": "შერეული ლექსიკა: untergraben · verharmlosen",
     "wordIds": [
       "de-c1-1195",
       "de-c1-1213",
@@ -1955,11 +3930,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 5,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M04",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი, ზმნა, არსებითი სახელი",
+      "vocabularyExamples": [
+        "untergraben",
+        "verharmlosen",
+        "verunglimpfen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, untergraben / verharmlosen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Rhetorische Abwägung“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 16,
+        "topic": "Rhetorische Abwägung",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 81,
-    "title": "კავშირები — ბლოკი 1",
+    "title": "შერეული ლექსიკა: verbindlich · willkürlich",
     "wordIds": [
       "de-c1-1554",
       "de-c1-1577",
@@ -1979,11 +3979,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 11,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: შერეული ლექსიკა, ზედსართავი სახელი, მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "verbindlich",
+        "willkürlich",
+        "es sei denn"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, verbindlich / willkürlich); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Konjunktiv I in der indirekten Rede“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 16,
+        "topic": "Konjunktiv I in der indirekten Rede",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 82,
-    "title": "შერეული ლექსიკა — ბლოკი 4",
+    "title": "მდგრადი გამოთქმები: dem Anschein nach · den Ausschlag geben",
     "wordIds": [
       "de-c1-1734",
       "de-c1-1735",
@@ -2003,11 +4028,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "dem Anschein nach",
+        "den Ausschlag geben",
+        "den Eindruck erwecken"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, dem Anschein nach / den Ausschlag geben); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Indirekte Rede mit Konjunktiv II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 16,
+        "topic": "Indirekte Rede mit Konjunktiv II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 83,
-    "title": "შერეული ლექსიკა — ბლოკი 5",
+    "title": "მდგრადი გამოთქმები: einen Kompromiss aushandeln · einen Nerv treffen",
     "wordIds": [
       "de-c1-1749",
       "de-c1-1750",
@@ -2027,11 +4077,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "einen Kompromiss aushandeln",
+        "einen Nerv treffen",
+        "einen Rückschluss ziehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, einen Kompromiss aushandeln / einen Nerv treffen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Nominalisierung von Verben“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 16,
+        "topic": "Nominalisierung von Verben",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 84,
-    "title": "შერეული ლექსიკა — ბლოკი 6",
+    "title": "მდგრადი გამოთქმები: etwas ins Gewicht fallen · für etwas eintreten",
     "wordIds": [
       "de-c1-1766",
       "de-c1-1768",
@@ -2051,11 +4126,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "etwas ins Gewicht fallen",
+        "für etwas eintreten",
+        "gegen etwas vorgehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, etwas ins Gewicht fallen / für etwas eintreten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Verbalisierung nominaler Strukturen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 16,
+        "topic": "Verbalisierung nominaler Strukturen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 85,
-    "title": "შერეული ლექსიკა — ბლოკი 7",
+    "title": "მდგრადი გამოთქმები: ins Verhältnis setzen · jenseits aller Zweifel",
     "wordIds": [
       "de-c1-1791",
       "de-c1-1792",
@@ -2075,11 +4175,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "ins Verhältnis setzen",
+        "jenseits aller Zweifel",
+        "mit anderen Worten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, ins Verhältnis setzen / jenseits aller Zweifel); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Partizipialattribute“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 16,
+        "topic": "Partizipialattribute",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 86,
-    "title": "შერეული ლექსიკა — ბლოკი 8",
+    "title": "მდგრადი გამოთქმები: unter Vorbehalt · verbal attackieren",
     "wordIds": [
       "de-c1-1808",
       "de-c1-1809",
@@ -2099,11 +4224,36 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა",
+      "vocabularyExamples": [
+        "unter Vorbehalt",
+        "verbal attackieren",
+        "von etwas absehen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, unter Vorbehalt / verbal attackieren); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Satzverknüpfung mit dennoch“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 16,
+        "topic": "Satzverknüpfung mit dennoch",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 87,
-    "title": "წინდებულები — ბლოკი 1",
+    "title": "შერეული ლექსიკა: zwar ... aber ... · gemäß",
     "wordIds": [
       "de-c1-1830",
       "de-c1-1696",
@@ -2123,6 +4273,31 @@
     "description": "C1 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 13,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "C1-M05",
+      "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში",
+      "focus": "სიტყვათა ჯგუფი: მდგრადი გამოთქმა / შერეული ლექსიკა",
+      "vocabularyExamples": [
+        "zwar ... aber ...",
+        "gemäß",
+        "hinsichtlich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, zwar ... aber ... / gemäß); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Infolgedessen und folglich“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 16,
+        "topic": "Infolgedessen und folglich",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   }
 ]

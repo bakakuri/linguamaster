@@ -1,16 +1,25 @@
 // LinguaMaster V14 — first-party REST integration with Supabase Auth / PostgREST.
 // No frameworks, build step or localStorage; the public publishable key is safe
 // to ship. RLS policies are the actual server-side authorization boundary.
-import {enqueue,pending,flush,conflicts,removeConflict,writeSnapshot,readSnapshot,refreshOutboxStatus} from './offline-outbox.js';
+import {enqueue,pending,flush,conflicts,commitConflictDecision,writeSnapshot,readSnapshot,refreshOutboxStatus} from './offline-outbox.js';
 import {scheduleSrs} from './srs.js';
 export const SUPABASE_URL='https://ezqyjcfngcpfeikzdqcu.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_gzugaeifjx3KWqJbtccWhw_MOyicjhV';
+export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_2ey5iQiT-bSGJyyvVt6n4w_-qzUblBb';
 const DB='linguamaster-auth-v14';
 let session=null;
 let user=null;
 let profile=null;
 let authInit=false;
 let refreshPromise=null;
+let authGeneration=0;
+let authTransition=false;
+// Cross-tab coordination sends ONLY state notifications, never access or refresh tokens.
+const sessionChannel=(typeof window!=='undefined'&&typeof window.BroadcastChannel==='function')
+ ?new window.BroadcastChannel('linguamaster-auth-v156'):null;
+const signalSession=type=>sessionChannel?.postMessage({type});
+const withBrowserLock=(name,job)=>navigator.locks?.request
+ ?navigator.locks.request('linguamaster:'+name,job):job();
+
 // The server revision is used for optimistic concurrency, never the phone's wall-clock.
 const favoriteRevisions=new Map();
 const favoriteKey=(language,wordId)=>`${user?.id||''}:${language}:${wordId}`;
@@ -84,7 +93,7 @@ export async function flushOutbox(){
  if(!user?.id||navigator.onLine===false)return 0;
  const owner=user.id;
  const touched=new Set();
- const count=await flush(owner,async op=>{
+ const count=await withBrowserLock('outbox:'+owner,()=>flush(owner,async op=>{
   // Do not replay a previous user's outbox with the current user's credentials.
   if(user?.id!==owner||op.owner!==owner)throw Error('Wrong account for queued operation');
   const migrated=await safeLegacyMutations(op,owner);
@@ -110,7 +119,7 @@ export async function flushOutbox(){
   }
   const lang=op.body?.p_language||op.body?.language;
   if(lang)touched.add(lang);
- });
+ }));
  if(count&&user?.id===owner){
   const {invalidateProgress}=await import('./progress-sync.js');
   for(const language of touched)invalidateProgress(language);
@@ -128,16 +137,18 @@ export async function resolveFavoriteConflict(seq,useLocal){
  const body=issue.body||{},language=body.p_language||body.language;
  const wordId=body.p_word_id||body.word_id;
  if(!validLanguages.has(language)||!wordId)throw Error('ძველი ჩანაწერი შემოწმებას საჭიროებს');
+ let selectedMutation=null;
  if(useLocal){
   const rows=await query('lm_word_progress',{filter:
    `?select=favorite,favorite_revision&language=eq.${language}&word_id=eq.${encodeURIComponent(wordId)}&limit=1`});
   const revision=Number(rows?.[0]?.favorite_revision)||0;
   const value=body.p_favorite??body.favorite;
   if(typeof value!=='boolean')throw Error('რჩეულის მდგომარეობა უცნობია');
-  // Durable enqueue first; deleting the conflict afterwards is safe to retry.
-  await enqueue(owner,[favoriteMutation(language,wordId,value,revision)]);
+  selectedMutation=favoriteMutation(language,wordId,value,revision);
  }
- await removeConflict(owner,seq);
+ // V15.6: enqueue the chosen replacement AND retire the conflict atomically.
+ // Interrupted browser transactions never lose the user's decision.
+ await commitConflictDecision(owner,seq,selectedMutation);
  updateOutboxStatus();
  if(useLocal&&navigator.onLine!==false)flushOutbox().catch(()=>{});
  document.dispatchEvent(new CustomEvent('linguamaster-resume-refresh'));
@@ -150,6 +161,31 @@ function refreshAfterResume(){
 }
 window.addEventListener('online',refreshAfterResume);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshAfterResume()});
+if(sessionChannel){
+ sessionChannel.onmessage=async event=>{
+  if(!['SIGNED_OUT','SIGNED_IN','SESSION_UPDATED'].includes(event.data?.type)||authTransition)return;
+  const observedGeneration=authGeneration;
+  try{
+   const cached=await authCache();
+   if(authTransition||authGeneration!==observedGeneration)return;
+   if(event.data.type==='SIGNED_OUT' && !cached){
+    if(user){session=null;user=null;profile=null;authGeneration++;favoriteRevisions.clear();
+     document.dispatchEvent(new CustomEvent('linguamaster-external-session-changed'));
+    }
+    return;
+   }
+   if(!cached?.access_token)return;
+   if(cached.user?.id!==user?.id){
+    document.dispatchEvent(new CustomEvent('linguamaster-external-session-changed'));
+    return;
+   }
+   // Same account, newly rotated tokens: never broadcast their plaintext.
+   if(cached.refresh_token!==session?.refresh_token){
+    session=normalizeSession(cached);authGeneration++;
+   }
+  }catch(error){console.warn('Cross-tab session update:',error?.message)}
+ };
+}
 
 
 const idb=()=>new Promise((resolve,reject)=>{
@@ -165,8 +201,12 @@ async function authCache(value,remove=false){
    const tx=db.transaction('auth',remove||value!==undefined?'readwrite':'readonly');
    const req=remove?tx.objectStore('auth').delete('session'):
     value!==undefined?tx.objectStore('auth').put(value,'session'):tx.objectStore('auth').get('session');
-   req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
-   tx.oncomplete=()=>db.close();tx.onerror=()=>{db.close();reject(tx.error)};
+   let result;
+   req.onsuccess=()=>{result=req.result};
+   req.onerror=()=>{ /* tx.onerror rejects after transaction abort */ };
+   tx.oncomplete=()=>{db.close();resolve(result)};
+   tx.onerror=()=>{db.close();reject(tx.error||Error('Auth cache transaction failed'))};
+   tx.onabort=()=>{db.close();reject(tx.error||Error('Auth cache aborted'))};
   });
  }catch{return null}
 }
@@ -193,21 +233,46 @@ async function request(path,{method='GET',body,token,headers={}}={}){
   try{data=text?JSON.parse(text):null}catch{data=text}
   if(!response.ok){
    const message=data?.msg||data?.message||data?.error_description||data?.error||`Supabase შეცდომა (${response.status})`;
-   throw new Error(typeof message==='string'?message:'Supabase მოთხოვნა ვერ შესრულდა');
+   const error=new Error(typeof message==='string'?message:'Supabase მოთხოვნა ვერ შესრულდა');
+   error.httpStatus=response.status;
+   error.errorCode=typeof data?.code==='string'?data.code:typeof data?.error==='string'?data.error:'';
+   throw error;
   }
   return data;
  }catch(error){if(error?.name==='AbortError')throw Error('სერვერთან კავშირი ამოიწურა. სცადე მოგვიანებით.');throw error}
  finally{clearTimeout(timeout)}
 }
-async function persistSession(next){session=normalizeSession(next);await authCache(session,session===null);user=session?.user||null;}
+async function persistSession(next){
+ const normalized=normalizeSession(next);
+ session=normalized;
+ user=session?.user||null;
+ authGeneration++;
+ await authCache(session,session===null);
+}
 async function refreshSession(){
  if(refreshPromise)return refreshPromise;
  if(!session?.refresh_token)throw Error('სესია ამოიწურა. შედი ხელახლა.');
- refreshPromise=(async()=>{
-  const data=await request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:session.refresh_token}});
+ const oldRefresh=session.refresh_token,startingGeneration=authGeneration;
+ refreshPromise=withBrowserLock('auth-refresh',async()=>{
+  // A second tab may have rotated the refresh token while this tab waited.
+  // Reuse its committed session instead of sending a revoked token again.
+  const cached=await authCache();
+  if(cached?.refresh_token&&cached.refresh_token!==oldRefresh &&
+     cached.user?.id===session?.user?.id){
+   await persistSession(cached);
+   return session.access_token;
+  }
+  if(session?.refresh_token!==oldRefresh || authGeneration!==startingGeneration)
+   throw Error('სესია შეიცვალა. ხელახლა გადაამოწმე ანგარიში.');
+  const data=await request('/auth/v1/token?grant_type=refresh_token',{
+   method:'POST',body:{refresh_token:oldRefresh}
+  });
+  if(session?.refresh_token!==oldRefresh || authGeneration!==startingGeneration)
+   throw Error('სესია შეიცვალა; ძველი განახლება არ შეინახება.');
   await persistSession(data);
+  signalSession('SESSION_UPDATED');
   return session.access_token;
- })();
+ });
  try{return await refreshPromise}finally{refreshPromise=null}
 }
 async function accessToken(){
@@ -276,12 +341,19 @@ export async function registerSupabase(name,email,password){
  return {needsConfirmation:!data?.access_token&&!data?.session?.access_token};
 }
 export async function loginSupabase(email,password){
- const data=await request('/auth/v1/token?grant_type=password',{method:'POST',body:{email:email.trim().toLowerCase(),password}});
- await persistSession(data);
- await verifyUser();
- await loadProfile();
- updateOutboxStatus();flushOutbox().catch(()=>{});
- return user;
+ if(authTransition)throw Error('ანგარიშის შეცვლა უკვე მიმდინარეობს');
+ authTransition=true;
+ try{
+  const data=await request('/auth/v1/token?grant_type=password',{
+   method:'POST',body:{email:email.trim().toLowerCase(),password}
+  });
+  await persistSession(data);
+  await verifyUser();
+  await loadProfile();
+  updateOutboxStatus();flushOutbox().catch(()=>{});
+  signalSession('SIGNED_IN');
+  return user;
+ }finally{authTransition=false}
 }
 export async function sendRecoveryEmail(email){
  const redirect=encodeURIComponent(location.origin+location.pathname);
@@ -295,7 +367,8 @@ export async function finishPasswordRecovery(password){
 }
 export async function logoutSupabase(){
  if(session?.access_token)try{await request('/auth/v1/logout',{method:'POST',token:await accessToken()})}catch(e){console.warn('Remote sign-out:',e.message)}
- await persistSession(null);user=null;profile=null;
+ await persistSession(null);user=null;profile=null;favoriteRevisions.clear();
+ signalSession('SIGNED_OUT');
 }
 export async function loadProfile(){
  if(!user)return null;
@@ -440,4 +513,59 @@ export async function saveLessonAttempt(row){
  if(row.language!=='de'||!['A1','A2','B1','B2','C1','C2'].includes(row.level)||
  !['vocabulary','grammar'].includes(row.item_kind))throw Error('სასწავლო მცდელობა არასწორია');
  return queueWrites([post('lm_lesson_attempts',row,'id',true)]);
+}
+
+// V15.5: retry a protected request exactly once after a provably expired JWT.
+// Never retry on network failure or 403: that could duplicate a submitted essay.
+async function protectedFunctionRequest(method,body){
+ const path='/functions/v1/lm-writing-feedback';
+ const opts=()=>({method,...(body!==undefined?{body}:{}),token:session?.access_token});
+ await accessToken();
+ try{return await request(path,opts())}
+ catch(error){
+  if(error.httpStatus!==401||!(/expired|invalid jwt|token.*expired/i.test(String(error.message||'')+' '+String(error.errorCode||''))))throw error;
+  await refreshSession();
+  return request(path,opts());
+ }
+}
+export async function testSyncRoundtrip(){
+ if(!user?.id)throw Error('ჯერ შედი ანგარიშში.');
+ if(navigator.onLine===false)throw Error('სერვერული შემოწმება ინტერნეტს მოითხოვს.');
+ const result=await query('rpc/lm_sync_roundtrip_diagnostic',{method:'POST',body:{}});
+ if(result?.authenticated!==true||result?.write_read_delete!==true||result?.permanent_progress_changed!==false)
+  throw Error('სერვერულმა სატესტო ჩაწერამ მოულოდნელი შედეგი დააბრუნა.');
+ return result;
+}
+
+// V15.3: Full draft is sent ONLY after explicit per-request consent, without outbox retention.
+// The Edge Function uses limited, explicit rule patterns; never full CEFR or pronunciation grading.
+export async function submitWritingForReview(envelope){
+ if(!user?.id)throw Error('სერვერული შემოწმებისთვის საჭიროა ანგარიშში შესვლა.');
+ if(!envelope?.consent||envelope.mode!=='writing'||envelope.protocol!=='linguaos-assessment.v1')
+  throw Error('აუცილებელია წერითი ტექსტის გაგზავნაზე მკაფიო თანხმობა.');
+ if(String(envelope.response_text||'').length>4000)throw Error('შემოწმებისთვის მაქსიმუმ 4000 სიმბოლოა დაშვებული.');
+ if(navigator.onLine===false)throw Error('ეს შემოწმება მოითხოვს ინტერნეტს; ტექსტი არ იგზავნება ოფლაინ რიგში.');
+ let answer;
+ try{
+  answer=await protectedFunctionRequest('POST',envelope);
+ }catch(e){
+  const m=String(e?.message||'');
+  if(/DAILY_LIMIT_REACHED/i.test(m))throw Error('დღიური ლიმიტი ამოიწურა (30 შემოწმება / 24 საათში).');
+  if(/INVALID_SESSION|AUTH_REQUIRED/i.test(m))throw Error('სესიის ავტორიზაცია ვერ დადასტურდა. შედი ანგარიშში ხელახლა.');
+  if(/RATE_LIMIT_UNAVAILABLE|RATE_LIMIT_SERVICE_UNAVAILABLE/i.test(m))throw Error('შემოწმების სერვისი დროებით მიუწვდომელია. სცადე მოგვიანებით.');
+  throw e;
+ }
+ if(answer?.protocol!=='linguaos-assessment.v1'||answer?.mode!=='writing'||answer?.status!=='structure_checked')
+  throw Error('სერვერმა შეფასების გაურკვეველი პასუხი დააბრუნა.');
+ return answer;
+}
+
+// V15.4: authenticated, read-only Edge Function readiness check.
+// Does not transmit a draft, audio, or any other learner content.
+export async function checkWritingService(){
+ if(!user?.id)throw Error('წერის სერვისის შემოწმებისთვის შედი ანგარიშში.');
+ const response=await protectedFunctionRequest('GET');
+ if(response?.protocol!=='linguaos-assessment.v1'||response?.status!=='ready'||response?.text_received!==false)
+  throw Error('წერის სერვისმა მოულოდნელი პასუხი დააბრუნა.');
+ return response;
 }

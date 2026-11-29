@@ -1,25 +1,77 @@
-# LinguaOS V14.5 — Android diagnostics, Supabase check, lexical QA
+**აქტუალური ვერსია:** V16.0 · A1–C2 კურსის სტრუქტურა და ლინგვისტური რედაქტირება. დეტალები: [README_V16_0.md](README_V16_0.md).
 
-**Current release:** V14.5. See [README_V14_5.md](README_V14_5.md) for Android/Termux installation, the real-device diagnostics workflow, backend restrictions and known limitations.
+# LinguaOS V15.6 — უსაფრთხო სინქრონიზაციის გაუმჯობესება
 
-The web app is vanilla HTML/CSS/JavaScript. **No React or other frontend framework** is required. Existing visual layout, header, banner and sidebar are retained.
+**ახალი ვერსიის ინსტრუქცია:** `README_V15_6.md`  
+**Android ტესტირება:** `ANDROID_V15_6_TEST_PLAN.md`  
+**ტესტირების ანგარიში:** `TEST_REPORT_V15_6.md`  
+**უსაფრთხოების ანგარიში:** `SECURITY_AUDIT_V15_6.md`  
 
-The installed backend is Supabase **linguamaster**. Local user data changes are queued in IndexedDB before synchronization.
+> V15.6 არის შემოწმებული ფუნქციური ვერსია, მაგრამ რეალურ ორ Android მოწყობილობაზე სინქრონიზაციის ტესტი ჯერ არ ჩატარებულა.
 
-For offline QA and simulated integration regression, run:
+---
+
+
+> **Current release: LinguaOS V15.5** — see `README_V15_5.md` and `ANDROID_V15_5_TEST_PLAN.md`. The following historical instructions are retained for reference.
+
+> **Latest build: V15.4** — see [README_V15_4.md](README_V15_4.md) and [TEST_REPORT_V15_4.md](TEST_REPORT_V15_4.md).
+
+# LinguaOS V15.3 — მიმდინარე სრული პროექტი
+
+ახალი ფუნქციები: გერმანული წერითი შეცდომების შეზღუდული სერვერული წესობრივი შემოწმება, მეტყველების ამოცნობილი ტექსტის შედარება, 16 ლექსიკური მაგალითის რედაქტირება. **დეტალური ინსტრუქცია:** `README_V15_3.md`; **ტესტები:** `TEST_REPORT_V15_3.md`; **Android:** `ANDROID_V15_3_TEST_PLAN.md`.
+
+---
+
+# LinguaOS V15.2 — სერვერული წერითი შემოწმება და ლინგვისტური QA
+
+**ვერსია:** 15.2 · **Supabase:** `linguamaster` (`ezqyjcfngcpfeikzdqcu`) · **ტექნოლოგია:** Vanilla HTML/CSS/JS + JSON + Supabase Edge Functions.
+
+## რეალურად დამატებული ფუნქცია
+
+- B2/C1/C2-ის გაკვეთილის „წერა და საუბარი“ ბლოკს დაემატა **სერვერზე სტრუქტურის შემოწმების** ღილაკი.
+- ტექსტი იგზავნება მხოლოდ მაშინ, როდესაც მომხმარებელი ინდივიდუალურად მონიშნავს **თანხმობის checkbox-ს**. თანხმობა ყოველი მოთხოვნის შემდეგ იხსნება.
+- Edge Function `lm-writing-feedback` ამოწმებს მოცულობას, წინადადების დასრულების ნიშნებს და დამაკავშირებელ სიტყვებს. აბრუნებს ქართულ განმარტებას; არ აბრუნებს არც ოფიციალურ CEFR-ს, არც სინტაქსური/აზრობრივი სიზუსტის ქულას.
+- Edge Function Supabase-ში **რეალურად განთავსებულია** (`ACTIVE`), იძახება ავტორიზებული მომხმარებლის JWT-ით; დამატებით ამოწმებს `/auth/v1/user`-ს. `verify_jwt=true`.
+- 24 საათში მაქსიმუმ 30 მიმართვა ერთ ანგარიშზე. `lm_assessment_requests` ინახავს მხოლოდ UUID-ს, მომხმარებლის ID-ს, მოთხოვნის დროს, რეჟიმს და ტექსტის ბაიტების რაოდენობას — **არ ინახავს ტექსტის შიგთავსს**.
+- ბრაუზერში ტექსტი კვლავ `sessionStorage`-ის მონახაზად ინახება, როგორც V15.0-ში. აუდიო სერვერზე არ იტვირთება.
+- გერმანული JSON-ის 24 კონტექსტური მაგალითი (12 B2, 12 C2) რედაქტირებულია. `qa-edits-v15-2.json` აჩვენებს ძველ/ახალ მაგალითებს. ახალი წინადადებების ფონეტიკა არ არის გამოგონილი.
+- სულ 6,938 სიტყვა / 467 გაკვეთილი უცვლელია; ჰედერი, ნავიგაცია და ბანერები უცვლელია.
+
+## Termux
 
 ```bash
-node tests/verify-v14-5.mjs
-node tests/sync-v14-4.mjs
-python tools/audit_lexicon.py
+cd ~/storage/downloads
+unzip LinguaOS_V15_2_SERVER_ASSESSMENT.zip -d ~/
+cd ~/LinguaOS_v15_2_SERVER_ASSESSMENT
+python -m http.server 8080
 ```
 
-The diagnostic UI is under **პარამეტრები → მოწყობილობისა და სინქრონიზაციის დიაგნოსტიკა**.
+ბრაუზერი: `http://127.0.0.1:8080`.
 
-# LinguaOS V14.4
+შედი Supabase ანგარიშში, აირჩიე გერმანული B2/C1/C2, გახსენი გაკვეთილი და ჩამოსქროლე **„წერა და საუბარი“** სექციამდე. ჩაწერე 20–100 სიტყვა, მონიშნე მონაცემების გაგზავნაზე თანხმობა და გამოიყენე „შეამოწმე სერვერზე“.
 
-See **README_V14_4.md** for installation, Supabase details, conflict resolution, and verified limitations. The older V14.3 documentation is retained for release history.
+## სერვერის კოდი და მონაცემები
 
-## V14.9
+- `supabase/functions/lm-writing-feedback/index.ts` — Edge API (JWT, consent, length limit, rate limit).
+- `supabase/functions/lm-writing-feedback/engine.mjs` — დამოუკიდებლად სატესტო სტრუქტურული შემმოწმებელი.
+- `supabase/migration-v15-2-assessment-requests.sql` — RLS-ით დაცული მოთხოვნების მეტამონაცემები და დღიური ლიმიტი. **ეს მიგრაცია უკვე გამოყენებულია მითითებულ Supabase პროექტში**; ხელახლა გაშვება ჩვეულებრივ არ არის საჭირო.
+- `js/core/supabase.js` — სერვისთან კავშირის კოდი; `js/pages/lesson-production.js` — თანხმობისა და უკუკავშირის UI.
 
-იხილე `README_V14_9.md` — 467 გაკვეთილი, B1 გრამატიკა და პერსონალიზებული გამეორება.
+## შეზღუდვები
+
+1. ეს არის **ნამდვილი სერვერული სტრუქტურული ანალიზი**, არა AI-გრამატიკული რედაქტორი. არ იძლევა სემანტიკის, მართლწერის, გამოთქმისა და CEFR დონის ნამდვილ შეფასებას.
+2. აუდიოს შეფასება კვლავ მოთხოვნის/მომავალი ინტეგრაციის პროექტია. ბრაუზერის SpeechRecognition-ით მიღებული ტექსტი არ ნიშნავს ფონემურ ქულას.
+3. ონლაინ Edge Function-ის აქტიური სტატუსი და მისი RLS უფლებები შემოწმდა. ავტორიზებული რეალური Android ანგარიშით სრული End-to-End ტესტი **ამ გარემოდან ვერ შესრულდა**.
+4. გერმანული ლექსიკის ნაწილის ხარისხი კვლავ საჭიროებს მშობლიური ენის მცოდნის რედაქტირებას. 24 შეცვლილი მაგალითიც სარედაქციოა და გარე ექსპერტის დამოწმება არ გავლია.
+5. ახალი ZIP-ის შექმნით Vercel-ზე განთავსებული საიტი ავტომატურად არ განახლებულა; განახლებული ფაილების დაყენება/დეპლოი ცალკე საჭიროა.
+6. Supabase Security Advisor კვლავ მიუთითებს `auth_leaked_password_protection` გაფრთხილებას. ცვლილება არ განხორციელებულა.
+
+## ტესტები
+
+```bash
+python tests/integrity-v15-1.py
+node tests/v15-2-engine.test.mjs
+node tests/assessment-contract-v15-1.mjs
+```
+
+მობილურის ბრაუზერის ავტომატური UI ტესტი განხორციელდა ჩაშენებული HTML-პრევიუთი და **სიმულირებული Edge API პასუხებით**. სრული ტესტირება იხილე `TEST_REPORT_V15_2.md`; მოწყობილობაზე ინსტრუქცია `ANDROID_V15_2_TEST_PLAN.md`.

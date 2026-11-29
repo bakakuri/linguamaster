@@ -1,0 +1,30 @@
+/* V15.1 — vocabulary card 15% taller than V15.0; scoped to lesson/vocabulary only. */
+.vocab-flashcard{height:242px!important}
+@media(max-width:760px){.vocab-flashcard{height:212px!important}}
+@media(max-width:460px){.vocab-flashcard{height:199px!important}}
+@media(max-width:350px){.vocab-flashcard{height:199px!important}}
+/* Advanced thematic reading: adds study content without changing the header, side nav, or hero. */
+.lm-topic-reading{background:linear-gradient(152deg,#fffefa,#fff6e4);color:#3c281d}
+.lm-topic-reading .lm-topic-heading{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.lm-topic-reading .lm-topic-heading img{width:44px;height:44px;object-fit:contain}
+.lm-topic-reading .lm-topic-heading h2{margin:0;font-size:clamp(19px,3vw,25px)}
+.lm-topic-reading .lm-topic-label{display:inline-block;background:#fff1bd;color:#6a470c;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:750}
+.lm-topic-passage{padding:16px;border:1px solid #eadbc3;border-radius:16px;background:#fff;line-height:1.75;font-size:clamp(15px,2.7vw,19px);white-space:normal}
+.lm-topic-translation{padding:11px 12px;color:#634c3c;font-size:13px;line-height:1.65}
+.lm-topic-vocab{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.lm-topic-vocab span{padding:6px 11px;border:1px solid #dacae5;background:#f8f2ff;border-radius:999px;font-size:12px;color:#594073}
+.lm-topic-check{background:#fff;border:1px solid #eedfc9;border-radius:15px;padding:14px}
+.lm-topic-check strong{display:block;margin-bottom:9px;line-height:1.45}
+.lm-topic-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.lm-topic-options button{min-height:45px;padding:9px;border:1px solid #e8d7b6;border-radius:12px;background:#fffae7;color:#442a17;font-weight:700;font:inherit;cursor:pointer;overflow-wrap:anywhere}
+.lm-topic-options button:focus-visible{outline:3px solid #9361ce;outline-offset:2px}
+.lm-topic-options button.is-correct{background:#e4f7e6;border-color:#3aaf65}
+.lm-topic-options button.is-incorrect{background:#fff0ef;border-color:#d16e6e}
+.lm-topic-check [role=status]{margin-top:10px;padding:10px;border-radius:12px;background:#f2f7f1;font-size:13px;line-height:1.5}
+.lm-topic-prompt{margin:8px 0;font-size:13px;line-height:1.65;color:#5b4234}
+.lm-topic-prompt b{color:#513678}
+.lm-topic-reading .lm-topic-note{font-size:11px;color:#756453;margin-top:10px;line-height:1.45}
+.lm-v151-eval-outline{border:1px solid #d9cfe8;border-radius:14px;background:#f8f3ff;padding:12px;margin:12px 0;color:#50386b;font-size:12px;line-height:1.6}
+.lm-v151-eval-outline strong{display:block;font-size:13px;margin-bottom:4px}
+.lm-v151-eval-outline ul{padding-left:19px;margin:6px 0}
+@media(max-width:460px){.lm-topic-options{grid-template-columns:1fr}.lm-topic-reading .lm-topic-heading img{width:36px;height:36px}.lm-topic-check{padding:10px}.lm-topic-passage{padding:11px}}

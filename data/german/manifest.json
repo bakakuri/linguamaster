@@ -12,7 +12,7 @@
     "C2": 694
   },
   "wordsPerLesson": 15,
-  "version": "14.2",
+  "version": "16.0",
   "lessonCounts": {
     "A1": 143,
     "A2": 47,
@@ -22,5 +22,8 @@
     "C2": 47
   },
   "lessonCountTotal": 467,
-  "wordsPerLessonTarget": 15
+  "wordsPerLessonTarget": 15,
+  "curriculumMetadata": "curriculum-v16.json",
+  "phoneticEditorialChanges": 66,
+  "officialCefrVerification": false
 }

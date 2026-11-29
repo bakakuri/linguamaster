@@ -11,9 +11,10 @@
     "examplePhonetic": "/hˈaloː viː ɡˈeːt ɛs dˈiːɾ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "სასაუბრო ფორმულა",
     "grammarTip": "",
-    "quizDistractors": []
+    "quizDistractors": [],
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-greetings-02",
@@ -21,18 +22,17 @@
     "term": "Auf Wiedersehen",
     "translation": "ნახვამდის",
     "phonetic": "/aʊf viːdɜzˈeːən/",
-    "phoneticKa": "",
+    "phoneticKa": "აუფ ვიდერზეენ",
     "example": "Auf Wiedersehen, bis morgen!",
     "exampleKa": "ნახვამდის, ხვალამდე!",
     "examplePhonetic": "/aʊf viːdɜzˈeːən bɪs mˈɔɾɡən/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "სასაუბრო ფორმულა",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-greetings-03",
@@ -40,19 +40,18 @@
     "term": "Bitte",
     "translation": "გთხოვთ",
     "phonetic": "/bˈɪtə/",
-    "phoneticKa": "",
+    "phoneticKa": "ბიტე",
     "example": "Bitte, komm herein.",
     "exampleKa": "გთხოვ, შემოდი.",
     "examplePhonetic": "/bˈɪtə kˈɔm hɛrˈaɪn/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "თავაზიანობის ფორმულა",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ],
-    "editorialRevision": "v14.6"
+    "editorialRevision": "v14.6",
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-greetings-05",
@@ -60,18 +59,17 @@
     "term": "Ja",
     "translation": "კი",
     "phonetic": "/jˈɑː/",
-    "phoneticKa": "",
+    "phoneticKa": "ია",
     "example": "Ja, ich komme.",
     "exampleKa": "დიახ, მოვდივარ.",
     "examplePhonetic": "/jˈɑː ɪç kˈɔmə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "ნაწილაკი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-01",
@@ -79,18 +77,17 @@
     "term": "Haus",
     "translation": "სახლი",
     "phonetic": "/hˈaʊs/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰაუს",
     "example": "Mein Haus ist groß.",
     "exampleKa": "ჩემი სახლი დიდია.",
     "examplePhonetic": "/maɪn hˈaʊs ɪst ɡɾˈoːs/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-02",
@@ -98,18 +95,17 @@
     "term": "Tür",
     "translation": "კარი",
     "phonetic": "/tˈyːɾ/",
-    "phoneticKa": "",
+    "phoneticKa": "ტიურ",
     "example": "Die Tür ist offen.",
     "exampleKa": "კარი ღიაა.",
     "examplePhonetic": "/diː tˈyːɾ ɪst ˈɔfən/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-03",
@@ -117,18 +113,17 @@
     "term": "Fenster",
     "translation": "ფანჯარა",
     "phonetic": "/fˈeːnstɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "ფენსტერ",
     "example": "Das Fenster ist zu.",
     "exampleKa": "ფანჯარა დაკეტილია.",
     "examplePhonetic": "/das fˈeːnstɜ ɪst tsˈuː/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-04",
@@ -136,18 +131,17 @@
     "term": "Tisch",
     "translation": "მაგიდა",
     "phonetic": "/tˈɪʃ/",
-    "phoneticKa": "",
+    "phoneticKa": "ტიშ",
     "example": "Der Tisch ist neu.",
     "exampleKa": "მაგიდა ახალია.",
     "examplePhonetic": "/dɛɾ tˈɪʃ ɪst nˈɔø/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-05",
@@ -155,18 +149,17 @@
     "term": "Stuhl",
     "translation": "სკამი",
     "phonetic": "/ʃtˈuːl/",
-    "phoneticKa": "",
+    "phoneticKa": "შტულ",
     "example": "Der Stuhl ist bequem.",
     "exampleKa": "სკამი კომფორტულია.",
     "examplePhonetic": "/dɛɾ ʃtˈuːl ɪst bəkvˈeːm/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-home-06",
@@ -174,18 +167,17 @@
     "term": "Zimmer",
     "translation": "ოთახი",
     "phonetic": "/tsˈɪmɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "ციმერ",
     "example": "Mein Zimmer ist klein.",
     "exampleKa": "ჩემი ოთახი პატარაა.",
     "examplePhonetic": "/maɪn tsˈɪmɜ ɪst klˈaɪn/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-01",
@@ -193,18 +185,17 @@
     "term": "Brot",
     "translation": "პური",
     "phonetic": "/bɾˈoːt/",
-    "phoneticKa": "",
+    "phoneticKa": "ბროტ",
     "example": "Das Brot ist frisch.",
     "exampleKa": "პური ახალია.",
     "examplePhonetic": "/das bɾˈoːt ɪst frˈɪʃ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-02",
@@ -212,18 +203,17 @@
     "term": "Wasser",
     "translation": "წყალი",
     "phonetic": "/vˈasɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "ვასერ",
     "example": "Ich trinke Wasser.",
     "exampleKa": "მე წყალს ვსვამ.",
     "examplePhonetic": "/ɪç tɾˈɪŋkə vˈasɜ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-03",
@@ -231,18 +221,17 @@
     "term": "Apfel",
     "translation": "ვაშლი",
     "phonetic": "/ˈapfəl/",
-    "phoneticKa": "",
+    "phoneticKa": "აპფელ",
     "example": "Ich esse einen Apfel.",
     "exampleKa": "მე ვაშლს ვჭამ.",
     "examplePhonetic": "/ɪç ˈɛsə ˌaɪnən ˈapfəl/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-04",
@@ -250,18 +239,17 @@
     "term": "Milch",
     "translation": "რძე",
     "phonetic": "/mˈɪlç/",
-    "phoneticKa": "",
+    "phoneticKa": "მილხ",
     "example": "Die Milch ist kalt.",
     "exampleKa": "რძე ცივია.",
     "examplePhonetic": "/diː mˈɪlç ɪst kˈalt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-05",
@@ -269,18 +257,17 @@
     "term": "Käse",
     "translation": "ყველი",
     "phonetic": "/kˈɛːzə/",
-    "phoneticKa": "",
+    "phoneticKa": "კეზე",
     "example": "Ich esse Käse.",
     "exampleKa": "მე ყველს ვჭამ.",
     "examplePhonetic": "/ɪç ˈɛsə kˈɛːzə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-food-06",
@@ -288,18 +275,17 @@
     "term": "Kaffee",
     "translation": "ყავა",
     "phonetic": "/kˈafeː/",
-    "phoneticKa": "",
+    "phoneticKa": "კაფე",
     "example": "Ich trinke Kaffee.",
     "exampleKa": "მე ყავას ვსვამ.",
     "examplePhonetic": "/ɪç tɾˈɪŋkə kˈafeː/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-01",
@@ -307,18 +293,17 @@
     "term": "Zug",
     "translation": "მატარებელი",
     "phonetic": "/tsˈuːk/",
-    "phoneticKa": "",
+    "phoneticKa": "ცუგ",
     "example": "Der Zug fährt ab.",
     "exampleKa": "მატარებელი გადის.",
     "examplePhonetic": "/dɛɾ tsˈuːk fˈɛːɾt ˈap/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-02",
@@ -326,18 +311,17 @@
     "term": "Flughafen",
     "translation": "აეროპორტი",
     "phonetic": "/flˈuːɡhɑːfən/",
-    "phoneticKa": "",
+    "phoneticKa": "ფლუგჰაფენ",
     "example": "Der Flughafen ist groß.",
     "exampleKa": "აეროპორტი დიდია.",
     "examplePhonetic": "/dɛɾ flˈuːɡhɑːfən ɪst ɡɾˈoːs/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-03",
@@ -345,18 +329,17 @@
     "term": "Bus",
     "translation": "ავტობუსი",
     "phonetic": "/bˈʊs/",
-    "phoneticKa": "",
+    "phoneticKa": "ბუს",
     "example": "Ich nehme den Bus.",
     "exampleKa": "ავტობუსით მივდივარ.",
     "examplePhonetic": "/ɪç nˈeːmə deːn bˈʊs/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-04",
@@ -364,18 +347,17 @@
     "term": "Fahrkarte",
     "translation": "ბილეთი",
     "phonetic": "/fˈɑːɾkaɾtə/",
-    "phoneticKa": "",
+    "phoneticKa": "ფარკარტე",
     "example": "Ich kaufe eine Fahrkarte.",
     "exampleKa": "ბილეთს ვყიდულობ.",
     "examplePhonetic": "/ɪç kˈaʊfə ˌaɪnə fˈɑːɾkaɾtə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-05",
@@ -383,18 +365,17 @@
     "term": "Hotel",
     "translation": "სასტუმრო",
     "phonetic": "/hˈoːtəl/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰოტელ",
     "example": "Das Hotel ist schön.",
     "exampleKa": "სასტუმრო ლამაზია.",
     "examplePhonetic": "/das hˈoːtəl ɪst ʃˈøːn/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-travel-06",
@@ -402,18 +383,17 @@
     "term": "Koffer",
     "translation": "ჩემოდანი",
     "phonetic": "/kˈɔfɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "კოფერ",
     "example": "Mein Koffer ist schwer.",
     "exampleKa": "ჩემი ჩემოდანი მძიმეა.",
     "examplePhonetic": "/maɪn kˈɔfɜ ɪst ʃvˈeːɾ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-01",
@@ -421,18 +401,17 @@
     "term": "Geschäft",
     "translation": "მაღაზია",
     "phonetic": "/ɡəʃˈɛft/",
-    "phoneticKa": "",
+    "phoneticKa": "გეშეფტ",
     "example": "Das Geschäft ist offen.",
     "exampleKa": "მაღაზია ღიაა.",
     "examplePhonetic": "/das ɡəʃˈɛft ɪst ˈɔfən/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-02",
@@ -440,18 +419,17 @@
     "term": "Preis",
     "translation": "ფასი",
     "phonetic": "/pɾˈaɪs/",
-    "phoneticKa": "",
+    "phoneticKa": "პრაის",
     "example": "Der Preis ist hoch.",
     "exampleKa": "ფასი მაღალია.",
     "examplePhonetic": "/dɛɾ pɾˈaɪs ɪst hˈoːx/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-03",
@@ -459,18 +437,17 @@
     "term": "Geld",
     "translation": "ფული",
     "phonetic": "/ɡˈɛlt/",
-    "phoneticKa": "",
+    "phoneticKa": "გელტ",
     "example": "Ich habe genug Geld.",
     "exampleKa": "საკმარისი ფული მაქვს.",
     "examplePhonetic": "/ɪç hɑːbə ɡənˈuːk ɡˈɛlt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-04",
@@ -478,18 +455,17 @@
     "term": "Hemd",
     "translation": "პერანგი",
     "phonetic": "/hˈɛmt/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰემტ",
     "example": "Das Hemd ist blau.",
     "exampleKa": "პერანგი ლურჯია.",
     "examplePhonetic": "/das hˈɛmt ɪst blˈaʊ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-05",
@@ -497,18 +473,17 @@
     "term": "Tasche",
     "translation": "ჩანთა",
     "phonetic": "/tˈaʃə/",
-    "phoneticKa": "",
+    "phoneticKa": "ტაშე",
     "example": "Die Tasche ist neu.",
     "exampleKa": "ჩანთა ახალია.",
     "examplePhonetic": "/diː tˈaʃə ɪst nˈɔø/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-shopping-06",
@@ -516,18 +491,17 @@
     "term": "Markt",
     "translation": "ბაზარი",
     "phonetic": "/mˈaɾkt/",
-    "phoneticKa": "",
+    "phoneticKa": "მარკტ",
     "example": "Der Markt ist heute voll.",
     "exampleKa": "დღეს ბაზარი ხალხმრავალია.",
     "examplePhonetic": "/dɛɾ mˈaɾkt ɪst hˈɔøtə fˈɔl/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-01",
@@ -535,18 +509,17 @@
     "term": "Arzt",
     "translation": "ექიმი",
     "phonetic": "/ˈaɾtst/",
-    "phoneticKa": "",
+    "phoneticKa": "არცტ",
     "example": "Der Arzt hilft mir.",
     "exampleKa": "ექიმი მეხმარება.",
     "examplePhonetic": "/dɛɾ ˈaɾtst hˈɪlft mˈiːɾ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-02",
@@ -554,18 +527,17 @@
     "term": "Medikament",
     "translation": "წამალი",
     "phonetic": "/mˌeːdiːkamˈɛnt/",
-    "phoneticKa": "",
+    "phoneticKa": "მედიკამენტ",
     "example": "Ich brauche ein Medikament.",
     "exampleKa": "წამალი მჭირდება.",
     "examplePhonetic": "/ɪç bɾˈaʊxə aɪn mˌeːdiːkamˈɛnt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-03",
@@ -573,18 +545,17 @@
     "term": "Krankenhaus",
     "translation": "საავადმყოფო",
     "phonetic": "/kɾˈankənhˌaʊs/",
-    "phoneticKa": "",
+    "phoneticKa": "კრანკენჰაუს",
     "example": "Das Krankenhaus ist groß.",
     "exampleKa": "საავადმყოფო დიდია.",
     "examplePhonetic": "/das kɾˈankənhˌaʊs ɪst ɡɾˈoːs/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-04",
@@ -592,18 +563,17 @@
     "term": "Schmerz",
     "translation": "ტკივილი",
     "phonetic": "/ʃmˈɛɾts/",
-    "phoneticKa": "",
+    "phoneticKa": "შმერც",
     "example": "Der Schmerz ist stark.",
     "exampleKa": "ტკივილი მაქვს.",
     "examplePhonetic": "/dɛɾ ʃmˈɛɾts ɪst ʃtˈaɾk/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-05",
@@ -611,18 +581,17 @@
     "term": "Hilfe",
     "translation": "დახმარება",
     "phonetic": "/hˈɪlfə/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰილფე",
     "example": "Ich brauche Hilfe.",
     "exampleKa": "დახმარება მჭირდება.",
     "examplePhonetic": "/ɪç bɾˈaʊxə hˈɪlfə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-health-06",
@@ -630,18 +599,17 @@
     "term": "Apotheke",
     "translation": "აფთიაქი",
     "phonetic": "/ˈɑpɔthˌeːkə/",
-    "phoneticKa": "",
+    "phoneticKa": "აპოთეკე",
     "example": "Die Apotheke ist geöffnet.",
     "exampleKa": "აფთიაქი ღიაა.",
     "examplePhonetic": "/diː ˈɑpɔthˌeːkə ɪst ɡəˈœfnət/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-family-01",
@@ -649,19 +617,20 @@
     "term": "Mutter",
     "translation": "დედა",
     "phonetic": "/mˈʊtɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "მუტერ",
     "example": "Meine Mutter ist hier.",
     "exampleKa": "ჩემი დედა აქ არის.",
     "examplePhonetic": "/mˌa‍ɪnə mˈʊtɜ ɪst hˈiːɾ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
     "qaFlags": [
-      "foreign_ka_phonetic",
       "generic_example"
-    ]
+    ],
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-family-02",
@@ -669,18 +638,17 @@
     "term": "Vater",
     "translation": "მამა",
     "phonetic": "/fˈɑːtɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "ფატერ",
     "example": "Mein Vater arbeitet.",
     "exampleKa": "ჩემი მამა მუშაობს.",
     "examplePhonetic": "/ma‍ɪn fˈɑːtɜ ˈaɾba‍ɪtət/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-people-01",
@@ -688,19 +656,20 @@
     "term": "Freund",
     "translation": "მეგობარი",
     "phonetic": "/frˈɔønt/",
-    "phoneticKa": "",
+    "phoneticKa": "ფროინტ",
     "example": "Mein Freund ist hier.",
     "exampleKa": "ჩემი მეგობარი აქ არის.",
     "examplePhonetic": "/ma‍ɪn frˈɔ‍ønt ɪst hˈiːɾ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
     "qaFlags": [
-      "foreign_ka_phonetic",
       "generic_example"
-    ]
+    ],
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-people-02",
@@ -708,18 +677,17 @@
     "term": "Nachbar",
     "translation": "მეზობელი",
     "phonetic": "/nˈɑːxbɑːɾ/",
-    "phoneticKa": "",
+    "phoneticKa": "ნახბარ",
     "example": "Mein Nachbar ist nett.",
     "exampleKa": "ჩემი მეზობელი კეთილია.",
     "examplePhonetic": "/ma‍ɪn nˌɑːxbɑːɾ ɪst nˈɛt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-work-01",
@@ -727,18 +695,17 @@
     "term": "Arbeit",
     "translation": "სამსახური",
     "phonetic": "/ˈaɾbaɪt/",
-    "phoneticKa": "",
+    "phoneticKa": "არბაიტ",
     "example": "Ich gehe zur Arbeit.",
     "exampleKa": "სამსახურში მივდივარ.",
     "examplePhonetic": "/ɪç ɡˈeːə t‍suːɾ ˈaɾba‍ɪt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-work-02",
@@ -746,18 +713,17 @@
     "term": "Büro",
     "translation": "ოფისი",
     "phonetic": "/bˈyːroː/",
-    "phoneticKa": "",
+    "phoneticKa": "ბიურო",
     "example": "Das Büro ist offen.",
     "exampleKa": "ოფისი ღიაა.",
     "examplePhonetic": "/das bˈyːroː ɪst ˈɔfən/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-school-01",
@@ -765,18 +731,17 @@
     "term": "Schule",
     "translation": "სკოლა",
     "phonetic": "/ʃˈuːlə/",
-    "phoneticKa": "",
+    "phoneticKa": "შულე",
     "example": "Die Schule ist in der Nähe.",
     "exampleKa": "სკოლა ახლოსაა.",
     "examplePhonetic": "/diː ʃˈuːlə ɪst ɪn dɛɾ nˈɛːə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-school-02",
@@ -784,18 +749,17 @@
     "term": "Lehrer",
     "translation": "მასწავლებელი",
     "phonetic": "/lˈeːrɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "ლერერ",
     "example": "Der Lehrer spricht.",
     "exampleKa": "მასწავლებელი საუბრობს.",
     "examplePhonetic": "/dɛɾ lˈeːrɜ ʃpɾˈɪçt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-nature-01",
@@ -803,18 +767,17 @@
     "term": "Baum",
     "translation": "ხე",
     "phonetic": "/bˈaʊm/",
-    "phoneticKa": "",
+    "phoneticKa": "ბაუმ",
     "example": "Der Baum ist hoch.",
     "exampleKa": "ხე მაღალია.",
     "examplePhonetic": "/dɛɾ bˈa‍ʊm ɪst hˈoːx/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-nature-02",
@@ -822,18 +785,17 @@
     "term": "Blume",
     "translation": "ყვავილი",
     "phonetic": "/blˈʊmə/",
-    "phoneticKa": "",
+    "phoneticKa": "ბლუმე",
     "example": "Die Blume ist schön.",
     "exampleKa": "ყვავილი ლამაზია.",
     "examplePhonetic": "/diː blˈʊmə ɪst ʃˈøːn/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-weather-01",
@@ -841,18 +803,17 @@
     "term": "Sonne",
     "translation": "მზე",
     "phonetic": "/zˈɔnə/",
-    "phoneticKa": "",
+    "phoneticKa": "ზონე",
     "example": "Die Sonne scheint.",
     "exampleKa": "მზე ანათებს.",
     "examplePhonetic": "/diː zˈɔnə ʃˈa‍ɪnt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-weather-02",
@@ -860,18 +821,17 @@
     "term": "Regen",
     "translation": "წვიმა",
     "phonetic": "/rˈeːɡən/",
-    "phoneticKa": "",
+    "phoneticKa": "რეგენ",
     "example": "Draußen gibt es Regen.",
     "exampleKa": "გარეთ წვიმაა.",
     "examplePhonetic": "/dɾˈa‍ʊsən ɡˈiːpt ɛs rˈeːɡən/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-animals-01",
@@ -879,18 +839,17 @@
     "term": "Hund",
     "translation": "ძაღლი",
     "phonetic": "/hˈʊnt/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰუნტ",
     "example": "Der Hund spielt.",
     "exampleKa": "ძაღლი თამაშობს.",
     "examplePhonetic": "/dɛɾ hˈʊnt ʃpˈiːlt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-animals-02",
@@ -898,18 +857,17 @@
     "term": "Katze",
     "translation": "კატა",
     "phonetic": "/kˈatsə/",
-    "phoneticKa": "",
+    "phoneticKa": "კაცე",
     "example": "Die Katze schläft.",
     "exampleKa": "კატას სძინავს.",
     "examplePhonetic": "/diː kˈat‍sə ʃlˈɛft/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-clothing-01",
@@ -917,18 +875,17 @@
     "term": "Jacke",
     "translation": "ქურთუკი",
     "phonetic": "/jˈakə/",
-    "phoneticKa": "",
+    "phoneticKa": "იაკე",
     "example": "Das ist meine Jacke.",
     "exampleKa": "ეს ჩემი ქურთუკია.",
     "examplePhonetic": "/das ɪst mˌa‍ɪnə jˈakə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-clothing-02",
@@ -936,18 +893,17 @@
     "term": "Schuhe",
     "translation": "ფეხსაცმელი",
     "phonetic": "/ʃˈuːə/",
-    "phoneticKa": "",
+    "phoneticKa": "შუჰე",
     "example": "Diese Schuhe sind neu.",
     "exampleKa": "ეს ფეხსაცმელი ახალია.",
     "examplePhonetic": "/dˌiːzə ʃˈuːə zɪnt nˈɔ‍ø/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-city-01",
@@ -955,18 +911,17 @@
     "term": "Straße",
     "translation": "ქუჩა",
     "phonetic": "/ʃtɾˈɑːsə/",
-    "phoneticKa": "",
+    "phoneticKa": "შტრასე",
     "example": "Diese Straße ist lang.",
     "exampleKa": "ეს ქუჩა გრძელია.",
     "examplePhonetic": "/dˌiːzə ʃtɾˈɑːsə ɪst lˈaŋ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-city-02",
@@ -974,18 +929,17 @@
     "term": "Park",
     "translation": "პარკი",
     "phonetic": "/pˈaɾk/",
-    "phoneticKa": "",
+    "phoneticKa": "პარკ",
     "example": "Ich gehe in den Park.",
     "exampleKa": "პარკში მივდივარ.",
     "examplePhonetic": "/ɪç ɡˈeːə ɪn deːn pˈaɾk/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-hobbies-01",
@@ -993,18 +947,17 @@
     "term": "Musik",
     "translation": "მუსიკა",
     "phonetic": "/muːzˈiːk/",
-    "phoneticKa": "",
+    "phoneticKa": "მუზიკ",
     "example": "Ich liebe Musik.",
     "exampleKa": "მუსიკა მიყვარს.",
     "examplePhonetic": "/ɪç lˈiːbə muːzˈiːk/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-hobbies-02",
@@ -1012,18 +965,17 @@
     "term": "Film",
     "translation": "ფილმი",
     "phonetic": "/fˈɪlm/",
-    "phoneticKa": "",
+    "phoneticKa": "ფილმ",
     "example": "Dieser Film ist interessant.",
     "exampleKa": "ეს ფილმი საინტერესოა.",
     "examplePhonetic": "/dˌiːzɜ fˈɪlm ɪst ˌɪntərɛsˈant/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-sports-01",
@@ -1031,18 +983,17 @@
     "term": "Fußball",
     "translation": "ფეხბურთი",
     "phonetic": "/fˈʊsbal/",
-    "phoneticKa": "",
+    "phoneticKa": "ფუსბალ",
     "example": "Ich spiele Fußball.",
     "exampleKa": "ფეხბურთს ვთამაშობ.",
     "examplePhonetic": "/ɪç ʃpˈiːlə fˈʊsbal/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-technology-01",
@@ -1050,18 +1001,17 @@
     "term": "Computer",
     "translation": "კომპიუტერი",
     "phonetic": "/(en)kəmpjˈuːtə(de)/",
-    "phoneticKa": "",
+    "phoneticKa": "კომპიუტერ",
     "example": "Mein Computer funktioniert.",
     "exampleKa": "ჩემი კომპიუტერი მუშაობს.",
     "examplePhonetic": "/ma‍ɪn (‍e‍n)kəmpjˈuːtə(‍d‍e) fˌʊŋkt‍sɪˌoːnˈiːɾt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-technology-02",
@@ -1069,18 +1019,17 @@
     "term": "Handy",
     "translation": "ტელეფონი",
     "phonetic": "/hˈɛndiː/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰენდი",
     "example": "Mein Handy ist neu.",
     "exampleKa": "ჩემი ტელეფონი ახალია.",
     "examplePhonetic": "/ma‍ɪn hˈɛndiː ɪst nˈɔ‍ø/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-communication-01",
@@ -1088,18 +1037,17 @@
     "term": "Frage",
     "translation": "კითხვა",
     "phonetic": "/frˈɑːɡə/",
-    "phoneticKa": "",
+    "phoneticKa": "ფრაგე",
     "example": "Ich habe eine Frage.",
     "exampleKa": "კითხვა მაქვს.",
     "examplePhonetic": "/ɪç hɑːbə ˌa‍ɪnə frˈɑːɡə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-communication-02",
@@ -1107,18 +1055,17 @@
     "term": "Antwort",
     "translation": "პასუხი",
     "phonetic": "/ˈantvɔɾt/",
-    "phoneticKa": "",
+    "phoneticKa": "ანტვორტ",
     "example": "Ich kenne die Antwort.",
     "exampleKa": "პასუხი ვიცი.",
     "examplePhonetic": "/ɪç kˈɛnə diː ˈantvɔɾt/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-restaurant-01",
@@ -1126,18 +1073,17 @@
     "term": "Speisekarte",
     "translation": "მენიუ",
     "phonetic": "/ʃpˈaɪzeːkˌaɾtə/",
-    "phoneticKa": "",
+    "phoneticKa": "შპაიზეკარტე",
     "example": "Die Speisekarte, bitte.",
     "exampleKa": "მენიუ მომეცით, გთხოვთ.",
     "examplePhonetic": "/diː ʃpˈa‍ɪzeːkˌaɾtə bˈɪtə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-restaurant-02",
@@ -1145,18 +1091,17 @@
     "term": "Rechnung",
     "translation": "ანგარიში",
     "phonetic": "/rˈɛçnʊŋ/",
-    "phoneticKa": "",
+    "phoneticKa": "რეხნუნგ",
     "example": "Die Rechnung, bitte.",
     "exampleKa": "ანგარიში მომიტანეთ, გთხოვთ.",
     "examplePhonetic": "/diː rˈɛçnʊŋ bˈɪtə/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-body-01",
@@ -1164,18 +1109,17 @@
     "term": "Hand",
     "translation": "ხელი",
     "phonetic": "/hˈant/",
-    "phoneticKa": "",
+    "phoneticKa": "ჰანტ",
     "example": "Meine Hand tut weh.",
     "exampleKa": "ხელი მტკივა.",
     "examplePhonetic": "/mˌa‍ɪnə hˈant tˈuːt vˈeː/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-body-02",
@@ -1183,18 +1127,17 @@
     "term": "Kopf",
     "translation": "თავი",
     "phonetic": "/kˈɔpf/",
-    "phoneticKa": "",
+    "phoneticKa": "კოპფ",
     "example": "Mein Kopf tut weh.",
     "exampleKa": "თავი მტკივა.",
     "examplePhonetic": "/ma‍ɪn kˈɔpf tˈuːt vˈeː/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-culture-01",
@@ -1202,18 +1145,17 @@
     "term": "Museum",
     "translation": "მუზეუმი",
     "phonetic": "/muːzˈeːʊm/",
-    "phoneticKa": "",
+    "phoneticKa": "მუზეეუმ",
     "example": "Das Museum ist geöffnet.",
     "exampleKa": "მუზეუმი ღიაა.",
     "examplePhonetic": "/das muːzˈeːʊm ɪst ɡəˈœfnət/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-culture-02",
@@ -1221,18 +1163,17 @@
     "term": "Theater",
     "translation": "თეატრი",
     "phonetic": "/teːˈɑːtɜ/",
-    "phoneticKa": "",
+    "phoneticKa": "თეატერ",
     "example": "Ich gehe ins Theater.",
     "exampleKa": "თეატრში მივდივარ.",
     "examplePhonetic": "/ɪç ɡˈeːə ɪns teːˈɑːtɜ/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-celebrations-01",
@@ -1240,18 +1181,17 @@
     "term": "Geburtstag",
     "translation": "დაბადების დღე",
     "phonetic": "/ɡəbˈʊɐtstɑːk/",
-    "phoneticKa": "",
+    "phoneticKa": "გებურტსტაგ",
     "example": "Heute habe ich Geburtstag.",
     "exampleKa": "დღეს ჩემი დაბადების დღეა.",
     "examplePhonetic": "/hˈɔ‍øtə hɑːbə ɪç ɡəbˈʊ‍ɐtstɑːk/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-celebrations-02",
@@ -1259,18 +1199,17 @@
     "term": "Geschenk",
     "translation": "საჩუქარი",
     "phonetic": "/ɡəʃˈɛŋk/",
-    "phoneticKa": "",
+    "phoneticKa": "გეშენკ",
     "example": "Dieses Geschenk ist für dich.",
     "exampleKa": "ეს საჩუქარი შენთვისაა.",
     "examplePhonetic": "/dˌiːzəs ɡəʃˈɛŋk ɪst fyːɾ dˈɪç/",
     "level": "A1",
     "source": "existing_demo",
-    "partOfSpeech": "",
+    "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "",
     "quizDistractors": [],
-    "qaFlags": [
-      "foreign_ka_phonetic"
-    ]
+    "phoneticKaStatus": "editorial_approximation_v16",
+    "posReview": "editorial_v16_lexical_category"
   },
   {
     "id": "de-adj-0001",

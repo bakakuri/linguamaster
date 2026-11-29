@@ -2,6 +2,8 @@ import {updateOutboxStatus,pendingOperations,flushOutbox} from './core/supabase.
 import {ensureGermanLevel,setGermanLevel,germanLevel} from './data/german-course.js';
 import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft} from './pages/lesson-player.js';
 import {mistakePracticeAction} from './pages/mistake-practice.js';
+import {productionAction,productionDraft,productionRubric} from './pages/lesson-production.js';
+import {advancedTopicAction} from './pages/lesson-topic-v15-1.js';
 import {listeningAction} from './pages/study-listening.js';
 import {speakingAction} from './pages/study-speaking.js';
 import {quizAction} from './pages/study-quiz.js';
@@ -279,6 +281,8 @@ app.addEventListener('click',async event=>{
   return;
  }
  if(d.slide){advanceCarousel(Number(d.slide));return;}
+ if(d.action==='lesson-topic-answer'){advancedTopicAction(d,app,lessonLevel,lessonNumber);return;}
+ if(d.action?.startsWith('lesson-prod-')){productionAction(d.action,app,lessonLevel,lessonNumber);return;}
  if(d.action?.startsWith('lesson-error-')){mistakePracticeAction(d.action,d,app,lessonLevel);return;}
  if(d.action?.startsWith('study-listen-')){listeningAction(d.action,d,app);return;}
  if(d.action?.startsWith('study-speak-')){speakingAction(d.action,d,app);return;}
@@ -347,7 +351,7 @@ app.addEventListener('click',async event=>{
   case 'speak-word':speak('word');break;
   case 'record':startRecognition();break;
   case 'complete-lesson':{
-   if(!canCompleteLesson(lessonLevel,lessonNumber)){toast('საჭიროა ლექსიკის მინ. 4/5 და გრამატიკის ყველა სწორი პასუხი (A1: 2/2, A2: 3/3, B1: 4/4)');break;}
+   if(!canCompleteLesson(lessonLevel,lessonNumber)){toast('საჭიროა ლექსიკის მინ. 4/5 და გრამატიკის ყველა სწორი პასუხი (A1: 2/2, A2: 3/3, B1–C2: 4/4)');break;}
    if(completedLesson(lessonNumber,lessonLevel)){toast('ეს გაკვეთილი უკვე დასრულებულია');openSection('lessons');break;}
    button.disabled=true;
    try{await markLessonComplete(lessonLevel,lessonNumber);toast('გაკვეთილი შენახულია; სინქრონიზაცია გაგრძელდება ავტომატურად ✓');openSection('lessons');}
@@ -378,6 +382,10 @@ app.addEventListener('change',async event=>{
  if(event.target?.id==='study-settings-daily-goal')settingsDailyGoalChange(event.target.value).catch(e=>toast('მიზანი ვერ შეინახა: '+e.message));
 });
 app.addEventListener('input',event=>{
+ if(event.target.matches('input[data-prod-rubric]')){productionRubric(lessonLevel,lessonNumber,event.target.dataset.prodRubric,event.target.checked);return;}
+ if(event.target.id==='lm-writing-draft'||event.target.id==='lm-speaking-transcript'){
+  productionDraft(lessonLevel,lessonNumber,event.target.id==='lm-writing-draft'?'writing':'speaking',event.target.value);return;
+ }
  if(event.target.id?.startsWith('a2-blank-')){rememberGrammarDraft(lessonLevel,lessonNumber,Number(event.target.id.slice(9)),event.target.value);return;}
  if(event.target.id==='vocab-theme-search'){filterVocabularyThemes(event.target.value,app);return;}
  if(event.target.id!=='home-search')return;
@@ -521,6 +529,11 @@ document.addEventListener('linguamaster-progress-updated',e=>{
  // Repaint only the active content; keep header, sidebar and banner shell.
  container.innerHTML=renderModule(activeSection,false,'',moduleOptions());
  if(activeSection==='progress')initProgressDashboard(container);
+});
+// External tab logout/login must not leave protected dashboard content visible.
+document.addEventListener('linguamaster-external-session-changed',()=>{
+ // Cross-tab auth events occur rarely and require a fresh trusted session load.
+ location.reload();
 });
 initStore().then(async user=>{
  if(user){if(selectedLanguage()==='de')await ensureGermanLevel(germanLevel()).catch(e=>console.warn('German content:',e.message));

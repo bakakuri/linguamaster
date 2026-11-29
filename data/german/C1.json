@@ -6,8 +6,8 @@
     "translation": "მოქმედებების განრიგი",
     "phonetic": "/dɛɾ ˈaplaʊfplˌɑːn/",
     "phoneticKa": "დერ აპლაუფპლან",
-    "example": "Im Text wird der Begriff „Ablaufplan“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Ablaufplan“ — მოქმედებების განრიგი.",
+    "example": "Der Ablaufplan legt die einzelnen Schritte des Projekts fest.",
+    "exampleKa": "სამოქმედო გეგმა პროექტის ცალკეულ ეტაპებს განსაზღვრავს.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -20,7 +20,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0006",
@@ -29,8 +30,8 @@
     "translation": "მყიდველი",
     "phonetic": "/dɛɾ ˈapnˌeːmɜ/",
     "phoneticKa": "დერ აპნემე",
-    "example": "Im Text wird der Begriff „Abnehmer“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Abnehmer“ — მყიდველი.",
+    "example": "Die Firma sucht Abnehmer für ihre neuen Produkte.",
+    "exampleKa": "კომპანია თავისი ახალი პროდუქტების მყიდველებს ეძებს.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -43,7 +44,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0007",
@@ -52,8 +54,8 @@
     "translation": "გასაღების ბაზარი",
     "phonetic": "/dɛɾ ˈapzˌatsmaɾkt/",
     "phoneticKa": "დერ აპზატსმარკტ",
-    "example": "Im Text wird der Begriff „Absatzmarkt“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Absatzmarkt“ — გასაღების ბაზარი.",
+    "example": "Der europäische Absatzmarkt ist für das Unternehmen besonders wichtig.",
+    "exampleKa": "ევროპული გასაღების ბაზარი კომპანიისთვის განსაკუთრებით მნიშვნელოვანია.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -66,7 +68,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0008",
@@ -75,8 +78,8 @@
     "translation": "ეკონომიკური დაღმასვლა",
     "phonetic": "/dɛɾ ˈapʃvˌʊŋ/",
     "phoneticKa": "დერ აპშვუნგ",
-    "example": "Im Text wird der Begriff „Abschwung“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Abschwung“ — ეკონომიკური დაღმასვლა.",
+    "example": "Im wirtschaftlichen Abschwung sinkt häufig die Nachfrage.",
+    "exampleKa": "ეკონომიკური დაღმასვლის დროს მოთხოვნა ხშირად მცირდება.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -89,7 +92,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0009",
@@ -98,8 +102,8 @@
     "translation": "საქმის ჩანაწერი",
     "phonetic": "/dɛɾ ˈaktənfɜmɜk/",
     "phoneticKa": "დერ აკტენფემეკ",
-    "example": "Im Text wird der Begriff „Aktenvermerk“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Aktenvermerk“ — საქმის ჩანაწერი.",
+    "example": "Die Beamtin hielt den Vorgang in einem Aktenvermerk fest.",
+    "exampleKa": "მოხელემ შემთხვევა საქმის ჩანაწერში დააფიქსირა.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -112,7 +116,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0010",
@@ -121,8 +126,8 @@
     "translation": "ასაკობრივი საშუალო მაჩვენებელი",
     "phonetic": "/dɛɾ ˈaltɜsdˌʊɐksçnɪt/",
     "phoneticKa": "დერ ალტესდუაკსხნიტ",
-    "example": "Im Text wird der Begriff „Altersdurchschnitt“ erläutert.",
-    "exampleKa": "ტექსტში განიმარტება ცნება „Altersdurchschnitt“ — ასაკობრივი საშუალო მაჩვენებელი.",
+    "example": "Der Altersdurchschnitt der Teilnehmenden liegt bei 34 Jahren.",
+    "exampleKa": "მონაწილეთა საშუალო ასაკი 34 წელია.",
     "examplePhonetic": "",
     "level": "C1",
     "partOfSpeech": "არსებითი სახელი",
@@ -135,7 +140,8 @@
     "source": "user_json",
     "qaFlags": [
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c1-0011",

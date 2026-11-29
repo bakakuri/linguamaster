@@ -6,9 +6,9 @@
     "translation": "ადრესატი",
     "phonetic": "/dɛɾ ˌadɾɛsˈɑːt/",
     "phoneticKa": "დერ ადრესატ",
-    "example": "Der Adressat wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ადრესატი.",
-    "examplePhonetic": "დერ ადრესატ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Bitte prüfen Sie, ob der Adressat die Nachricht erhalten hat.",
+    "exampleKa": "გთხოვთ, გადაამოწმოთ, მიიღო თუ არა ადრესატმა შეტყობინება.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Adressat — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Adressaten. მრავლობითი: Adressaten.",
@@ -19,8 +19,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0002",
@@ -29,9 +30,9 @@
     "translation": "შრომის უსაფრთხოება",
     "phonetic": "/dɛɾ ˈaɾbaɪtsçˌʊts/",
     "phoneticKa": "დერ არბაიტსხუტს",
-    "example": "Der Arbeitsschutz wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: შრომის უსაფრთხოება.",
-    "examplePhonetic": "დერ არბაიტსხუტს ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Arbeitsschutz spielt in der Produktion eine wichtige Rolle.",
+    "exampleKa": "შრომის უსაფრთხოება წარმოებაში მნიშვნელოვან როლს ასრულებს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Arbeitsschutz — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Arbeitsschutz. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია.",
@@ -42,8 +43,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0003",
@@ -52,9 +54,9 @@
     "translation": "ანაბეჭდი",
     "phonetic": "/dɛɾ ˈapdɾʊk/",
     "phoneticKa": "დერ აპდრუკ",
-    "example": "Der Abdruck wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ანაბეჭდი.",
-    "examplePhonetic": "დერ აპდრუკ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Auf dem Dokument war ein deutlicher Abdruck des Stempels zu sehen.",
+    "exampleKa": "დოკუმენტზე ბეჭდის მკაფიო ანაბეჭდი ჩანდა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Abdruck — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Abdruck. მრავლობითი: Abdrücke.",
@@ -65,8 +67,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0004",
@@ -75,9 +78,9 @@
     "translation": "გადინება",
     "phonetic": "/dɛɾ ˈapflˌʊs/",
     "phoneticKa": "დერ აპფლუს",
-    "example": "Der Abfluss wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: გადინება.",
-    "examplePhonetic": "დერ აპფლუს ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Nach dem Unwetter war der Abfluss verstopft.",
+    "exampleKa": "ძლიერი წვიმის შემდეგ წყლის სადინარი გაიჭედა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Abfluss — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Abfluss. მრავლობითი: Abflüsse.",
@@ -88,8 +91,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0005",
@@ -98,9 +102,9 @@
     "translation": "შედარება",
     "phonetic": "/dɛɾ ˈapɡlˌaɪç/",
     "phoneticKa": "დერ აპგლაიხ",
-    "example": "Der Abgleich wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: შედარება.",
-    "examplePhonetic": "დერ აპგლაიხ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Abgleich der beiden Listen ergab mehrere Unterschiede.",
+    "exampleKa": "ორი სიის შედარებამ რამდენიმე განსხვავება გამოავლინა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Abgleich — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Abgleich. მრავლობითი: Abgleiche.",
@@ -114,8 +118,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0006",
@@ -124,9 +129,9 @@
     "translation": "ფერდობი",
     "phonetic": "/dɛɾ ˈaphˌaŋ/",
     "phoneticKa": "დერ აპჰანგ",
-    "example": "Der Abhang wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ფერდობი.",
-    "examplePhonetic": "დერ აპჰანგ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Weg führt an einem steilen Abhang entlang.",
+    "exampleKa": "ბილიკი ციცაბო ფერდობის გასწვრივ გადის.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Abhang — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Abhang. მრავლობითი: Abhänge.",
@@ -137,8 +142,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-b2-0008",
@@ -147,9 +153,9 @@
     "translation": "მანძილის დამჭერი",
     "phonetic": "/dɛɾ ˈapʃtˌanthaltɜ/",
     "phoneticKa": "დერ აპშტანტჰალტე",
-    "example": "Der Abstandhalter wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: მანძილის დამჭერი.",
-    "examplePhonetic": "დერ აპშტანტჰალტე ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Zwischen den beiden Glasscheiben sorgt ein Abstandhalter für einen gleichmäßigen Abstand.",
+    "exampleKa": "ორი მინის ფირფიტის შორის მანძილის დამჭერი თანაბარ დაშორებას უზრუნველყოფს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Abstandhalter — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Abstandhalter. მრავლობითი: Abstandhalter.",
@@ -160,8 +166,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0009",
@@ -170,9 +177,9 @@
     "translation": "მოქმედი პირი",
     "phonetic": "/dɛɾ aktˈøːɾ/",
     "phoneticKa": "დერ აკტორ",
-    "example": "Der Akteur wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: მოქმედი პირი.",
-    "examplePhonetic": "დერ აკტორ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Mehrere politische Akteure beteiligten sich an den Verhandlungen.",
+    "exampleKa": "მოლაპარაკებებში რამდენიმე პოლიტიკური მოქმედი პირი მონაწილეობდა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Akteur — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Akteur. მრავლობითი: Akteure.",
@@ -183,8 +190,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0010",
@@ -193,9 +201,9 @@
     "translation": "სანახაობა",
     "phonetic": "/dɛɾ ˈanblˌɪk/",
     "phoneticKa": "დერ ანბლიკ",
-    "example": "Der Anblick wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: სანახაობა.",
-    "examplePhonetic": "დერ ანბლიკ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Anblick der verschneiten Berge beeindruckte die Reisenden.",
+    "exampleKa": "თოვლიანი მთების ხედმა მოგზაურებზე დიდი შთაბეჭდილება მოახდინა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Anblick — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Anblick. მრავლობითი: Anblicke.",
@@ -206,8 +214,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0011",
@@ -216,9 +225,9 @@
     "translation": "ორიენტირი",
     "phonetic": "/dɛɾ ˈanhˌaltspʊŋkt/",
     "phoneticKa": "დერ ანჰალტსპუნგკტ",
-    "example": "Der Anhaltspunkt wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ორიენტირი.",
-    "examplePhonetic": "დერ ანჰალტსპუნგკტ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Die Ermittler fanden einen ersten Anhaltspunkt für die Ursache des Brandes.",
+    "exampleKa": "გამომძიებლებმა ხანძრის მიზეზის შესახებ პირველი მინიშნება იპოვეს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Anhaltspunkt — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Anhaltspunkt. მრავლობითი: Anhaltspunkte.",
@@ -229,8 +238,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0012",
@@ -239,9 +249,9 @@
     "translation": "მცდელობა",
     "phonetic": "/dɛɾ ˈanlˌaʊf/",
     "phoneticKa": "დერ ანლაუფ",
-    "example": "Der Anlauf wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: მცდელობა.",
-    "examplePhonetic": "დერ ანლაუფ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Nach zwei gescheiterten Versuchen gelang ihr der dritte Anlauf.",
+    "exampleKa": "ორი წარუმატებელი მცდელობის შემდეგ მესამე ცდა წარმატებული აღმოჩნდა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Anlauf — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Anlauf. მრავლობითი: Anläufe.",
@@ -252,8 +262,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0013",
@@ -282,9 +293,9 @@
     "translation": "შთაბეჭდილება",
     "phonetic": "/dɛɾ ˈanʃˌaɪn/",
     "phoneticKa": "დერ ანშაინ",
-    "example": "Der Anschein wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: შთაბეჭდილება.",
-    "examplePhonetic": "დერ ანშაინ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Anschein von Sicherheit kann bei solchen Anlagen täuschen.",
+    "exampleKa": "ასეთ მოწყობილობებში უსაფრთხოების მოჩვენებითი შთაბეჭდილება შესაძლოა შეცდომაში შეგვიყვანოს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Anschein — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Anschein. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია.",
@@ -295,8 +306,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0015",
@@ -325,9 +337,9 @@
     "translation": "ბიძგი",
     "phonetic": "/dɛɾ ˈanʃtˌoːs/",
     "phoneticKa": "დერ ანშტოს",
-    "example": "Der Anstoß wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ბიძგი.",
-    "examplePhonetic": "დერ ანშტოს ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Seine Rede gab den Anstoß zu einer öffentlichen Diskussion.",
+    "exampleKa": "მისმა გამოსვლამ საჯარო დისკუსიას ბიძგი მისცა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Anstoß — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Anstoß. მრავლობითი: Anstöße.",
@@ -338,8 +350,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0017",
@@ -368,9 +381,9 @@
     "translation": "დანამატი",
     "phonetic": "/dɛɾ ˈaʊfʃlˌɑːk/",
     "phoneticKa": "დერ აუფშლაკ",
-    "example": "Der Aufschlag wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: დანამატი.",
-    "examplePhonetic": "დერ აუფშლაკ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Für die Lieferung am Wochenende wird ein Aufschlag berechnet.",
+    "exampleKa": "შაბათ-კვირას მიწოდებისთვის დამატებითი გადასახადი ირიცხება.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Aufschlag — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Aufschlag. მრავლობითი: Aufschläge.",
@@ -381,8 +394,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0019",
@@ -391,9 +405,9 @@
     "translation": "გადადება",
     "phonetic": "/dɛɾ ˈaʊfʃˌuːp/",
     "phoneticKa": "დერ აუფშუპ",
-    "example": "Der Aufschub wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: გადადება.",
-    "examplePhonetic": "დერ აუფშუპ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Wegen des Sturms beantragten die Bauarbeiter einen Aufschub.",
+    "exampleKa": "ქარიშხლის გამო მშენებლობის მუშებმა გადავადება მოითხოვეს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Aufschub — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Aufschub. მრავლობითი: Aufschübe.",
@@ -404,8 +418,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0020",
@@ -414,9 +429,9 @@
     "translation": "აღმავლობა",
     "phonetic": "/dɛɾ ˈaʊfʃvˌʊŋ/",
     "phoneticKa": "დერ აუფშვუნგ",
-    "example": "Der Aufschwung wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: აღმავლობა.",
-    "examplePhonetic": "დერ აუფშვუნგ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Die Region erlebte nach der Krise einen wirtschaftlichen Aufschwung.",
+    "exampleKa": "კრიზისის შემდეგ რეგიონმა ეკონომიკური აღმავლობა განიცადა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Aufschwung — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Aufschwung. მრავლობითი: Aufschwünge.",
@@ -430,8 +445,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0021",
@@ -460,9 +476,9 @@
     "translation": "გაუმართაობა",
     "phonetic": "/dɛɾ ˈaʊsfˌal/",
     "phoneticKa": "დერ აუსფალ",
-    "example": "Der Ausfall wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: გაუმართაობა.",
-    "examplePhonetic": "დერ აუსფალ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der plötzliche Ausfall des Servers unterbrach den Unterricht.",
+    "exampleKa": "სერვერის მოულოდნელმა გათიშვამ გაკვეთილი შეწყვიტა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Ausfall — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Ausfall. მრავლობითი: Ausfälle.",
@@ -473,8 +489,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0023",
@@ -523,9 +540,9 @@
     "translation": "გამონაბოლქვი",
     "phonetic": "/dɛɾ ˈaʊsʃtˌoːs/",
     "phoneticKa": "დერ აუსშტოს",
-    "example": "Der Ausstoß wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: გამონაბოლქვი.",
-    "examplePhonetic": "დერ აუსშტოს ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Neue Grenzwerte sollen den Ausstoß von Schadstoffen senken.",
+    "exampleKa": "ახალმა ზღვრულმა ნორმებმა მავნე ნივთიერებების გამოყოფა უნდა შეამციროს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Ausstoß — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Ausstoß. მრავლობითი: Ausstöße.",
@@ -536,8 +553,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-b2-0026",
@@ -546,9 +564,9 @@
     "translation": "კვლევის დასკვნა",
     "phonetic": "/dɛɾ bəfˈʊnt/",
     "phoneticKa": "დერ ბეფუნტ",
-    "example": "Der Befund wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: კვლევის დასკვნა.",
-    "examplePhonetic": "დერ ბეფუნტ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der ärztliche Befund liegt seit gestern vor.",
+    "exampleKa": "ექიმის დასკვნა გუშინდლიდან ხელმისაწვდომია.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Befund — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Befund. მრავლობითი: Befunde.",
@@ -559,8 +577,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0027",
@@ -569,9 +588,9 @@
     "translation": "ტაში",
     "phonetic": "/dɛɾ bˈaɪfal/",
     "phoneticKa": "დერ ბაიფალ",
-    "example": "Der Beifall wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ტაში.",
-    "examplePhonetic": "დერ ბაიფალ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Nach dem Vortrag bekam die Rednerin viel Beifall.",
+    "exampleKa": "გამოსვლის შემდეგ მომხსენებელ ქალს დიდი აპლოდისმენტები მოჰყვა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Beifall — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Beifall. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია.",
@@ -582,8 +601,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0028",
@@ -592,9 +612,9 @@
     "translation": "გაწევრიანება",
     "phonetic": "/dɛɾ bˈaɪtɾɪt/",
     "phoneticKa": "დერ ბაიტრიტ",
-    "example": "Der Beitritt wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: გაწევრიანება.",
-    "examplePhonetic": "დერ ბაიტრიტ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Beitritt zum Verein ist ab 18 Jahren möglich.",
+    "exampleKa": "გაერთიანებაში გაწევრიანება 18 წლიდან არის შესაძლებელი.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Beitritt — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Beitritt. მრავლობითი: Beitritte.",
@@ -605,8 +625,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0029",
@@ -615,9 +636,9 @@
     "translation": "ინტერესი",
     "phonetic": "/dɛɾ bəlˈaŋ/",
     "phoneticKa": "დერ ბელანგ",
-    "example": "Der Belang wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ინტერესი.",
-    "examplePhonetic": "დერ ბელანგ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Bei dieser Entscheidung müssen wir die Belange der Anwohner berücksichtigen.",
+    "exampleKa": "ამ გადაწყვეტილების მიღებისას ადგილობრივი მცხოვრებლების ინტერესები უნდა გავითვალისწინოთ.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Belang — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Belang. მრავლობითი: Belange.",
@@ -628,8 +649,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0030",
@@ -638,9 +660,9 @@
     "translation": "შეხების წერტილი",
     "phonetic": "/dɛɾ bərˈyːrʊŋspˌʊŋkt/",
     "phoneticKa": "დერ ბერიურუნგსპუნგკტ",
-    "example": "Der Berührungspunkt wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: შეხების წერტილი.",
-    "examplePhonetic": "დერ ბერიურუნგსპუნგკტ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Die beiden Forschungsprojekte haben mehrere Berührungspunkte.",
+    "exampleKa": "ორ კვლევით პროექტს რამდენიმე საერთო საკითხი აკავშირებს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Berührungspunkt — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Berührungspunkt. მრავლობითი: Berührungspunkte.",
@@ -651,8 +673,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0031",
@@ -661,9 +684,9 @@
     "translation": "მარაგი",
     "phonetic": "/dɛɾ bəʃtˈant/",
     "phoneticKa": "დერ ბეშტანტ",
-    "example": "Der Bestand wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: მარაგი.",
-    "examplePhonetic": "დერ ბეშტანტ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der aktuelle Bestand reicht noch für zwei Wochen.",
+    "exampleKa": "ამჟამინდელი მარაგი კიდევ ორი კვირისთვის არის საკმარისი.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Bestand — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Bestand. მრავლობითი: Bestände.",
@@ -674,8 +697,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0033",
@@ -684,9 +708,9 @@
     "translation": "ოპერატორი",
     "phonetic": "/dɛɾ bətɾˈaɪbɜ/",
     "phoneticKa": "დერ ბეტრაიბე",
-    "example": "Der Betreiber wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: ოპერატორი.",
-    "examplePhonetic": "დერ ბეტრაიბე ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Betreiber der Anlage muss regelmäßige Kontrollen durchführen.",
+    "exampleKa": "დანადგარის ოპერატორმა რეგულარული შემოწმებები უნდა ჩაატაროს.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Betreiber — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Betreiber. მრავლობითი: Betreiber.",
@@ -697,8 +721,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0034",
@@ -707,9 +732,9 @@
     "translation": "საქმიანობის შეფერხება",
     "phonetic": "/dɛɾ bətɾˈiːbzaʊsfˌal/",
     "phoneticKa": "დერ ბეტრიბზაუსფალ",
-    "example": "Der Betriebsausfall wurde im Bericht erwähnt.",
-    "exampleKa": "ანგარიშში ნახსენები იყო: საქმიანობის შეფერხება.",
-    "examplePhonetic": "დერ ბეტრიბზაუსფალ ვუადე იმ ბერიხტ ერვენტ",
+    "example": "Der Betriebsausfall dauerte wegen eines Stromproblems drei Stunden.",
+    "exampleKa": "ელექტროენერგიასთან დაკავშირებული პრობლემის გამო საწარმოს მუშაობა სამი საათით შეწყდა.",
+    "examplePhonetic": "",
     "level": "B2",
     "partOfSpeech": "არსებითი სახელი",
     "grammarTip": "der Betriebsausfall — მამრობითი სქესის არსებითი სახელი. Akkusativ: den Betriebsausfall. მრავლობითი: Betriebsausfälle.",
@@ -720,8 +745,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example"
-    ]
+      "missing_example_phonetic"
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-b2-0035",

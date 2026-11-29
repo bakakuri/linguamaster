@@ -1,0 +1,404 @@
+{
+  "version": "16.0",
+  "scope": "66 demo entries: previously empty Georgian phonetic approximations; IPA not auto-corrected, pronunciation not verified by speaker",
+  "edits": [
+    {
+      "id": "de-greetings-02",
+      "term": "Auf Wiedersehen",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "აუფ ვიდერზეენ"
+    },
+    {
+      "id": "de-greetings-03",
+      "term": "Bitte",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბიტე"
+    },
+    {
+      "id": "de-greetings-05",
+      "term": "Ja",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ია"
+    },
+    {
+      "id": "de-home-01",
+      "term": "Haus",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰაუს"
+    },
+    {
+      "id": "de-home-02",
+      "term": "Tür",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ტიურ"
+    },
+    {
+      "id": "de-home-03",
+      "term": "Fenster",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფენსტერ"
+    },
+    {
+      "id": "de-home-04",
+      "term": "Tisch",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ტიშ"
+    },
+    {
+      "id": "de-home-05",
+      "term": "Stuhl",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შტულ"
+    },
+    {
+      "id": "de-home-06",
+      "term": "Zimmer",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ციმერ"
+    },
+    {
+      "id": "de-food-01",
+      "term": "Brot",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბროტ"
+    },
+    {
+      "id": "de-food-02",
+      "term": "Wasser",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ვასერ"
+    },
+    {
+      "id": "de-food-03",
+      "term": "Apfel",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "აპფელ"
+    },
+    {
+      "id": "de-food-04",
+      "term": "Milch",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მილხ"
+    },
+    {
+      "id": "de-food-05",
+      "term": "Käse",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კეზე"
+    },
+    {
+      "id": "de-food-06",
+      "term": "Kaffee",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კაფე"
+    },
+    {
+      "id": "de-travel-01",
+      "term": "Zug",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ცუგ"
+    },
+    {
+      "id": "de-travel-02",
+      "term": "Flughafen",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფლუგჰაფენ"
+    },
+    {
+      "id": "de-travel-03",
+      "term": "Bus",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბუს"
+    },
+    {
+      "id": "de-travel-04",
+      "term": "Fahrkarte",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფარკარტე"
+    },
+    {
+      "id": "de-travel-05",
+      "term": "Hotel",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰოტელ"
+    },
+    {
+      "id": "de-travel-06",
+      "term": "Koffer",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კოფერ"
+    },
+    {
+      "id": "de-shopping-01",
+      "term": "Geschäft",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "გეშეფტ"
+    },
+    {
+      "id": "de-shopping-02",
+      "term": "Preis",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "პრაის"
+    },
+    {
+      "id": "de-shopping-03",
+      "term": "Geld",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "გელტ"
+    },
+    {
+      "id": "de-shopping-04",
+      "term": "Hemd",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰემტ"
+    },
+    {
+      "id": "de-shopping-05",
+      "term": "Tasche",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ტაშე"
+    },
+    {
+      "id": "de-shopping-06",
+      "term": "Markt",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მარკტ"
+    },
+    {
+      "id": "de-health-01",
+      "term": "Arzt",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "არცტ"
+    },
+    {
+      "id": "de-health-02",
+      "term": "Medikament",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მედიკამენტ"
+    },
+    {
+      "id": "de-health-03",
+      "term": "Krankenhaus",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კრანკენჰაუს"
+    },
+    {
+      "id": "de-health-04",
+      "term": "Schmerz",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შმერც"
+    },
+    {
+      "id": "de-health-05",
+      "term": "Hilfe",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰილფე"
+    },
+    {
+      "id": "de-health-06",
+      "term": "Apotheke",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "აპოთეკე"
+    },
+    {
+      "id": "de-family-01",
+      "term": "Mutter",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მუტერ"
+    },
+    {
+      "id": "de-family-02",
+      "term": "Vater",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფატერ"
+    },
+    {
+      "id": "de-people-01",
+      "term": "Freund",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფროინტ"
+    },
+    {
+      "id": "de-people-02",
+      "term": "Nachbar",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ნახბარ"
+    },
+    {
+      "id": "de-work-01",
+      "term": "Arbeit",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "არბაიტ"
+    },
+    {
+      "id": "de-work-02",
+      "term": "Büro",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბიურო"
+    },
+    {
+      "id": "de-school-01",
+      "term": "Schule",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შულე"
+    },
+    {
+      "id": "de-school-02",
+      "term": "Lehrer",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ლერერ"
+    },
+    {
+      "id": "de-nature-01",
+      "term": "Baum",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბაუმ"
+    },
+    {
+      "id": "de-nature-02",
+      "term": "Blume",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ბლუმე"
+    },
+    {
+      "id": "de-weather-01",
+      "term": "Sonne",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ზონე"
+    },
+    {
+      "id": "de-weather-02",
+      "term": "Regen",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "რეგენ"
+    },
+    {
+      "id": "de-animals-01",
+      "term": "Hund",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰუნტ"
+    },
+    {
+      "id": "de-animals-02",
+      "term": "Katze",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კაცე"
+    },
+    {
+      "id": "de-clothing-01",
+      "term": "Jacke",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "იაკე"
+    },
+    {
+      "id": "de-clothing-02",
+      "term": "Schuhe",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შუჰე"
+    },
+    {
+      "id": "de-city-01",
+      "term": "Straße",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შტრასე"
+    },
+    {
+      "id": "de-city-02",
+      "term": "Park",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "პარკ"
+    },
+    {
+      "id": "de-hobbies-01",
+      "term": "Musik",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მუზიკ"
+    },
+    {
+      "id": "de-hobbies-02",
+      "term": "Film",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფილმ"
+    },
+    {
+      "id": "de-sports-01",
+      "term": "Fußball",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფუსბალ"
+    },
+    {
+      "id": "de-technology-01",
+      "term": "Computer",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კომპიუტერ"
+    },
+    {
+      "id": "de-technology-02",
+      "term": "Handy",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰენდი"
+    },
+    {
+      "id": "de-communication-01",
+      "term": "Frage",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ფრაგე"
+    },
+    {
+      "id": "de-communication-02",
+      "term": "Antwort",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ანტვორტ"
+    },
+    {
+      "id": "de-restaurant-01",
+      "term": "Speisekarte",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "შპაიზეკარტე"
+    },
+    {
+      "id": "de-restaurant-02",
+      "term": "Rechnung",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "რეხნუნგ"
+    },
+    {
+      "id": "de-body-01",
+      "term": "Hand",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "ჰანტ"
+    },
+    {
+      "id": "de-body-02",
+      "term": "Kopf",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "კოპფ"
+    },
+    {
+      "id": "de-culture-01",
+      "term": "Museum",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "მუზეეუმ"
+    },
+    {
+      "id": "de-culture-02",
+      "term": "Theater",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "თეატერ"
+    },
+    {
+      "id": "de-celebrations-01",
+      "term": "Geburtstag",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "გებურტსტაგ"
+    },
+    {
+      "id": "de-celebrations-02",
+      "term": "Geschenk",
+      "oldPhoneticKa": "",
+      "newPhoneticKa": "გეშენკ"
+    }
+  ],
+  "posEditorialEdits": 67,
+  "note": "ყველა 67 ძველ დემო ჩანაწერს დაემატა მეტყველების ნაწილი; IPA და მასობრივი CEFR-დონის რეკლასიფიკაცია უცვლელია."
+}

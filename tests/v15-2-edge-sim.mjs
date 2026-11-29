@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+const calls=[];
+let quota=false,tokenAccepted=true;
+globalThis.Deno={env:{get:key=>key==='SUPABASE_URL'?'https://example.supabase.co':key==='SUPABASE_ANON_KEY'?'public-test-key':undefined},serve(fn){globalThis.__handler=fn}};
+const originalFetch=globalThis.fetch;
+globalThis.fetch=async function(url,opts){
+ const path=new URL(url).pathname;
+ calls.push({path,body:opts?.body||'',auth:opts?.headers?.Authorization});
+ if(path==='/auth/v1/user')return Response.json(tokenAccepted?{id:'user-uuid'}:{message:'bad'},{status:tokenAccepted?200:401});
+ if(path==='/rest/v1/rpc/lm_assessment_claim')return quota?Response.json({message:'Daily limit reached'},{status:400}):Response.json({accepted:true});
+ throw Error('Unexpected mock request: '+path);
+};
+await import('../supabase/functions/lm-writing-feedback/index.ts');
+const body={protocol:'linguaos-assessment.v1',consent:true,mode:'writing',level:'B2',lesson_id:'1',response_text:'Obwohl es schwierig ist, will ich lernen. Deshalb übe ich jeden Tag.'};
+const request=(value=body,authorization='Bearer test-user-jwt')=>new Request('https://example.supabase.co/functions/v1/lm-writing-feedback',{
+ method:'POST',headers:{Authorization:authorization,apikey:'public-test-key','Content-Type':'application/json'},body:JSON.stringify(value)});
+let r=await globalThis.__handler(request({...body,consent:false}));assert.equal(r.status,422);
+assert.equal(calls.filter(c=>c.path.includes('lm_assessment_claim')).length,0);
+r=await globalThis.__handler(request());assert.equal(r.status,200);
+const good=await r.json();assert.equal(good.status,'structure_checked');assert.equal(good.rubric_scores,null);assert.equal(good.confidence,null);
+assert.equal(good.checks.length,3);
+assert.ok(!JSON.stringify(good).includes(body.response_text));
+const usage=calls.filter(c=>c.path.includes('lm_assessment_claim'));assert.equal(usage.length,1);
+assert.ok(!usage[0].body.includes(body.response_text),'essay was stored in metadata');
+quota=true;r=await globalThis.__handler(request());assert.equal(r.status,429);
+quota=false;tokenAccepted=false;r=await globalThis.__handler(request());assert.equal(r.status,401);tokenAccepted=true;
+r=await globalThis.__handler(new Request('https://example.supabase.co/functions/v1/lm-writing-feedback',{method:'GET',headers:{Authorization:'Bearer test-user-jwt',apikey:'public-test-key'}}));assert.equal(r.status,200);const ready=await r.json();assert.equal(ready.status,'ready');assert.equal(ready.patterns,47);assert.equal(ready.text_received,false);
+r=await globalThis.__handler(new Request('https://example.supabase.co/functions/v1/lm-writing-feedback',{method:'GET'}));assert.equal(r.status,401);
+globalThis.fetch=originalFetch;
+console.log('PASS deployed-source Edge Function simulation: Auth, consent, no raw text in metadata, daily quota, honest results');

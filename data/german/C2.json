@@ -6,8 +6,8 @@
     "translation": "მეცნიერული ნაშრომი",
     "phonetic": "/ˈaphˌandlʊŋ/",
     "phoneticKa": "აპჰანდლუნგ",
-    "example": "Der Bericht behandelt die Abhandlung.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: მეცნიერული ნაშრომი, ტრაქტატი.",
+    "example": "Die wissenschaftliche Abhandlung untersucht das Verhältnis von Sprache und Macht.",
+    "exampleKa": "სამეცნიერო ნაშრომი ენისა და ძალაუფლების ურთიერთმიმართებას იკვლევს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -19,9 +19,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0002",
@@ -30,8 +30,8 @@
     "translation": "აბსტრაქცია",
     "phonetic": "/apstɾˌaktsɪˈoːn/",
     "phoneticKa": "აპსტრაკციონ",
-    "example": "Der Bericht behandelt die Abstraktion.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: აბსტრაქცია, განზოგადება.",
+    "example": "Durch Abstraktion lassen sich komplexe Zusammenhänge vereinfachen.",
+    "exampleKa": "აბსტრაქციის საშუალებით რთული ურთიერთკავშირების გამარტივებაა შესაძლებელი.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -43,9 +43,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0003",
@@ -77,8 +77,8 @@
     "translation": "აქსიომა",
     "phonetic": "/ˈaksɪˌoːm/",
     "phoneticKa": "აკსიომ",
-    "example": "Der Bericht behandelt das Axiom.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: აქსიომა.",
+    "example": "Dieses Axiom bildet die Grundlage des mathematischen Modells.",
+    "exampleKa": "ეს აქსიომა მათემატიკური მოდელის საფუძველს წარმოადგენს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -90,9 +90,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0006",
@@ -124,8 +124,8 @@
     "translation": "ანალოგია",
     "phonetic": "/anˌɑloːɡˈiː/",
     "phoneticKa": "ანალოგი",
-    "example": "Der Bericht behandelt die Analogie.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ანალოგია.",
+    "example": "Die Analogie verdeutlicht den Unterschied zwischen den beiden Theorien.",
+    "exampleKa": "ანალოგია ორ თეორიას შორის განსხვავებას ნათლად აჩვენებს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -137,9 +137,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0009",
@@ -148,8 +148,8 @@
     "translation": "აპოლოგია",
     "phonetic": "/ˌɑpoːloːɡˈiː/",
     "phoneticKa": "აპოლოგი",
-    "example": "Der Bericht behandelt die Apologie.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: აპოლოგია, თავის მართლების წერილობითი დაცვა.",
+    "example": "Sein Essay liest sich wie eine Apologie der bestehenden Ordnung.",
+    "exampleKa": "მისი ესე არსებული წესრიგის გამართლებას ჰგავს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -161,9 +161,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0010",
@@ -172,8 +172,8 @@
     "translation": "ლოგიკური ჩიხი",
     "phonetic": "/ˌɑpoːrˈiː/",
     "phoneticKa": "აპორი",
-    "example": "Der Bericht behandelt die Aporie.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ლოგიკური ჩიხი, გადაუჭრელი წინააღმდეგობა.",
+    "example": "Die Debatte endete in einer Aporie, für die niemand eine Lösung fand.",
+    "exampleKa": "დისკუსია ლოგიკურ ჩიხში დასრულდა, რომლის გადაჭრაც ვერავინ შეძლო.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -185,9 +185,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.1-editorial-context-example"
   },
   {
     "id": "de-c2-0011",
@@ -196,8 +196,8 @@
     "translation": "მიახლოებითი გამოთვლა",
     "phonetic": "/ˌapɾɔksˌiːmatsɪˈoːn/",
     "phoneticKa": "აპროკსიმაციონ",
-    "example": "Der Bericht behandelt die Approximation.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: მიახლოებითი გამოთვლა.",
+    "example": "Die Approximation liefert eine brauchbare Näherung, ersetzt aber keine exakte Berechnung.",
+    "exampleKa": "მიახლოებითი გამოთვლა გამოსადეგ შეფასებას გვაძლევს, თუმცა ზუსტ გამოთვლას ვერ ანაცვლებს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -209,9 +209,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0015",
@@ -243,8 +243,8 @@
     "translation": "საცნობარო ჩარჩო",
     "phonetic": "/bətsˈuːksrɑːmən/",
     "phoneticKa": "ბეცუკსრამენ",
-    "example": "Der Bericht behandelt den Bezugsrahmen.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: საცნობარო ჩარჩო.",
+    "example": "Ohne einen gemeinsamen Bezugsrahmen lassen sich die Ergebnisse kaum vergleichen.",
+    "exampleKa": "საერთო საცნობარო ჩარჩოს გარეშე შედეგების შედარება თითქმის შეუძლებელია.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -256,9 +256,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0021",
@@ -290,8 +290,8 @@
     "translation": "დიალექტიკა",
     "phonetic": "/dˌiːalˈɛktiːk/",
     "phoneticKa": "დიალეკტიკ",
-    "example": "Der Bericht behandelt die Dialektik.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: დიალექტიკა.",
+    "example": "Die Dialektik zwischen Freiheit und Sicherheit prägt die Debatte.",
+    "exampleKa": "თავისუფლებასა და უსაფრთხოებას შორის დიალექტიკური ურთიერთობა დებატებს განსაზღვრავს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -303,9 +303,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0024",
@@ -314,8 +314,8 @@
     "translation": "დოგმა",
     "phonetic": "/dˈɔɡmɑː/",
     "phoneticKa": "დოგმა",
-    "example": "Der Bericht behandelt das Dogma.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: დოგმა.",
+    "example": "Ein Dogma sollte auch dann hinterfragt werden, wenn es lange akzeptiert wurde.",
+    "exampleKa": "დოგმა უნდა დავაყენოთ კითხვის ნიშნის ქვეშ მაშინაც, თუ ის დიდი ხანია მიღებულია.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -327,9 +327,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0025",
@@ -338,8 +338,8 @@
     "translation": "დოგმატიზმი",
     "phonetic": "/dˌɔɡmatˈɪsmʊs/",
     "phoneticKa": "დოგმატისმუს",
-    "example": "Der Bericht behandelt den Dogmatismus.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: დოგმატიზმი.",
+    "example": "Der Dogmatismus verhinderte eine offene Diskussion über neue Forschungsergebnisse.",
+    "exampleKa": "დოგმატიზმმა ახალი კვლევის შედეგების შესახებ ღია მსჯელობას ხელი შეუშალა.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -351,9 +351,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0026",
@@ -362,8 +362,8 @@
     "translation": "ემპირიული ცოდნა",
     "phonetic": "/ɛmpiːrˈiː/",
     "phoneticKa": "ემპირი",
-    "example": "Der Bericht behandelt die Empirie.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ემპირიული ცოდნა, გამოცდილებითი მონაცემები.",
+    "example": "Die Empirie liefert Daten, die theoretische Annahmen stützen oder widerlegen können.",
+    "exampleKa": "ემპირიული კვლევა გვაწვდის მონაცემებს, რომლებმაც თეორიული ვარაუდები შეიძლება გაამყაროს ან უარყოს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -375,9 +375,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0027",
@@ -386,8 +386,8 @@
     "translation": "მტკიცებულებითი სიცხადე",
     "phonetic": "/ˌeːviːdˈɛnts/",
     "phoneticKa": "ევიდენც",
-    "example": "Der Bericht behandelt die Evidenz.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: მტკიცებულებითი სიცხადე.",
+    "example": "Die Evidenz für einen direkten Zusammenhang bleibt bislang begrenzt.",
+    "exampleKa": "პირდაპირი კავშირის დამადასტურებელი მტკიცებულებები ჯერჯერობით შეზღუდულია.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -399,9 +399,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0028",
@@ -410,8 +410,8 @@
     "translation": "ტექსტის განმარტებითი ანალიზი",
     "phonetic": "/ˈɛkseːɡəsə/",
     "phoneticKa": "ეკსეგესე",
-    "example": "Der Bericht behandelt die Exegese.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ტექსტის განმარტებითი ანალიზი.",
+    "example": "Die Exegese des historischen Textes berücksichtigt seinen kulturellen Kontext.",
+    "exampleKa": "ისტორიული ტექსტის ინტერპრეტაცია მის კულტურულ კონტექსტსაც ითვალისწინებს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -423,9 +423,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0029",
@@ -434,8 +434,8 @@
     "translation": "ექსტრაპოლაცია",
     "phonetic": "/ˌɛkstɾapˌoːlatsɪˈoːn/",
     "phoneticKa": "ეკსტრაპოლაციონ",
-    "example": "Der Bericht behandelt die Extrapolation.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ექსტრაპოლაცია.",
+    "example": "Eine Extrapolation der bisherigen Entwicklung ist mit erheblichen Unsicherheiten verbunden.",
+    "exampleKa": "არსებული ტენდენციის ექსტრაპოლაცია მნიშვნელოვან გაურკვევლობებთანაა დაკავშირებული.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -447,9 +447,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0030",
@@ -481,8 +481,8 @@
     "translation": "მცდარი დასკვნა",
     "phonetic": "/fˈeːlʃlʊs/",
     "phoneticKa": "ფელშლუს",
-    "example": "Der Bericht behandelt den Fehlschluss.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: მცდარი დასკვნა.",
+    "example": "Der Schluss von einer Korrelation auf eine Ursache ist ein häufiger Fehlschluss.",
+    "exampleKa": "კორელაციიდან მიზეზობრიობის დასკვნა გავრცელებული მცდარი მსჯელობაა.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -494,9 +494,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0033",
@@ -505,8 +505,8 @@
     "translation": "საპირისპირო ჰიპოთეზა",
     "phonetic": "/ɡeːɡənhˈyːpɔthəsə/",
     "phoneticKa": "გეგენჰიუპოტჰესე",
-    "example": "Der Bericht behandelt die Gegenhypothese.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: საპირისპირო ჰიპოთეზა.",
+    "example": "Die Forschenden überprüften die Gegenhypothese anhand neuer Daten.",
+    "exampleKa": "მკვლევრებმა საპირისპირო ჰიპოთეზა ახალი მონაცემებით გადაამოწმეს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -518,9 +518,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0035",
@@ -529,8 +529,8 @@
     "translation": "აზრობრივი კონსტრუქცია",
     "phonetic": "/ɡədˈankənkˌɔnstɾʊkt/",
     "phoneticKa": "გედანკენკონსტრუკტ",
-    "example": "Der Bericht behandelt das Gedankenkonstrukt.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: აზრობრივი კონსტრუქცია.",
+    "example": "Das Gedankenkonstrukt hilft bei der Erklärung, ist aber kein direkter Beleg.",
+    "exampleKa": "აზრობრივი კონსტრუქცია ახსნას ეხმარება, მაგრამ პირდაპირ მტკიცებულებას არ წარმოადგენს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -542,9 +542,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.2-curated-context-example"
   },
   {
     "id": "de-c2-0037",
@@ -553,8 +553,8 @@
     "translation": "ზღვრული შემთხვევა",
     "phonetic": "/ɡɾˈɛntsfal/",
     "phoneticKa": "გრენცფალ",
-    "example": "Der Bericht behandelt den Grenzfall.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ზღვრული შემთხვევა.",
+    "example": "In diesem Grenzfall lässt sich die Regel nicht eindeutig anwenden.",
+    "exampleKa": "ამ ზღვრულ შემთხვევაში წესის ერთმნიშვნელოვნად გამოყენება შეუძლებელია.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -566,9 +566,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0038",
@@ -577,8 +577,8 @@
     "translation": "ჰერმენევტიკა",
     "phonetic": "/hˌɛɾmənˈɔøtiːk/",
     "phoneticKa": "ჰერმენოოტიკ",
-    "example": "Der Bericht behandelt die Hermeneutik.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ჰერმენევტიკა, ინტერპრეტაციის თეორია.",
+    "example": "Die Hermeneutik untersucht, wie Texte verstanden und ausgelegt werden.",
+    "exampleKa": "ჰერმენევტიკა იკვლევს, როგორ ხდება ტექსტების გაგება და ინტერპრეტაცია.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -590,9 +590,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0039",
@@ -601,8 +601,8 @@
     "translation": "ამოცანის გადაწყვეტის ევრისტიკული მეთოდი",
     "phonetic": "/hɔørˈɪstiːk/",
     "phoneticKa": "ჰოორისტიკ",
-    "example": "Der Bericht behandelt die Heuristik.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ამოცანის გადაწყვეტის ევრისტიკული მეთოდი.",
+    "example": "Die Heuristik hilft, komplexe Probleme mit Näherungsverfahren zu lösen.",
+    "exampleKa": "ევრისტიკა რთული პრობლემების მიახლოებითი მეთოდებით გადაწყვეტას უწყობს ხელს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -614,9 +614,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0040",
@@ -625,8 +625,8 @@
     "translation": "შინაგანი არათანმიმდევრულობა",
     "phonetic": "/ɪnkˌoːɛːrˈɛnts/",
     "phoneticKa": "ინკოერენც",
-    "example": "Der Bericht behandelt die Inkohärenz.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: შინაგანი არათანმიმდევრულობა.",
+    "example": "Die Inkohärenz seiner Argumentation wurde in der Diskussion deutlich.",
+    "exampleKa": "დისკუსიისას მისი არგუმენტაციის არათანმიმდევრულობა აშკარა გახდა.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -638,9 +638,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0041",
@@ -649,8 +649,8 @@
     "translation": "ურთიერთდამოკიდებულება",
     "phonetic": "/ˌɪntɜdˌeːpəndˈɛnts/",
     "phoneticKa": "ინტედეპენდენც",
-    "example": "Der Bericht behandelt die Interdependenz.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ურთიერთდამოკიდებულება.",
+    "example": "Die Interdependenz der Märkte verstärkt die Folgen globaler Krisen.",
+    "exampleKa": "ბაზრების ურთიერთდამოკიდებულება გლობალური კრიზისების შედეგებს აძლიერებს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -662,9 +662,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0042",
@@ -673,8 +673,8 @@
     "translation": "ინტერსუბიექტურობა",
     "phonetic": "/ˌɪntɜzˌʊbjɛktˈiːviːtˈɛːt/",
     "phoneticKa": "ინტეზუბიეკტივიტეტ",
-    "example": "Der Bericht behandelt die Intersubjektivität.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: ინტერსუბიექტურობა.",
+    "example": "Intersubjektivität setzt voraus, dass Erfahrungen geteilt und verstanden werden.",
+    "exampleKa": "ინტერსუბიექტურობა გულისხმობს, რომ გამოცდილება გაზიარებული და გაგებული იყოს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -686,9 +686,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0043",
@@ -697,8 +697,8 @@
     "translation": "მიზეზშედეგობრივი ჯაჭვი",
     "phonetic": "/kˈaʊzalˌiːtɛtskˌɛtə/",
     "phoneticKa": "კაუზალიტეცკეტე",
-    "example": "Der Bericht behandelt die Kausalitätskette.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: მიზეზშედეგობრივი ჯაჭვი.",
+    "example": "Die Studie rekonstruiert die Kausalitätskette zwischen den Ereignissen.",
+    "exampleKa": "კვლევა მოვლენებს შორის მიზეზშედეგობრივ ჯაჭვს აღადგენს.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -710,9 +710,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0045",
@@ -767,8 +767,8 @@
     "translation": "დაახლოება",
     "phonetic": "/kɔnvɛɾɡˈɛnts/",
     "phoneticKa": "კონვერგენც",
-    "example": "Der Bericht behandelt die Konvergenz.",
-    "exampleKa": "ანგარიში განიხილავს ცნებას: დაახლოება, კონვერგენცია.",
+    "example": "Die Konvergenz der beiden Ansätze zeigte sich erst in der Praxis.",
+    "exampleKa": "ორი მიდგომის დაახლოება მხოლოდ პრაქტიკაში გამოჩნდა.",
     "examplePhonetic": "",
     "level": "C2",
     "partOfSpeech": "არსებითი სახელი",
@@ -780,9 +780,9 @@
     ],
     "source": "user_json",
     "qaFlags": [
-      "generic_example",
       "missing_example_phonetic"
-    ]
+    ],
+    "qaEdit": "v15.3-editorial-context-example"
   },
   {
     "id": "de-c2-0048",

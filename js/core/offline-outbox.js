@@ -59,6 +59,32 @@ async function ownedRows(storeName,owner){
 }
 export const pending=owner=>ownedRows('operations',owner);
 export const conflicts=owner=>ownedRows('conflicts',owner);
+// V15.6: Commit a conflict decision in ONE IndexedDB transaction.
+// If the tab closes during commit, both stores roll back together.
+export async function commitConflictDecision(owner,seq,mutation=null){
+ if(!owner||!Number.isInteger(Number(seq)))throw Error('Invalid conflict decision');
+ if(mutation && (mutation.method!=='POST'||mutation.table!=='rpc/lm_set_word_favorite_v2'))
+  throw Error('Unsupported conflict replacement');
+ const database=await db();
+ await new Promise((resolve,reject)=>{
+  const tx=database.transaction(['operations','conflicts'],'readwrite');
+  const operations=tx.objectStore('operations');
+  const issues=tx.objectStore('conflicts');
+  const req=issues.get(Number(seq));
+  req.onsuccess=()=>{
+   if(!req.result||req.result.owner!==owner){tx.abort();return}
+   if(mutation)operations.add({owner,method:mutation.method,table:mutation.table,
+    filter:mutation.filter||'',body:mutation.body,prefer:mutation.prefer||'',
+    created_at:new Date().toISOString()});
+   issues.delete(Number(seq));
+  };
+  req.onerror=()=>tx.abort();
+  tx.oncomplete=()=>resolve();
+  tx.onerror=()=>reject(tx.error||Error('Conflict transaction failed'));
+  tx.onabort=()=>reject(Error('Conflict was not found or transaction aborted'));
+ });
+ announce(owner);return {resolved:true,queued:!!mutation};
+}
 export async function removeConflict(owner,seq){
  const item=(await conflicts(owner)).find(x=>x.seq===Number(seq));
  if(!item)throw Error('კონფლიქტი ვერ მოიძებნა ამ ანგარიშისთვის');

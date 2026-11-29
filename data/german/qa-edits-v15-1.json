@@ -1,0 +1,408 @@
+{
+  "version": "15.1",
+  "source": "editorial selective corrections; not full professional verification",
+  "entries": [
+    {
+      "level": "B2",
+      "id": "de-b2-0001",
+      "term": "der Adressat",
+      "before": {
+        "example": "Der Adressat wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ადრესატი.",
+        "examplePhonetic": "დერ ადრესატ ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Bitte prüfen Sie, ob der Adressat die Nachricht erhalten hat.",
+        "exampleKa": "გთხოვთ, გადაამოწმოთ, მიიღო თუ არა ადრესატმა შეტყობინება.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "B2",
+      "id": "de-b2-0002",
+      "term": "der Arbeitsschutz",
+      "before": {
+        "example": "Der Arbeitsschutz wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: შრომის უსაფრთხოება.",
+        "examplePhonetic": "დერ არბაიტსხუტს ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Der Arbeitsschutz spielt in der Produktion eine wichtige Rolle.",
+        "exampleKa": "შრომის უსაფრთხოება წარმოებაში მნიშვნელოვან როლს ასრულებს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "B2",
+      "id": "de-b2-0003",
+      "term": "der Abdruck",
+      "before": {
+        "example": "Der Abdruck wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ანაბეჭდი.",
+        "examplePhonetic": "დერ აპდრუკ ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Auf dem Dokument war ein deutlicher Abdruck des Stempels zu sehen.",
+        "exampleKa": "დოკუმენტზე ბეჭდის მკაფიო ანაბეჭდი ჩანდა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "B2",
+      "id": "de-b2-0004",
+      "term": "der Abfluss",
+      "before": {
+        "example": "Der Abfluss wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გადინება.",
+        "examplePhonetic": "დერ აპფლუს ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Nach dem Unwetter war der Abfluss verstopft.",
+        "exampleKa": "ძლიერი წვიმის შემდეგ წყლის სადინარი გაიჭედა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "B2",
+      "id": "de-b2-0005",
+      "term": "der Abgleich",
+      "before": {
+        "example": "Der Abgleich wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: შედარება.",
+        "examplePhonetic": "დერ აპგლაიხ ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Der Abgleich der beiden Listen ergab mehrere Unterschiede.",
+        "exampleKa": "ორი სიის შედარებამ რამდენიმე განსხვავება გამოავლინა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "B2",
+      "id": "de-b2-0006",
+      "term": "der Abhang",
+      "before": {
+        "example": "Der Abhang wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ფერდობი.",
+        "examplePhonetic": "დერ აპჰანგ ვუადე იმ ბერიხტ ერვენტ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Der Weg führt an einem steilen Abhang entlang.",
+        "exampleKa": "ბილიკი ციცაბო ფერდობის გასწვრივ გადის.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0005",
+      "term": "der Ablaufplan",
+      "before": {
+        "example": "Im Text wird der Begriff „Ablaufplan“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Ablaufplan“ — მოქმედებების განრიგი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Der Ablaufplan legt die einzelnen Schritte des Projekts fest.",
+        "exampleKa": "სამოქმედო გეგმა პროექტის ცალკეულ ეტაპებს განსაზღვრავს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0006",
+      "term": "der Abnehmer",
+      "before": {
+        "example": "Im Text wird der Begriff „Abnehmer“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Abnehmer“ — მყიდველი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Die Firma sucht Abnehmer für ihre neuen Produkte.",
+        "exampleKa": "კომპანია თავისი ახალი პროდუქტების მყიდველებს ეძებს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0007",
+      "term": "der Absatzmarkt",
+      "before": {
+        "example": "Im Text wird der Begriff „Absatzmarkt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Absatzmarkt“ — გასაღების ბაზარი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Der europäische Absatzmarkt ist für das Unternehmen besonders wichtig.",
+        "exampleKa": "ევროპული გასაღების ბაზარი კომპანიისთვის განსაკუთრებით მნიშვნელოვანია.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0008",
+      "term": "der Abschwung",
+      "before": {
+        "example": "Im Text wird der Begriff „Abschwung“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Abschwung“ — ეკონომიკური დაღმასვლა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Im wirtschaftlichen Abschwung sinkt häufig die Nachfrage.",
+        "exampleKa": "ეკონომიკური დაღმასვლის დროს მოთხოვნა ხშირად მცირდება.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0009",
+      "term": "der Aktenvermerk",
+      "before": {
+        "example": "Im Text wird der Begriff „Aktenvermerk“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Aktenvermerk“ — საქმის ჩანაწერი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Die Beamtin hielt den Vorgang in einem Aktenvermerk fest.",
+        "exampleKa": "მოხელემ შემთხვევა საქმის ჩანაწერში დააფიქსირა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C1",
+      "id": "de-c1-0010",
+      "term": "der Altersdurchschnitt",
+      "before": {
+        "example": "Im Text wird der Begriff „Altersdurchschnitt“ erläutert.",
+        "exampleKa": "ტექსტში განიმარტება ცნება „Altersdurchschnitt“ — ასაკობრივი საშუალო მაჩვენებელი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Der Altersdurchschnitt der Teilnehmenden liegt bei 34 Jahren.",
+        "exampleKa": "მონაწილეთა საშუალო ასაკი 34 წელია.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0001",
+      "term": "die Abhandlung",
+      "before": {
+        "example": "Der Bericht behandelt die Abhandlung.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მეცნიერული ნაშრომი, ტრაქტატი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Die wissenschaftliche Abhandlung untersucht das Verhältnis von Sprache und Macht.",
+        "exampleKa": "სამეცნიერო ნაშრომი ენისა და ძალაუფლების ურთიერთმიმართებას იკვლევს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0002",
+      "term": "die Abstraktion",
+      "before": {
+        "example": "Der Bericht behandelt die Abstraktion.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: აბსტრაქცია, განზოგადება.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Durch Abstraktion lassen sich komplexe Zusammenhänge vereinfachen.",
+        "exampleKa": "აბსტრაქციის საშუალებით რთული ურთიერთკავშირების გამარტივებაა შესაძლებელი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0004",
+      "term": "das Axiom",
+      "before": {
+        "example": "Der Bericht behandelt das Axiom.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: აქსიომა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Dieses Axiom bildet die Grundlage des mathematischen Modells.",
+        "exampleKa": "ეს აქსიომა მათემატიკური მოდელის საფუძველს წარმოადგენს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0007",
+      "term": "die Analogie",
+      "before": {
+        "example": "Der Bericht behandelt die Analogie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ანალოგია.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Die Analogie verdeutlicht den Unterschied zwischen den beiden Theorien.",
+        "exampleKa": "ანალოგია ორ თეორიას შორის განსხვავებას ნათლად აჩვენებს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0009",
+      "term": "die Apologie",
+      "before": {
+        "example": "Der Bericht behandelt die Apologie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: აპოლოგია, თავის მართლების წერილობითი დაცვა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Sein Essay liest sich wie eine Apologie der bestehenden Ordnung.",
+        "exampleKa": "მისი ესე არსებული წესრიგის გამართლებას ჰგავს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    },
+    {
+      "level": "C2",
+      "id": "de-c2-0010",
+      "term": "die Aporie",
+      "before": {
+        "example": "Der Bericht behandelt die Aporie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ლოგიკური ჩიხი, გადაუჭრელი წინააღმდეგობა.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "generic_example",
+          "missing_example_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Die Debatte endete in einer Aporie, für die niemand eine Lösung fand.",
+        "exampleKa": "დისკუსია ლოგიკურ ჩიხში დასრულდა, რომლის გადაჭრაც ვერავინ შეძლო.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "Removed generic reference/example; wrote context-specific sentence and Georgian translation. Phonetic left empty pending human review."
+    }
+  ]
+}

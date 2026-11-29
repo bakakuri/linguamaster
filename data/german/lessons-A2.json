@@ -20,7 +20,32 @@
       "de-a2-0512"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Bargeld",
+        "das Bruttogehalt",
+        "das Einschreiben"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Bargeld / das Bruttogehalt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „დატივი: ვის? რასთან?“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 20,
+        "topic": "დატივი: ვის? რასთან?",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 2,
@@ -43,7 +68,32 @@
       "de-a2-0103"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "abbrechen",
+        "abfliegen",
+        "abnehmen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, abbrechen / abfliegen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Perfekt: haben + Partizip II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 20,
+        "topic": "Perfekt: haben + Partizip II",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 3,
@@ -66,7 +116,32 @@
       "de-a2-0204"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "aktiv",
+        "aktuell",
+        "alltäglich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, aktiv / aktuell); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „შედარებითი ხარისხი და als“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 20,
+        "topic": "შედარებითი ხარისხი და als",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 4,
@@ -89,7 +164,32 @@
       "de-a2-0860"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Gerät",
+        "das Haltestellenschild",
+        "das Haushaltsgerät"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Gerät / das Haltestellenschild); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präteritum: war და hatte“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 20,
+        "topic": "Präteritum: war და hatte",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 5,
@@ -112,7 +212,32 @@
       "de-a2-0176"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "ausdrucken",
+        "ausfallen",
+        "ausruhen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, ausdrucken / ausfallen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მიზეზი: weil და ზმნა ბოლოში“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 20,
+        "topic": "მიზეზი: weil და ზმნა ბოლოში",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 6,
@@ -135,7 +260,32 @@
       "de-a2-0065"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "das Schlafzimmerfenster",
+        "das Schließfach",
+        "das Sonderangebot"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, das Schlafzimmerfenster / das Schließfach); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „აზრის გადმოცემა: dass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 20,
+        "topic": "აზრის გადმოცემა: dass",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 7,
@@ -158,7 +308,32 @@
       "de-a2-0311"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "bisher",
+        "blass",
+        "dagegen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, bisher / blass); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „პირობა: wenn“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 20,
+        "topic": "პირობა: wenn",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 8,
@@ -181,7 +356,32 @@
       "de-a2-0257"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "behandeln",
+        "beraten",
+        "bereiten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, behandeln / beraten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „უკუქცევითი ზმნები: sich freuen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 20,
+        "topic": "უკუქცევითი ზმნები: sich freuen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 9,
@@ -204,7 +404,32 @@
       "de-a2-0229"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Apparat",
+        "der Arbeitgeber",
+        "der Arbeitnehmer"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Apparat / der Arbeitgeber); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „დაშორებადი ზმნები და Perfekt“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 20,
+        "topic": "დაშორებადი ზმნები და Perfekt",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 10,
@@ -227,7 +452,32 @@
       "de-a2-0466"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნიზედა / ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "anschließend",
+        "außerhalb",
+        "demnächst"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, anschließend / außerhalb); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ადგილი თუ მიმართულება? Wechselpräpositionen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 20,
+        "topic": "ადგილი თუ მიმართულება? Wechselpräpositionen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 11,
@@ -250,7 +500,32 @@
       "de-a2-0548"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 0
+    "themeMatches": 0,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Brand",
+        "der Datenschutz",
+        "der Dialekt"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Brand / der Datenschutz); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „კუთვნილებითი სიტყვები დატივში“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 20,
+        "topic": "კუთვნილებითი სიტყვები დატივში",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 12,
@@ -273,7 +548,32 @@
       "de-a2-0394"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "dazulernen",
+        "durchfahren",
+        "einfallen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, dazulernen / durchfahren); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მოდალური ზმნები: müssen და dürfen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 20,
+        "topic": "მოდალური ზმნები: müssen და dürfen",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 13,
@@ -296,7 +596,32 @@
       "de-a2-0532"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "einsam",
+        "enttäuscht",
+        "erfolgreich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, einsam / enttäuscht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „zu + ინფინიტივი“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 20,
+        "topic": "zu + ინფინიტივი",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 14,
@@ -319,7 +644,32 @@
       "de-a2-0769"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Gewinn",
+        "der Hauptbahnhof",
+        "der Hersteller"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Gewinn / der Hauptbahnhof); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „თავაზიანი თხოვნა: könnte და hätte“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 20,
+        "topic": "თავაზიანი თხოვნა: könnte და hätte",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 15,
@@ -342,7 +692,32 @@
       "de-a2-0597"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "ersetzen",
+        "erstatten",
+        "erwähnen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, ersetzen / erstatten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ზედსართავის დაბოლოებები“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 20,
+        "topic": "ზედსართავის დაბოლოებები",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 16,
@@ -365,7 +740,32 @@
       "de-a2-0655"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი / ზმნიზედა",
+      "vocabularyExamples": [
+        "getrennt",
+        "gleichzeitig",
+        "glücklich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, getrennt / gleichzeitig); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ქვეყნები და მიმართულებები“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 20,
+        "topic": "ქვეყნები და მიმართულებები",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 17,
@@ -388,7 +788,32 @@
       "de-a2-1077"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Notausgang",
+        "der Preisnachlass",
+        "der Profi"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Notausgang / der Preisnachlass); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მიმართებითი წინადადება: der, die, das“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 17,
+        "cycleLength": 20,
+        "topic": "მიმართებითი წინადადება: der, die, das",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 18,
@@ -411,7 +836,32 @@
       "de-a2-0736"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "herunterladen",
+        "hineingehen",
+        "hinfallen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, herunterladen / hineingehen); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ირიბი კითხვები: wo, wann, ob“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 18,
+        "cycleLength": 20,
+        "topic": "ირიბი კითხვები: wo, wann, ob",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 19,
@@ -434,11 +884,36 @@
       "de-a2-0030"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "der Transport",
+        "der Trend",
+        "der Versuch"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, der Transport / der Trend); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Passiv Präsens: wird + Partizip II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 19,
+        "cycleLength": 20,
+        "topic": "Passiv Präsens: wird + Partizip II",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 20,
-    "title": "დონის შემაჯამებელი შერეული ლექსიკა",
+    "title": "A2 · პირველი 20 გაკვეთილის განმტკიცება",
     "wordIds": [
       "de-a2-0028",
       "de-a2-0055",
@@ -457,11 +932,36 @@
       "de-a2-0060"
     ],
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
-    "themeMatches": 15
+    "themeMatches": 15,
+    "curriculum": {
+      "moduleId": "A2-M01",
+      "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა",
+      "focus": "სიტყვათა ჯგუფი: ფუნქციური სიტყვა / არსებითი სახელი",
+      "vocabularyExamples": [
+        "als ob",
+        "anstatt",
+        "außer"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, als ob / anstatt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მომავალი: werden + ინფინიტივი“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 20,
+        "cycleLength": 20,
+        "topic": "მომავალი: werden + ინფინიტივი",
+        "revision": false
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 21,
-    "title": "არსებითი სახელები — ბლოკი 1",
+    "title": "არსებითი სახელები: die Arbeitslosigkeit · die Arbeitszeit",
     "wordIds": [
       "de-a2-0074",
       "de-a2-0076",
@@ -482,11 +982,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Arbeitslosigkeit",
+        "die Arbeitszeit",
+        "die Art"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Arbeitslosigkeit / die Arbeitszeit); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „დატივი: ვის? რასთან?“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 20,
+        "topic": "დატივი: ვის? რასთან?",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 22,
-    "title": "არსებითი სახელები — ბლოკი 2",
+    "title": "არსებითი სახელები: die Bemerkung · die Benutzung",
     "wordIds": [
       "de-a2-0185",
       "de-a2-0187",
@@ -507,11 +1032,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Bemerkung",
+        "die Benutzung",
+        "die Beratung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Bemerkung / die Benutzung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Perfekt: haben + Partizip II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 20,
+        "topic": "Perfekt: haben + Partizip II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 23,
-    "title": "არსებითი სახელები — ბლოკი 3",
+    "title": "არსებითი სახელები: die Bürste · die Chance",
     "wordIds": [
       "de-a2-0270",
       "de-a2-0271",
@@ -532,11 +1082,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Bürste",
+        "die Chance",
+        "die Demonstration"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Bürste / die Chance); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „შედარებითი ხარისხი და als“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 20,
+        "topic": "შედარებითი ხარისხი და als",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 24,
-    "title": "არსებითი სახელები — ბლოკი 4",
+    "title": "არსებითი სახელები: die Ernährung · die Ernährungsberatung",
     "wordIds": [
       "de-a2-0397",
       "de-a2-0398",
@@ -557,11 +1132,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Ernährung",
+        "die Ernährungsberatung",
+        "die Erstattung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Ernährung / die Ernährungsberatung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präteritum: war და hatte“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 20,
+        "topic": "Präteritum: war და hatte",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 25,
-    "title": "არსებითი სახელები — ბლოკი 5",
+    "title": "არსებითი სახელები: die Fähigkeit · die Fähre",
     "wordIds": [
       "de-a2-0488",
       "de-a2-0489",
@@ -582,11 +1182,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Fähigkeit",
+        "die Fähre",
+        "die Garderobe"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Fähigkeit / die Fähre); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მიზეზი: weil და ზმნა ბოლოში“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 20,
+        "topic": "მიზეზი: weil და ზმნა ბოლოში",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 26,
-    "title": "არსებითი სახელები — ბლოკი 6",
+    "title": "არსებითი სახელები: die Homepage · die Hälfte",
     "wordIds": [
       "de-a2-0614",
       "de-a2-0618",
@@ -607,11 +1232,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Homepage",
+        "die Hälfte",
+        "die Höflichkeit"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Homepage / die Hälfte); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „აზრის გადმოცემა: dass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 20,
+        "topic": "აზრის გადმოცემა: dass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 27,
-    "title": "არსებითი სახელები — ბლოკი 7",
+    "title": "არსებითი სახელები: die Kundennummer · die Kurve",
     "wordIds": [
       "de-a2-0710",
       "de-a2-0713",
@@ -632,11 +1282,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Kundennummer",
+        "die Kurve",
+        "die Kündigung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Kundennummer / die Kurve); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „პირობა: wenn“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 20,
+        "topic": "პირობა: wenn",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 28,
-    "title": "არსებითი სახელები — ბლოკი 8",
+    "title": "არსებითი სახელები: die Menge · die Methode",
     "wordIds": [
       "de-a2-0766",
       "de-a2-0767",
@@ -657,11 +1332,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Menge",
+        "die Methode",
+        "die Mischung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Menge / die Methode); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „უკუქცევითი ზმნები: sich freuen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 8,
+        "cycleLength": 20,
+        "topic": "უკუქცევითი ზმნები: sich freuen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 29,
-    "title": "არსებითი სახელები — ბლოკი 9",
+    "title": "არსებითი სახელები: die Patientin · die Pfandflasche",
     "wordIds": [
       "de-a2-0864",
       "de-a2-0865",
@@ -682,11 +1382,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Patientin",
+        "die Pfandflasche",
+        "die Pflege"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Patientin / die Pfandflasche); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „დაშორებადი ზმნები და Perfekt“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 9,
+        "cycleLength": 20,
+        "topic": "დაშორებადი ზმნები და Perfekt",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 30,
-    "title": "არსებითი სახელები — ბლოკი 10",
+    "title": "არსებითი სახელები: die Rückmeldung · die Rücksicht",
     "wordIds": [
       "de-a2-0930",
       "de-a2-0931",
@@ -707,11 +1432,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Rückmeldung",
+        "die Rücksicht",
+        "die Rückzahlung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Rückmeldung / die Rücksicht); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ადგილი თუ მიმართულება? Wechselpräpositionen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 10,
+        "cycleLength": 20,
+        "topic": "ადგილი თუ მიმართულება? Wechselpräpositionen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 31,
-    "title": "არსებითი სახელები — ბლოკი 11",
+    "title": "არსებითი სახელები: die Summe · die Taste",
     "wordIds": [
       "de-a2-1049",
       "de-a2-1055",
@@ -732,11 +1482,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Summe",
+        "die Taste",
+        "die Technik"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Summe / die Taste); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „კუთვნილებითი სიტყვები დატივში“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 11,
+        "cycleLength": 20,
+        "topic": "კუთვნილებითი სიტყვები დატივში",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 32,
-    "title": "არსებითი სახელები — ბლოკი 12",
+    "title": "არსებითი სახელები: die Unterstützung · die Ursache",
     "wordIds": [
       "de-a2-1124",
       "de-a2-1132",
@@ -757,11 +1532,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Unterstützung",
+        "die Ursache",
+        "die Veranstaltung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Unterstützung / die Ursache); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მოდალური ზმნები: müssen და dürfen“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 12,
+        "cycleLength": 20,
+        "topic": "მოდალური ზმნები: müssen და dürfen",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 33,
-    "title": "არსებითი სახელები — ბლოკი 13",
+    "title": "არსებითი სახელები: die Wegbeschreibung · die Weiterbildung",
     "wordIds": [
       "de-a2-1227",
       "de-a2-1231",
@@ -782,11 +1582,36 @@
     "description": "A2 · 15 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 15,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი",
+      "vocabularyExamples": [
+        "die Wegbeschreibung",
+        "die Weiterbildung",
+        "die Werbung"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 15 გერმანულ სიტყვას (მაგალითად, die Wegbeschreibung / die Weiterbildung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „zu + ინფინიტივი“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 13,
+        "cycleLength": 20,
+        "topic": "zu + ინფინიტივი",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 34,
-    "title": "ზედსართავი სახელები — ბლოკი 1",
+    "title": "ზედსართავები: die Übersetzung · die Überweisung",
     "wordIds": [
       "de-a2-1334",
       "de-a2-1336",
@@ -806,11 +1631,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 12,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: არსებითი სახელი / ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "die Übersetzung",
+        "die Überweisung",
+        "gerecht"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, die Übersetzung / die Überweisung); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „თავაზიანი თხოვნა: könnte და hätte“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 14,
+        "cycleLength": 20,
+        "topic": "თავაზიანი თხოვნა: könnte და hätte",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 35,
-    "title": "ზედსართავი სახელები — ბლოკი 2",
+    "title": "ზედსართავები: los · längst",
     "wordIds": [
       "de-a2-0747",
       "de-a2-0752",
@@ -830,11 +1680,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "los",
+        "längst",
+        "mutig"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, los / längst); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ზედსართავის დაბოლოებები“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 15,
+        "cycleLength": 20,
+        "topic": "ზედსართავის დაბოლოებები",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 36,
-    "title": "ზედსართავი სახელები — ბლოკი 3",
+    "title": "ზედსართავები: passend · positiv",
     "wordIds": [
       "de-a2-0859",
       "de-a2-0879",
@@ -854,11 +1729,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "passend",
+        "positiv",
+        "rechtzeitig"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, passend / positiv); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ქვეყნები და მიმართულებები“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 16,
+        "cycleLength": 20,
+        "topic": "ქვეყნები და მიმართულებები",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 37,
-    "title": "ზედსართავი სახელები — ბლოკი 4",
+    "title": "ზედსართავები: spätestens · stolz",
     "wordIds": [
       "de-a2-1017",
       "de-a2-1032",
@@ -878,11 +1778,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "spätestens",
+        "stolz",
+        "streng"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, spätestens / stolz); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მიმართებითი წინადადება: der, die, das“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 17,
+        "cycleLength": 20,
+        "topic": "მიმართებითი წინადადება: der, die, das",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 38,
-    "title": "ზედსართავი სახელები — ბლოკი 5",
+    "title": "ზედსართავები: verantwortlich · verfügbar",
     "wordIds": [
       "de-a2-1136",
       "de-a2-1144",
@@ -902,11 +1827,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი",
+      "vocabularyExamples": [
+        "verantwortlich",
+        "verfügbar",
+        "vergeblich"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, verantwortlich / verfügbar); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „ირიბი კითხვები: wo, wann, ob“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 18,
+        "cycleLength": 20,
+        "topic": "ირიბი კითხვები: wo, wann, ob",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 39,
-    "title": "ზედსართავი სახელები — ბლოკი 6",
+    "title": "ზედსართავები: zukünftig · zuletzt",
     "wordIds": [
       "de-a2-1288",
       "de-a2-1289",
@@ -926,11 +1876,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 11,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზედსართავი სახელი / ზმნა",
+      "vocabularyExamples": [
+        "zukünftig",
+        "zuletzt",
+        "zumindest"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, zukünftig / zuletzt); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Passiv Präsens: wird + Partizip II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 19,
+        "cycleLength": 20,
+        "topic": "Passiv Präsens: wird + Partizip II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 40,
-    "title": "ზმნები — ბლოკი 1",
+    "title": "ზმნები: mischen · mitfahren",
     "wordIds": [
       "de-a2-0775",
       "de-a2-0782",
@@ -950,11 +1925,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M02",
+      "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "mischen",
+        "mitfahren",
+        "nachdenken"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, mischen / mitfahren); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მომავალი: werden + ინფინიტივი“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 20,
+        "cycleLength": 20,
+        "topic": "მომავალი: werden + ინფინიტივი",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 41,
-    "title": "ზმნები — ბლოკი 2",
+    "title": "ზმნები: schimpfen · schreien",
     "wordIds": [
       "de-a2-0943",
       "de-a2-0961",
@@ -974,11 +1974,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "schimpfen",
+        "schreien",
+        "schwitzen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, schimpfen / schreien); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „დატივი: ვის? რასთან?“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 1,
+        "cycleLength": 20,
+        "topic": "დატივი: ვის? რასთან?",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 42,
-    "title": "ზმნები — ბლოკი 3",
+    "title": "ზმნები: stecken · steigern",
     "wordIds": [
       "de-a2-1026",
       "de-a2-1027",
@@ -998,11 +2023,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "stecken",
+        "steigern",
+        "streichen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, stecken / steigern); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Perfekt: haben + Partizip II“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მნიშვნელობის სხვაგვარად ახსნა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "mediation",
+        "interaction"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 2,
+        "cycleLength": 20,
+        "topic": "Perfekt: haben + Partizip II",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 43,
-    "title": "ზმნები — ბლოკი 4",
+    "title": "ზმნები: verlegen · vermeiden",
     "wordIds": [
       "de-a2-1159",
       "de-a2-1165",
@@ -1022,11 +2072,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "verlegen",
+        "vermeiden",
+        "vermuten"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, verlegen / vermeiden); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „შედარებითი ხარისხი და als“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოსმენისა და გამოთქმის პრაქტიკა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "listening",
+        "speaking"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 3,
+        "cycleLength": 20,
+        "topic": "შედარებითი ხარისხი და als",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 44,
-    "title": "ზმნები — ბლოკი 5",
+    "title": "ზმნები: zerbrechen · zubereiten",
     "wordIds": [
       "de-a2-1273",
       "de-a2-1279",
@@ -1046,11 +2121,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნა",
+      "vocabularyExamples": [
+        "zerbrechen",
+        "zubereiten",
+        "zunehmen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, zerbrechen / zubereiten); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „Präteritum: war და hatte“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "სიტყვების ამოცნობა მაგალითებში; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "reading",
+        "writing"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 4,
+        "cycleLength": 20,
+        "topic": "Präteritum: war და hatte",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 45,
-    "title": "შერეული ლექსიკა — ბლოკი 1",
+    "title": "შერეული ლექსიკა: überholen · übermitteln",
     "wordIds": [
       "de-a2-1328",
       "de-a2-1329",
@@ -1070,11 +2170,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 6,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ზმნიზედა, ზმნა, ფუნქციური სიტყვა",
+      "vocabularyExamples": [
+        "überholen",
+        "übermitteln",
+        "überprüfen"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, überholen / übermitteln); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „მიზეზი: weil და ზმნა ბოლოში“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "მოკლე დიალოგის აგება; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "interaction",
+        "mediation"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 5,
+        "cycleLength": 20,
+        "topic": "მიზეზი: weil და ზმნა ბოლოში",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 46,
-    "title": "შერეული ლექსიკა — ბლოკი 2",
+    "title": "ფუნქციური სიტყვები: gegenüber · genauso",
     "wordIds": [
       "de-a2-0514",
       "de-a2-0527",
@@ -1094,11 +2219,36 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: ფუნქციური სიტყვა / შერეული ლექსიკა",
+      "vocabularyExamples": [
+        "gegenüber",
+        "genauso",
+        "irgendwie"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, gegenüber / genauso); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „აზრის გადმოცემა: dass“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "წინადადების ხმამაღლა წარმოთქმა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "speaking",
+        "listening"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 6,
+        "cycleLength": 20,
+        "topic": "აზრის გადმოცემა: dass",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   },
   {
     "number": 47,
-    "title": "შერეული ლექსიკა — ბლოკი 3",
+    "title": "ფუნქციური სიტყვები: sondern · sowie",
     "wordIds": [
       "de-a2-0997",
       "de-a2-1002",
@@ -1118,6 +2268,31 @@
     "description": "A2 · 14 სიტყვა · 5 ცოდნის შეკითხვა",
     "themeMatches": 14,
     "unitType": "vocabulary",
-    "source": "user_json"
+    "source": "user_json",
+    "curriculum": {
+      "moduleId": "A2-M03",
+      "stage": "კონტექსტური გამოყენება და დაკავშირება",
+      "focus": "სიტყვათა ჯგუფი: შერეული ლექსიკა / ფუნქციური სიტყვა",
+      "vocabularyExamples": [
+        "sondern",
+        "sowie",
+        "trotz"
+      ],
+      "measurableObjective": "ამოიცნობს და ქართულად განმარტავს 14 გერმანულ სიტყვას (მაგალითად, sondern / sowie); 5 ლექსიკურ შეკითხვაში სწორად უპასუხებს მინიმუმ 4-ს და გრამატიკულ თემაზე „პირობა: wenn“ შეასრულებს სავალდებულო დავალებებს.",
+      "practiceSuggestion": "საკუთარი მაგალითის დაწერა; დამოუკიდებლად მოიფიქრე ორი მაგალითი ახალი ლექსიკით.",
+      "skills": [
+        "writing",
+        "reading"
+      ],
+      "grammarSequence": {
+        "cyclePosition": 7,
+        "cycleLength": 20,
+        "topic": "პირობა: wenn",
+        "revision": true
+      },
+      "alignment": "editorial_not_official",
+      "assessment": "existing_vocab_plus_grammar",
+      "sourceIndexPreserved": true
+    }
   }
 ]

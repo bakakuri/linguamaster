@@ -1,0 +1,823 @@
+{
+  "purpose": "independent second sentence set for target-pattern QA, not CEFR certification",
+  "source": "newly authored in V15.5; human-reviewed patterns not an exhaustive grammar gold set",
+  "note": "Some syntactically target-correct samples may still be semantically awkward. The metric evaluates only warnings from this limited engine.",
+  "cases": [
+    {
+      "label": "clean",
+      "text": "Ich habe nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "clean",
+      "text": "Ich habe heute besonders gute Laune."
+    },
+    {
+      "label": "clean",
+      "text": "Ich bin nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "clean",
+      "text": "Ich bin heute besonders gute Laune."
+    },
+    {
+      "label": "clean",
+      "text": "Du bist morgen eine Prüfung."
+    },
+    {
+      "label": "clean",
+      "text": "Du bist jetzt die richtige Adresse."
+    },
+    {
+      "label": "clean",
+      "text": "Du hast morgen eine Prüfung."
+    },
+    {
+      "label": "clean",
+      "text": "Du hast jetzt die richtige Adresse."
+    },
+    {
+      "label": "clean",
+      "text": "Wir sind heute einen guten Plan."
+    },
+    {
+      "label": "clean",
+      "text": "Wir sind im Büro neue Aufgaben."
+    },
+    {
+      "label": "clean",
+      "text": "Wir haben heute einen guten Plan."
+    },
+    {
+      "label": "clean",
+      "text": "Wir haben im Büro neue Aufgaben."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr seid am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr seid heute einen spannenden Tag."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr habt am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr habt heute einen spannenden Tag."
+    },
+    {
+      "label": "clean",
+      "text": "Er hat noch viele Fragen."
+    },
+    {
+      "label": "clean",
+      "text": "Er hat heute leider keine Geduld."
+    },
+    {
+      "label": "clean",
+      "text": "Er ist noch viele Fragen."
+    },
+    {
+      "label": "clean",
+      "text": "Er ist heute leider keine Geduld."
+    },
+    {
+      "label": "clean",
+      "text": "Es hat jetzt einen guten Grund."
+    },
+    {
+      "label": "clean",
+      "text": "Es hat heute einen besonderen Vorteil."
+    },
+    {
+      "label": "clean",
+      "text": "Es ist jetzt einen guten Grund."
+    },
+    {
+      "label": "clean",
+      "text": "Es ist heute einen besonderen Vorteil."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich mit dem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich mit einem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich bei dem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich bei einem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich von dem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich von einem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich zu dem Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich für den Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich für einen Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich ohne den Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Heute spreche ich ohne einen Mann über den Termin."
+    },
+    {
+      "label": "clean",
+      "text": "Ich bin gegangen, obwohl es spät war."
+    },
+    {
+      "label": "clean",
+      "text": "Er ist gestern gegangen, als die Sonne schien."
+    },
+    {
+      "label": "clean",
+      "text": "Wir sind heute gegangen, ohne etwas zu sagen."
+    },
+    {
+      "label": "clean",
+      "text": "Sie ist nach Hamburg geflogen, obwohl das Wetter schlecht war."
+    },
+    {
+      "label": "clean",
+      "text": "Ich bin nach Wien gefahren, nachdem ich gefrühstückt hatte."
+    },
+    {
+      "label": "clean",
+      "text": "Wir sind nach Deutschland gekommen, bevor der Winter begann."
+    },
+    {
+      "label": "clean",
+      "text": "Du bist gestern nach Köln gefahren, weil du arbeiten musstest."
+    },
+    {
+      "label": "clean",
+      "text": "Er ist heute nach Paris geflogen, um seine Freunde zu besuchen."
+    },
+    {
+      "label": "clean",
+      "text": "Sie ist gegangen."
+    },
+    {
+      "label": "clean",
+      "text": "Ich muss schlafen, obwohl ich noch nicht müde bin."
+    },
+    {
+      "label": "clean",
+      "text": "Du kannst lesen, sobald du Zeit hast."
+    },
+    {
+      "label": "clean",
+      "text": "Er soll arbeiten, wenn der Chef eintrifft."
+    },
+    {
+      "label": "clean",
+      "text": "Wir wollen bleiben, solange das Wetter gut ist."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr dürft kommen, wenn die Tür offen ist."
+    },
+    {
+      "label": "clean",
+      "text": "Ich denke, dass du bald zurückkommst."
+    },
+    {
+      "label": "clean",
+      "text": "Ich hoffe, dass ich das Ziel erreiche."
+    },
+    {
+      "label": "clean",
+      "text": "Wir glauben, dass er die Antwort kennt."
+    },
+    {
+      "label": "clean",
+      "text": "Sie weiß, dass wir eine Lösung finden."
+    },
+    {
+      "label": "clean",
+      "text": "Das wichtigste Buch, das ich haben möchte, liegt auf dem Tisch."
+    },
+    {
+      "label": "clean",
+      "text": "Die Freundin, die du haben willst, existiert nicht."
+    },
+    {
+      "label": "clean",
+      "text": "Ich frage mich, ob wir den Vertrag haben dürfen."
+    },
+    {
+      "label": "clean",
+      "text": "Die Forscher sagen, dass wir zusätzliche Zeit haben müssen."
+    },
+    {
+      "label": "clean",
+      "text": "Ich werde dir geben, was ich haben kann."
+    },
+    {
+      "label": "clean",
+      "text": "Die Aufzeichnungen, die ihr haben dürft, sind öffentlich."
+    },
+    {
+      "label": "clean",
+      "text": "Sie erzählt von der Frau, mit der sie reist."
+    },
+    {
+      "label": "clean",
+      "text": "Ich habe den Wagen selbst nach Hamburg gefahren."
+    },
+    {
+      "label": "clean",
+      "text": "Er hat das Kind bis nach Hause gefahren."
+    },
+    {
+      "label": "clean",
+      "text": "Wir haben einen Wagen, mit dem wir nach Berlin gefahren sind."
+    },
+    {
+      "label": "clean",
+      "text": "Das ist ein Mann, den ich seit Jahren kenne."
+    },
+    {
+      "label": "clean",
+      "text": "Ich weiß, dass das Buch im Schrank liegt."
+    },
+    {
+      "label": "clean",
+      "text": "Er glaubt, dass wir morgen kommen."
+    },
+    {
+      "label": "clean",
+      "text": "Sie ist gestern nach Berlin gefahren, weil sie dort arbeitet."
+    },
+    {
+      "label": "clean",
+      "text": "Ich habe ein Gedicht geschrieben, das er veröffentlichen möchte."
+    },
+    {
+      "label": "clean",
+      "text": "Darf ich wissen, ob er das Auto haben kann?"
+    },
+    {
+      "label": "clean",
+      "text": "Nachdem sie die Unterlagen geprüft hatte, konnte sie den Vertrag unterschreiben."
+    },
+    {
+      "label": "clean",
+      "text": "Nicht jeder Vorschlag, den wir diskutiert haben, war hilfreich."
+    },
+    {
+      "label": "clean",
+      "text": "Ich wusste nicht, ob ihr bereits angekommen seid."
+    },
+    {
+      "label": "clean",
+      "text": "Das Problem, das wir lösen müssen, ist kompliziert."
+    },
+    {
+      "label": "clean",
+      "text": "Wie du siehst, haben wir noch einen langen Weg vor uns."
+    },
+    {
+      "label": "clean",
+      "text": "Sie hatte zwar weniger Zeit, arbeitete aber sehr gründlich."
+    },
+    {
+      "label": "clean",
+      "text": "Mit der Mannschaft haben wir gestern gewonnen."
+    },
+    {
+      "label": "clean",
+      "text": "Mit den Männern wurde später gesprochen."
+    },
+    {
+      "label": "clean",
+      "text": "Ohne derartige Informationen kann das Projekt nicht starten."
+    },
+    {
+      "label": "clean",
+      "text": "Für deine Hilfe möchte ich mich herzlich bedanken."
+    },
+    {
+      "label": "clean",
+      "text": "Das ist das Fahrrad, mit dem ich heute gekommen bin."
+    },
+    {
+      "label": "clean",
+      "text": "Eine Zusammenarbeit setzt gegenseitiges Vertrauen voraus."
+    },
+    {
+      "label": "clean",
+      "text": "Obwohl ich den Text schon gelesen habe, verstehe ich die Stelle nicht."
+    },
+    {
+      "label": "clean",
+      "text": "Der Artikel erklärt, weshalb die neue Methode notwendig ist."
+    },
+    {
+      "label": "clean",
+      "text": "Er hat die Möbel aus dem alten Haus nach Berlin gefahren."
+    },
+    {
+      "label": "clean",
+      "text": "Die Universität hat das Forschungsteam nach Hamburg geschickt."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr seid seit zwei Jahren in München und habt viele Freunde."
+    },
+    {
+      "label": "clean",
+      "text": "Das Wetter ist angenehmer, wenn wir früher losgehen."
+    },
+    {
+      "label": "clean",
+      "text": "Im Bericht steht, dass die Teilnehmer eine Pause brauchen."
+    },
+    {
+      "label": "clean",
+      "text": "Ich hätte gern eine zusätzliche Erklärung."
+    },
+    {
+      "label": "clean",
+      "text": "Sie sagte, dass sie gestern krank gewesen sei."
+    },
+    {
+      "label": "clean",
+      "text": "Am Ende der Diskussion blieb noch eine offene Frage."
+    },
+    {
+      "label": "clean",
+      "text": "Manchmal führt gerade eine kleine Änderung zum besten Ergebnis."
+    },
+    {
+      "label": "clean",
+      "text": "Die Ergebnisse werden im nächsten Semester veröffentlicht."
+    },
+    {
+      "label": "clean",
+      "text": "Wenn ich mehr Zeit hätte, würde ich einen Deutschkurs besuchen."
+    },
+    {
+      "label": "clean",
+      "text": "Du hast das Formular bereits unterschrieben."
+    },
+    {
+      "label": "clean",
+      "text": "Er hat das Paket ordentlich verpackt."
+    },
+    {
+      "label": "clean",
+      "text": "Wir haben alle Aufgaben pünktlich erledigt."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr seid zum ersten Mal in dieser Stadt."
+    },
+    {
+      "label": "clean",
+      "text": "Es ist schwer, diese Entscheidung zu treffen."
+    },
+    {
+      "label": "clean",
+      "text": "Du bist die Person, mit der ich reden wollte."
+    },
+    {
+      "label": "clean",
+      "text": "Wir sind schon seit Montag in Hannover."
+    },
+    {
+      "label": "clean",
+      "text": "Er ist etwas später nach Hause gekommen."
+    },
+    {
+      "label": "clean",
+      "text": "Das Buch ist für meinen Bruder bestimmt."
+    },
+    {
+      "label": "clean",
+      "text": "Sie muss nicht mehr zu Hause bleiben."
+    },
+    {
+      "label": "clean",
+      "text": "Ihr könnt jederzeit nachfragen."
+    },
+    {
+      "label": "clean",
+      "text": "Ich weiß genau, dass du das verstanden hast."
+    },
+    {
+      "label": "clean",
+      "text": "Wir glauben fest daran, dass das Vorhaben gelingt."
+    },
+    {
+      "label": "clean",
+      "text": "Obwohl er müde war, blieb er bis zum Schluss."
+    },
+    {
+      "label": "clean",
+      "text": "Während des Meetings wurden mehrere Fragen gestellt."
+    },
+    {
+      "label": "clean",
+      "text": "Sie hat einen Brief geschrieben, den wir morgen abschicken."
+    },
+    {
+      "label": "clean",
+      "text": "Möglicherweise wäre eine andere Reihenfolge sinnvoller."
+    },
+    {
+      "label": "clean",
+      "text": "Ich könnte versuchen, die Regeln anders zu erklären."
+    },
+    {
+      "label": "clean",
+      "text": "Mit einem Mann aus dem Team sprach die Leiterin."
+    },
+    {
+      "label": "clean",
+      "text": "Von einem Mann auf dem Fahrrad wurde niemand verletzt."
+    },
+    {
+      "label": "clean",
+      "text": "Die Unterlagen wurden an das richtige Büro geschickt."
+    },
+    {
+      "label": "clean",
+      "text": "Aus unserer Sicht ist diese Lösung am praktikabelsten."
+    },
+    {
+      "label": "clean",
+      "text": "Das Hauptziel besteht darin, die Kommunikation zu verbessern."
+    },
+    {
+      "label": "clean",
+      "text": "Die Bibliothek ist seit der Renovierung barrierefrei zugänglich."
+    },
+    {
+      "label": "clean",
+      "text": "Der Konflikt hätte verhindert werden können."
+    },
+    {
+      "label": "clean",
+      "text": "Ich bin gespannt, wie sich die Lage weiterentwickelt."
+    },
+    {
+      "label": "clean",
+      "text": "Eine Voraussetzung ist, dass alle Beteiligten informiert werden."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich haben nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich haben heute besonders gute Laune."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich bist nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich bist heute besonders gute Laune."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich ist nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich ist heute besonders gute Laune."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich sind nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich sind heute besonders gute Laune."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich seid nach dem Unterricht noch Zeit."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich seid heute besonders gute Laune."
+    },
+    {
+      "label": "target_error",
+      "text": "Du bin morgen eine Prüfung."
+    },
+    {
+      "label": "target_error",
+      "text": "Du bin jetzt die richtige Adresse."
+    },
+    {
+      "label": "target_error",
+      "text": "Du ist morgen eine Prüfung."
+    },
+    {
+      "label": "target_error",
+      "text": "Du ist jetzt die richtige Adresse."
+    },
+    {
+      "label": "target_error",
+      "text": "Du haben morgen eine Prüfung."
+    },
+    {
+      "label": "target_error",
+      "text": "Du haben jetzt die richtige Adresse."
+    },
+    {
+      "label": "target_error",
+      "text": "Du hat morgen eine Prüfung."
+    },
+    {
+      "label": "target_error",
+      "text": "Du hat jetzt die richtige Adresse."
+    },
+    {
+      "label": "target_error",
+      "text": "Du seid morgen eine Prüfung."
+    },
+    {
+      "label": "target_error",
+      "text": "Du seid jetzt die richtige Adresse."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir ist heute einen guten Plan."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir ist im Büro neue Aufgaben."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir bist heute einen guten Plan."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir bist im Büro neue Aufgaben."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir habe heute einen guten Plan."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir habe im Büro neue Aufgaben."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir seid heute einen guten Plan."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir seid im Büro neue Aufgaben."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr sind am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr sind heute einen spannenden Tag."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr ist am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr ist heute einen spannenden Tag."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr haben am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr haben heute einen spannenden Tag."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr hat am Wochenende ein neues Projekt."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr hat heute einen spannenden Tag."
+    },
+    {
+      "label": "target_error",
+      "text": "Er haben noch viele Fragen."
+    },
+    {
+      "label": "target_error",
+      "text": "Er haben heute leider keine Geduld."
+    },
+    {
+      "label": "target_error",
+      "text": "Er bin noch viele Fragen."
+    },
+    {
+      "label": "target_error",
+      "text": "Er bin heute leider keine Geduld."
+    },
+    {
+      "label": "target_error",
+      "text": "Er seid noch viele Fragen."
+    },
+    {
+      "label": "target_error",
+      "text": "Er seid heute leider keine Geduld."
+    },
+    {
+      "label": "target_error",
+      "text": "Er sind noch viele Fragen."
+    },
+    {
+      "label": "target_error",
+      "text": "Er sind heute leider keine Geduld."
+    },
+    {
+      "label": "target_error",
+      "text": "Es haben jetzt einen guten Grund."
+    },
+    {
+      "label": "target_error",
+      "text": "Es haben heute einen besonderen Vorteil."
+    },
+    {
+      "label": "target_error",
+      "text": "Es bist jetzt einen guten Grund."
+    },
+    {
+      "label": "target_error",
+      "text": "Es bist heute einen besonderen Vorteil."
+    },
+    {
+      "label": "target_error",
+      "text": "Es bin jetzt einen guten Grund."
+    },
+    {
+      "label": "target_error",
+      "text": "Es bin heute einen besonderen Vorteil."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich mit der Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich mit den Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich mit ein Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich bei der Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich bei den Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich bei ein Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich von den Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich von ein Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich zu der Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich für dem Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich für der Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich für ein Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich ohne dem Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich ohne der Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Heute spreche ich ohne ein Mann über den Termin."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich habe gegangen, obwohl es spät war."
+    },
+    {
+      "label": "target_error",
+      "text": "Er hat gestern gegangen, als die Sonne schien."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir haben heute gegangen, ohne etwas zu sagen."
+    },
+    {
+      "label": "target_error",
+      "text": "Sie hat nach Hamburg geflogen, obwohl das Wetter schlecht war."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich habe nach Wien gefahren, nachdem ich gefrühstückt hatte."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir haben nach Deutschland gekommen, bevor der Winter begann."
+    },
+    {
+      "label": "target_error",
+      "text": "Du hast gestern nach Köln gefahren, weil du arbeiten musstest."
+    },
+    {
+      "label": "target_error",
+      "text": "Er hat heute nach Paris geflogen, um seine Freunde zu besuchen."
+    },
+    {
+      "label": "target_error",
+      "text": "Sie bin gegeht."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich muss zu schlafen, obwohl ich noch nicht müde bin."
+    },
+    {
+      "label": "target_error",
+      "text": "Du kannst zu lesen, sobald du Zeit hast."
+    },
+    {
+      "label": "target_error",
+      "text": "Er soll zu arbeiten, wenn der Chef eintrifft."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir wollen zu bleiben, solange das Wetter gut ist."
+    },
+    {
+      "label": "target_error",
+      "text": "Ihr dürft zu kommen, wenn die Tür offen ist."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich denke das du bald zurückkommst."
+    },
+    {
+      "label": "target_error",
+      "text": "Ich hoffe das ich das Ziel erreiche."
+    },
+    {
+      "label": "target_error",
+      "text": "Wir glauben das er die Antwort kennt."
+    },
+    {
+      "label": "target_error",
+      "text": "Sie weiß das wir eine Lösung finden."
+    }
+  ]
+}

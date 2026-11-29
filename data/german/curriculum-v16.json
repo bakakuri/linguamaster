@@ -1,0 +1,407 @@
+{
+  "version": "16.0",
+  "editorialStatus": "CEFR-ის პრინციპებზე ორიენტირებული ავტორული სილაბუსი; ოფიციალური სერტიფიცირება არ მომხდარა",
+  "alignmentSources": [
+    "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+    "https://www.goethe.de/en/spr/kur/stu.html"
+  ],
+  "assessments": {
+    "implemented": "გაკვეთილში 5 ლექსიკური არჩევითი შეკითხვა (მინ. 4 სწორი) და არსებული გრამატიკის ტესტის ყველა სწორი პასუხი",
+    "notImplemented": "CEFR-ის სრულფასოვანი დამოუკიდებელი სერტიფიცირება, ოთხივე უნარის სტანდარტიზებული გამოცდა და დეტალური ფონემური შეფასება"
+  },
+  "levels": {
+    "A1": {
+      "label": "საწყისი კომუნიკაცია",
+      "summary": "შეუძლია ნაცნობ ყოველდღიურ სიტუაციებში მარტივი ფრაზების გაგება და გამოყენება, საკუთარი თავის წარდგენა და მოკლე შეკითხვებზე პასუხი.",
+      "canDo": {
+        "listening": "ნელი და მკაფიო მეტყველებიდან ამოიცნობს ნაცნობ სიტყვებს, რიცხვებსა და მოკლე ინსტრუქციებს.",
+        "reading": "კითხულობს აბრებს, მოკლე შეტყობინებებსა და მარტივ პირად ინფორმაციას.",
+        "interaction": "სვამს და პასუხობს მარტივ კითხვებს სახელზე, საცხოვრებელზე, ოჯახზე, საყიდლებზე.",
+        "speaking": "მარტივი წინადადებებით აღწერს საკუთარ თავს, სახლსა და ყოველდღიურობას.",
+        "writing": "წერს მოკლე შეტყობინებას ან ავსებს ძირითად პირად მონაცემებს.",
+        "mediation": "დახმარებით გადასცემს მარტივ პრაქტიკულ ინფორმაციას სხვას."
+      },
+      "grammarProgression": [
+        "Personalpronomen; sein/haben; Präsens",
+        "W-Fragen und Ja/Nein-Fragen; Verbzweitstellung",
+        "Artikel; Nominativ und Akkusativ",
+        "Negation: nicht/kein; Modalverben",
+        "Trennbare Verben; Perfekt — Einführung",
+        "Dativ — Einführung; Präpositionen; einfache Konnektoren"
+      ],
+      "modules": [
+        {
+          "id": "A1-M01",
+          "number": 1,
+          "title": "მისალმება და ყოველდღიური საფუძვლები",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Personalpronomen; sein/haben; Präsens",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "A1-M02",
+          "number": 2,
+          "title": "მარტივი წინადადებები და პირადი ინფორმაცია",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "W-Fragen und Ja/Nein-Fragen; Verbzweitstellung",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "A1-M03",
+          "number": 3,
+          "title": "სახელი, არტიკლი და ურთიერთქმედება",
+          "fromLesson": 41,
+          "toLesson": 60,
+          "learningFocus": "Artikel; Nominativ und Akkusativ",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "A1-M04",
+          "number": 4,
+          "title": "დრო, ყოველდღიურობა და მომსახურება",
+          "fromLesson": 61,
+          "toLesson": 80,
+          "learningFocus": "Negation: nicht/kein; Modalverben",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "A1-M05",
+          "number": 5,
+          "title": "ზმნები და წარსულის პირველი ფორმები",
+          "fromLesson": 81,
+          "toLesson": 100,
+          "learningFocus": "Trennbare Verben; Perfekt — Einführung",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        },
+        {
+          "id": "A1-M06",
+          "number": 6,
+          "title": "ადგილმდებარეობა და მიმართულებები",
+          "fromLesson": 101,
+          "toLesson": 120,
+          "learningFocus": "Dativ — Einführung; Präpositionen; einfache Konnektoren",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        },
+        {
+          "id": "A1-M07",
+          "number": 7,
+          "title": "ტექსტები, პრაქტიკა და განმტკიცება",
+          "fromLesson": 121,
+          "toLesson": 140,
+          "learningFocus": "Personalpronomen; sein/haben; Präsens",
+          "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში"
+        },
+        {
+          "id": "A1-M08",
+          "number": 8,
+          "title": "შეჯამება და ტრანსფერი",
+          "fromLesson": 141,
+          "toLesson": 143,
+          "learningFocus": "W-Fragen und Ja/Nein-Fragen; Verbzweitstellung",
+          "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში"
+        }
+      ],
+      "lessonCount": 143,
+      "wordCount": 2133,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    },
+    "A2": {
+      "label": "ყოველდღიური დამოუკიდებლობა",
+      "summary": "ესმის ხშირად გამოყენებული ფორმულირებები და შეუძლია ნაცნობ თემებზე პირდაპირი ინფორმაციის გაცვლა და თავისი გამოცდილების მარტივად აღწერა.",
+      "canDo": {
+        "listening": "იგებს ყოველდღიურ განცხადებებსა და მოკლე საუბრების ძირითად აზრს.",
+        "reading": "იგებს მოკლე წერილებს, განცხადებებსა და პრაქტიკულ ინსტრუქციებს.",
+        "interaction": "აგვარებს ნაცნობ სიტუაციებს სამსახურში, მოგზაურობისას და მომსახურების მიღებისას.",
+        "speaking": "თანმიმდევრულად აღწერს გეგმებს, გამოცდილებასა და საჭიროებებს.",
+        "writing": "წერს მოკლე პირად წერილებს, მოთხოვნებსა და გამოცდილების აღწერას.",
+        "mediation": "მოკლედ გადასცემს ყოველდღიურ ინფორმაციას ან მითითებას."
+      },
+      "grammarProgression": [
+        "Perfekt; Präteritum von sein/haben",
+        "Nebensätze mit weil, dass und wenn",
+        "Dativ/Akkusativ; Wechselpräpositionen",
+        "Komparativ/Superlativ; Adjektivendungen — Einstieg",
+        "Reflexive Verben; Imperativ; Modalverben",
+        "Relativsätze — Einstieg; Konjunktiv II für Höflichkeit"
+      ],
+      "modules": [
+        {
+          "id": "A2-M01",
+          "number": 1,
+          "title": "წარსული და ყოველდღიური კომუნიკაცია",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Perfekt; Präteritum von sein/haben",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "A2-M02",
+          "number": 2,
+          "title": "მიზეზი, პირობა და გეგმები",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "Nebensätze mit weil, dass und wenn",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "A2-M03",
+          "number": 3,
+          "title": "სიტუაციური ტექსტები და წერილები",
+          "fromLesson": 41,
+          "toLesson": 47,
+          "learningFocus": "Dativ/Akkusativ; Wechselpräpositionen",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        }
+      ],
+      "lessonCount": 47,
+      "wordCount": 691,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    },
+    "B1": {
+      "label": "დამოუკიდებელი ურთიერთობა",
+      "summary": "უმკლავდება უმეტეს ნაცნობ სიტუაციას, დაკავშირებულ ტექსტში ჰყვება ამბავს და მოკლედ ასაბუთებს აზრებსა და გეგმებს.",
+      "canDo": {
+        "listening": "იგებს ნაცნობ თემებზე მკაფიო მეტყველების მთავარ აზრებს.",
+        "reading": "იგებს გამოცდილების, სამუშაოსა და ყოფითი პრობლემების შესახებ ტექსტებს.",
+        "interaction": "მონაწილეობს მოუმზადებელ საუბარში მოგზაურობისა და ყოფითი საკითხების შესახებ.",
+        "speaking": "მოჰყავს მიზეზები, აღწერს მოვლენებს და აყალიბებს აზრს.",
+        "writing": "წერს დაკავშირებულ ტექსტს, გამოცდილების აღწერას და დასაბუთებულ მოკლე წერილს.",
+        "mediation": "კონტექსტიდან გამოაქვს და სხვას უხსნის ტექსტის არსებითი აზრი."
+      },
+      "grammarProgression": [
+        "Nebensatzstellung; weil/obwohl/damit",
+        "Relativsätze in Nominativ/Akkusativ/Dativ",
+        "Konjunktiv II: Wünsche und Ratschläge",
+        "Infinitiv mit zu; um ... zu",
+        "Passiv Präsens/Präteritum — Einstieg",
+        "Adjektivdeklination; Genitiv; temporale Konnektoren"
+      ],
+      "modules": [
+        {
+          "id": "B1-M01",
+          "number": 1,
+          "title": "ისტორიები, მიზეზები და შედეგები",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Nebensatzstellung; weil/obwohl/damit",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "B1-M02",
+          "number": 2,
+          "title": "გამოცდილება და აზრის დასაბუთება",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "Relativsätze in Nominativ/Akkusativ/Dativ",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "B1-M03",
+          "number": 3,
+          "title": "მიმოხილვა და გამოყენება",
+          "fromLesson": 41,
+          "toLesson": 60,
+          "learningFocus": "Konjunktiv II: Wünsche und Ratschläge",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        },
+        {
+          "id": "B1-M04",
+          "number": 4,
+          "title": "პრაქტიკული კომუნიკაციის განმტკიცება",
+          "fromLesson": 61,
+          "toLesson": 70,
+          "learningFocus": "Infinitiv mit zu; um ... zu",
+          "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში"
+        }
+      ],
+      "lessonCount": 70,
+      "wordCount": 1037,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    },
+    "B2": {
+      "label": "არგუმენტირებული კომუნიკაცია",
+      "summary": "იგებს რთული ტექსტების ძირითად აზრს, თავისუფლად მონაწილეობს მრავალ დისკუსიაში და მკაფიოდ ასაბუთებს პოზიციას.",
+      "canDo": {
+        "listening": "იგებს ლექციის, დისკუსიისა და ინტერვიუს არგუმენტებს ნაცნობ ან აბსტრაქტულ თემებზე.",
+        "reading": "არჩევს პოზიციას, არგუმენტსა და ფაქტს რთულ სტატიებში.",
+        "interaction": "დამაჯერებლად სვამს კითხვებს, აზუსტებს და პასუხობს კონტრარგუმენტებს.",
+        "speaking": "წარმოადგენს სტრუქტურირებულ არგუმენტს უპირატესობებითა და ნაკლოვანებებით.",
+        "writing": "წერს არგუმენტირებულ წერილს, ანგარიშს ან ესეს.",
+        "mediation": "ადარებს წყაროებს და სხვადასხვა პოზიციას გასაგებად აჯამებს."
+      },
+      "grammarProgression": [
+        "Passiv und Passiversatzformen",
+        "Konjunktiv II und indirekte Rede — Grundlagen",
+        "Nominalisierung und Verbalisierung",
+        "Partizipialattribute — Einstieg",
+        "Konnektoren: dennoch, hingegen, infolgedessen",
+        "Valenz; Präpositionalergänzungen; Wortstellung im Mittelfeld"
+      ],
+      "modules": [
+        {
+          "id": "B2-M01",
+          "number": 1,
+          "title": "არგუმენტის აგება და ტექსტის სტრუქტურა",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Passiv und Passiversatzformen",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "B2-M02",
+          "number": 2,
+          "title": "ოფიციალური ტექსტები და დეტალური შედარება",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "Konjunktiv II und indirekte Rede — Grundlagen",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "B2-M03",
+          "number": 3,
+          "title": "დისკუსია და რთული ინფორმაცია",
+          "fromLesson": 41,
+          "toLesson": 60,
+          "learningFocus": "Nominalisierung und Verbalisierung",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        },
+        {
+          "id": "B2-M04",
+          "number": 4,
+          "title": "სინთეზი და განმტკიცება",
+          "fromLesson": 61,
+          "toLesson": 73,
+          "learningFocus": "Partizipialattribute — Einstieg",
+          "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში"
+        }
+      ],
+      "lessonCount": 73,
+      "wordCount": 1087,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    },
+    "C1": {
+      "label": "მოქნილი პროფესიული და აკადემიური ენა",
+      "summary": "იგებს ვრცელ რთულ ტექსტებსა და ნაგულისხმევ მნიშვნელობებს, სპონტანურად და ზუსტად გამოხატავს თავს და ქმნის მკაფიო, კარგად სტრუქტურირებულ ტექსტს.",
+      "canDo": {
+        "listening": "იგებს ვრცელ მეტყველებას და ნაგულისხმევ კავშირებს, მათ შორის რთულ განხილვებში.",
+        "reading": "აანალიზებს რთულ აკადემიურ/პროფესიულ ტექსტებსა და ავტორის პოზიციას.",
+        "interaction": "მოქნილად ცვლის რეგისტრს და არგუმენტებს კონტექსტის მიხედვით.",
+        "speaking": "აწარმოებს შეკრულ, დეტალურ გამოსვლას ნიუანსებისა და დასკვნის გამოკვეთით.",
+        "writing": "წერს რთულ, მკაფიოდ სტრუქტურირებულ არგუმენტირებულ ტექსტს.",
+        "mediation": "აერთიანებს და განმარტავს რამდენიმე წყაროს მნიშვნელოვან ინფორმაციას."
+      },
+      "grammarProgression": [
+        "Indirekte Rede mit Konjunktiv I",
+        "Komplexe Nominalgruppen; Nominalstil",
+        "Partizipial- und Infinitivkonstruktionen",
+        "Informationsstruktur; Fokus und Thema-Rhema",
+        "Modalpartikeln; Register und Stil",
+        "Kohäsion, Textverknüpfung und wissenschaftliche Formulierungen"
+      ],
+      "modules": [
+        {
+          "id": "C1-M01",
+          "number": 1,
+          "title": "აკადემიური აზროვნება და წყაროები",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Indirekte Rede mit Konjunktiv I",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "C1-M02",
+          "number": 2,
+          "title": "რთული არგუმენტაცია და რედაქტირება",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "Komplexe Nominalgruppen; Nominalstil",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "C1-M03",
+          "number": 3,
+          "title": "რეგისტრი და სტილისტიკური სიზუსტე",
+          "fromLesson": 41,
+          "toLesson": 60,
+          "learningFocus": "Partizipial- und Infinitivkonstruktionen",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "C1-M04",
+          "number": 4,
+          "title": "ინფორმაციის ინტეგრაცია და პრაქტიკა",
+          "fromLesson": 61,
+          "toLesson": 80,
+          "learningFocus": "Informationsstruktur; Fokus und Thema-Rhema",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        },
+        {
+          "id": "C1-M05",
+          "number": 5,
+          "title": "განმტკიცება და თვითრედაქტირება",
+          "fromLesson": 81,
+          "toLesson": 87,
+          "learningFocus": "Modalpartikeln; Register und Stil",
+          "stage": "გადატანა ახალ სიტუაციებსა და განმტკიცებაში"
+        }
+      ],
+      "lessonCount": 87,
+      "wordCount": 1296,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    },
+    "C2": {
+      "label": "ზუსტი და ნიუანსირებული ენა",
+      "summary": "მაღალი სიზუსტით აერთიანებს რთული წყაროების ინფორმაციას, იაზრებს ქვეტექსტსა და სტილს და სპონტანურად არჩევს შესატყვის გამოთქმას.",
+      "canDo": {
+        "listening": "იგებს სწრაფ და კომპლექსურ მეტყველებას, იუმორსა და ქვეტექსტს.",
+        "reading": "ამოიცნობს იდიომებს, რიტორიკულ ხერხებსა და დახვეწილ სტილურ სხვაობებს.",
+        "interaction": "სპონტანურად, ზუსტად და მოქნილად მართავს რთულ პროფესიულ დისკუსიას.",
+        "speaking": "ადაპტირებს რთულ სათქმელს აუდიტორიასა და მიზანზე ისე, რომ ნიუანსები შენარჩუნდეს.",
+        "writing": "ქმნის და ასწორებს რთულ ტექსტს რეგისტრისა და რიტორიკული მიზნის გათვალისწინებით.",
+        "mediation": "აერთიანებს რამდენიმე რთულ წყაროს სიზუსტისა და განსხვავებების შენარჩუნებით."
+      },
+      "grammarProgression": [
+        "Stilistische Varianten und Registerwechsel",
+        "Metapher, Idiomatik, Ironie und Implikatur",
+        "Präzise Kohäsion und rhetorische Mittel",
+        "Feinheiten von Modalität und Perspektive",
+        "Textrevision und Sprachökonomie",
+        "Syntaktische Variation bei hoher Präzision"
+      ],
+      "modules": [
+        {
+          "id": "C2-M01",
+          "number": 1,
+          "title": "ნიუანსი, რეგისტრი და ქვეტექსტი",
+          "fromLesson": 1,
+          "toLesson": 20,
+          "learningFocus": "Stilistische Varianten und Registerwechsel",
+          "stage": "ახალი ფორმებისა და სტრუქტურების გაცნობა"
+        },
+        {
+          "id": "C2-M02",
+          "number": 2,
+          "title": "რიტორიკა, რთული ტექსტები და სინთეზი",
+          "fromLesson": 21,
+          "toLesson": 40,
+          "learningFocus": "Metapher, Idiomatik, Ironie und Implikatur",
+          "stage": "კონტროლირებული პრაქტიკა და ფორმების გამყარება"
+        },
+        {
+          "id": "C2-M03",
+          "number": 3,
+          "title": "სტილისტიკური რედაქტირება და საბოლოო პრაქტიკა",
+          "fromLesson": 41,
+          "toLesson": 47,
+          "learningFocus": "Präzise Kohäsion und rhetorische Mittel",
+          "stage": "კონტექსტური გამოყენება და დაკავშირება"
+        }
+      ],
+      "lessonCount": 47,
+      "wordCount": 694,
+      "provenance": "არსებული სიტყვებისა და გაკვეთილების თანმიმდევრობა უცვლელია; მიზნები ახალი სარედაქციო მეტამონაცემებია"
+    }
+  }
+}

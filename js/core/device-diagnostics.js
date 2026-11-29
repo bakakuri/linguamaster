@@ -1,10 +1,21 @@
-// V14.5 Android/browser self-check. Report intentionally excludes credentials and identifiers.
-import {apiHealthcheck,remoteUser,pendingOperations,favoriteConflicts,fetchDeviceDiagnostics} from './supabase.js';
+// V15.6 Android/browser self-check. Report intentionally excludes credentials and identifiers.
+import {apiHealthcheck,remoteUser,pendingOperations,favoriteConflicts,fetchDeviceDiagnostics,checkWritingService,testSyncRoundtrip} from './supabase.js';
 
 const timeLimit=ms=>new Promise((_,reject)=>setTimeout(()=>reject(Error('შემოწმების დრო ამოიწურა')),ms));
 const timed=(job,ms=11000)=>Promise.race([Promise.resolve().then(job),timeLimit(ms)]);
 const secureOrigin=()=>location.protocol==='https:'||['127.0.0.1','localhost'].includes(location.hostname);
-const cleanError=error=>String(error?.message||'შეცდომა').replace(/https?:\/\/\S+/gi,'[URL]').slice(0,130);
+// Do not let an unexpected API error expose credentials, emails, identifiers,
+// API URLs or free-form server diagnostics in a copyable device report.
+export function redactDiagnostics(value){
+ return String(value??'')
+  .replace(/\bBearer\s+[^\s]+/gi,'Bearer [REDACTED]')
+  .replace(/\bsb_(?:secret|publishable)_[A-Za-z0-9_-]+\b/g,'[API_KEY]')
+  .replace(/\beyJ[A-Za-z0-9_-]+\.eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]*\b/g,'[JWT]')
+  .replace(/\b[\w.%+-]+@[\w.-]+\.[a-z]{2,}\b/gi,'[EMAIL]')
+  .replace(/\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b/gi,'[UUID]')
+  .replace(/https?:\/\/[^\s]+/gi,'[URL]');
+}
+const cleanError=error=>redactDiagnostics(error?.message||'შეცდომა').slice(0,130);
 const checks=[];
 const make=(key,label,status,description)=>({key,label,status,description});
 
@@ -49,11 +60,33 @@ export async function runDeviceChecks(onUpdate=()=>{}){
  results.push(make('origin','უსაფრთხო მისამართი',secureOrigin()?'ok':'warning',
   secureOrigin()?'HTTPS / localhost დაცული კონტექსტია':'გამოიყენე HTTPS ან localhost (ზოგი შესაძლებლობა დაიბლოკება)'));
  onUpdate({running:null,results:[...results]});
+ await step('tabs','რამდენიმე ტაბის უსაფრთხოება',async()=>{
+  const locks=typeof navigator.locks?.request==='function';
+  const channel=typeof window.BroadcastChannel==='function';
+  return make('tabs','რამდენიმე ტაბის უსაფრთხოება',locks&&channel?'ok':'warning',
+   `Web Locks: ${locks?'მხარდაჭერილია':'არ არის'}; BroadcastChannel: ${channel?'მხარდაჭერილია':'არ არის'}. ${locks&&channel?'სესიასა და ოფლაინ რიგს ტაბებს შორის კოორდინაცია აქვს':'სინქრონიზაციისას გამოიყენე ერთი გახსნილი ტაბი'}`);
+ });
  await step('idb','ადგილობრივი შენახვა',checkIdb);
  await step('pwa','ოფლაინ სისტემა',checkPwa);
  await step('api','Supabase ქსელური კავშირი',async()=>{
   const startedAt=performance.now();await apiHealthcheck();
   return `Supabase Auth პასუხობს · ${Math.round(performance.now()-startedAt)} ms`;
+ });
+ await step('writing-api','წერის შეფასების სერვისი',async()=>{
+  if(!remoteUser())return make('writing-api','წერის შეფასების სერვისი','warning',
+   'შედი ანგარიშში Edge Function-ის ავტორიზებული კავშირის შესამოწმებლად');
+  const startedAt=performance.now();const ready=await checkWritingService();
+  return make('writing-api','წერის შეფასების სერვისი','ok',
+   `JWT დამოწმებულია; ${Number(ready.patterns)||0} წესობრივი ნიმუში · ${Math.round(performance.now()-startedAt)} ms. მომხმარებლის ტექსტი არ გაგზავნილა.`);
+ });
+ await step('roundtrip','Supabase ჩაწერა/წაკითხვა/წაშლა',async()=>{
+  if(!remoteUser())return make('roundtrip','Supabase ჩაწერა/წაკითხვა/წაშლა','warning',
+   'სატესტო ოპერაციისთვის საჭიროა ანგარიშში შესვლა');
+  const start=performance.now();const value=await testSyncRoundtrip();
+  const date=new Date(value.server_time);
+  if(!Number.isFinite(date.getTime()))throw Error('სერვერის დრო არასწორია');
+  return make('roundtrip','Supabase ჩაწერა/წაკითხვა/წაშლა','ok',
+   `RLS-ით დაცული დროებითი ჩანაწერი შეიქმნა, წაიკითხა და წაიშალა · ${Math.round(performance.now()-start)} ms · სასწავლო პროგრესი არ შეცვლილა`);
  });
  await step('queue','გასაგზავნი რიგი',async()=>{
   if(!remoteUser())return make('queue','გასაგზავნი რიგი','warning','შედი ანგარიშში რიგის შესამოწმებლად');
@@ -70,12 +103,12 @@ export async function runDeviceChecks(onUpdate=()=>{}){
   return make('private','ანგარიში, RLS და პროგრესი',clockDelta>300000?'warning':'ok',
    `ონლაინ ანგარიში დამოწმებულია; ბაზა: ${source.word_progress_count||0} სიტყვა, ${source.review_count||0} გამეორება, ${source.lesson_count||0} გაკვეთილი; საათის სხვაობა ${Math.round(clockDelta/1000)} წმ`);
  });
- const report={app:'LinguaOS V14.6',date:started,online:navigator.onLine!==false,
+ const report={app:'LinguaOS V15.6',date:started,online:navigator.onLine!==false,
   browserWidth:window.innerWidth,checks:results};
  return report;
 }
 export function reportText(report){
- const lines=[`LinguaOS V14.6 დიაგნოსტიკა`, `თარიღი: ${report.date}`,`ქსელი: ${report.online?'ონლაინ':'ოფლაინ'}`,`ეკრანის სიგანე: ${report.browserWidth}px`,
-  ...report.checks.map(c=>`${c.status==='ok'?'OK':c.status==='warning'?'ყურადღება':'შეცდომა'} | ${c.label}: ${c.description}`)];
+ const lines=[`LinguaOS V15.6 დიაგნოსტიკა`, `თარიღი: ${report.date}`,`ქსელი: ${report.online?'ონლაინ':'ოფლაინ'}`,`ეკრანის სიგანე: ${report.browserWidth}px`,
+  ...report.checks.map(c=>`${c.status==='ok'?'OK':c.status==='warning'?'ყურადღება':'შეცდომა'} | ${redactDiagnostics(c.label)}: ${redactDiagnostics(c.description)}`)];
  return lines.join('\n');
 }

@@ -1,4 +1,4 @@
-import {saveProfile,remoteProfile,favoriteConflicts,resolveFavoriteConflict} from '../core/supabase.js';
+import {saveProfile,remoteProfile,favoriteConflicts,resolveFavoriteConflict,flushOutbox,pendingOperations} from '../core/supabase.js';
 import {runDeviceChecks,reportText} from '../core/device-diagnostics.js';
 import {h,icon,heading,card,read,save,studyLang,motionClass} from './study-shared.js';
 let latestDiagnostics=null;
@@ -14,12 +14,13 @@ function workspace(){const s=get();return `${heading('პარამეტრ�
  ${card(`<h3>შეტყობინებები და ხმა</h3>${toggle('ყოველდღიური შეხსენება','დემო პარამეტრი · არა push შეტყობინება','reminders',s.reminders)}${toggle('ავტომატური აუდიო','შემდეგ ფრაზაზე გადასვლისას','autoAudio',s.autoAudio)}${toggle('ანიმაციები','მოძრაობები სასწავლო გვერდებზე','animations',s.animations)}${toggle('ხმოვანი ეფექტები','დემო პარამეტრი','sounds',s.sounds)}<p class="study-note">შეხსენებები და ეფექტები ამ დემოში მხოლოდ პარამეტრებად ინახება; სისტემური push შეტყობინებები და ხმოვანი ეფექტების ბიბლიოთეკა ჯერ არ არის დაკავშირებული.</p>`,'settings-section')}
  ${card(`<h3>გარეგნობა და ანგარიში</h3><div class="settings-row"><span><b>თემა</b><small>ამ გვერდის ფონური ფერი</small></span><button type="button" class="settings-pill" data-action="study-settings-theme">${s.theme==='warm'?'ღია · ყვითელი':'თეთრი'} ›</button></div><div class="settings-row"><span><b>პირადი მონაცემები</b><small>ანგარიშის სესია და სასწავლო დემო</small></span><button type="button" class="settings-pill" data-action="study-settings-details">ნახვა ›</button></div><div class="settings-row"><span><b>სწავლის დემო-მონაცემების გასუფთავება</b><small>შლის ამ ენის საცდელ სტატუსებს</small></span><button type="button" class="settings-pill danger" data-action="study-settings-reset">${s.confirm?'დაადასტურე':'გასუფთავება'}</button></div><div class="settings-info" role="status">${s.confirm?'გასუფთავებისთვის კიდევ ერთხელ დააჭირე. მხოლოდ ახალი სასწავლო გვერდების სესიის მონაცემები წაიშლება.':''}</div><button type="button" class="settings-logout" data-action="logout">ანგარიშიდან გასვლა</button>`,'settings-section')}
  ${card(`<h3>📱 მოწყობილობისა და სინქრონიზაციის დიაგნოსტიკა</h3>
- <p class="lm-diag-help">რეალურად ამოწმებს Supabase-ს, ადგილობრივ მონაცემებს, ოფლაინ ფაილებსა და გასაგზავნ რიგს. ანგარიშის პაროლი ან ტოკენები ანგარიშში არ შედის.</p>
+ <p class="lm-diag-help">რეალურად ამოწმებს Supabase-ს, ავტორიზებულ სატესტო ჩაწერა/წაკითხვა/წაშლას, ადგილობრივ მონაცემებს, ოფლაინ ფაილებსა და გასაგზავნ რიგს. ანგარიშის პაროლი ან ტოკენები ანგარიშში არ შედის.</p>
  <div class="lm-diag-actions"><button type="button" class="settings-pill lm-diag-start" data-action="study-settings-diagnostics">შემოწმების დაწყება</button>
+ <button type="button" class="settings-pill" data-action="study-settings-sync-now">სინქრონიზაცია ახლავე</button>
  <button type="button" class="settings-pill" data-action="study-settings-diagnostics-copy">ანგარიშის კოპირება</button></div>
  <p class="lm-diag-status" role="status" aria-live="polite">ტესტი ჯერ არ ჩატარებულა.</p><div class="lm-diag-results"></div>
  <textarea class="lm-diag-report" readonly hidden aria-label="დიაგნოსტიკის ანგარიში"></textarea>
- <p class="study-note">Android-ის მიკროფონის ნებართვასა და ორ მოწყობილობაზე რეალურ თანხვედრას ეს ავტომატური ტესტი სრულად ვერ ადასტურებს.</p>`,'settings-section')}
+ <p class="study-note">მეორე მოწყობილობაზე იმავე ანგარიშით შედი. პირველ მოწყობილობაზე მონიშნე სიტყვა, გაუშვი „სინქრონიზაცია ახლავე“ და მეორეზე გახსენი ლექსიკა თავიდან. Android-ის მიკროფონის ნებართვასა და ორი ფიზიკური მოწყობილობის სრულ სცენარს ეს დიაგნოსტიკა ავტომატურად ვერ ადასტურებს.</p>`,'settings-section')}
  ${card(`<h3>🔄 რჩეულების სინქრონიზაციის კონფლიქტები</h3>
  <p class="study-note">თუ მეორე მოწყობილობამ იგივე სიტყვა შეცვალა, ოფლაინ ცვლილება ჩუმად აღარ გადაფარავს მას. თვითონ აირჩიე, რომელი ვერსია შენარჩუნდეს.</p>
  <button type="button" class="settings-pill" data-action="study-settings-conflicts-refresh">კონფლიქტების შემოწმება</button>
@@ -50,6 +51,22 @@ async function copyDiagnostics(pane){
  try{if(!navigator.clipboard?.writeText)throw Error('Clipboard unavailable');await navigator.clipboard.writeText(txt);
  if(status)status.textContent='ანგარიში დაკოპირებულია — შეგიძლია ჩატში ჩასვა';}
  catch{if(output){output.hidden=false;output.value=txt;output.select()}if(status)status.textContent='ანგარიში ქვემოთ გამოჩნდა — მონიშნე და დააკოპირე';}
+}
+async function syncNow(pane){
+ const status=pane.querySelector('.lm-diag-status');
+ const button=pane.querySelector('[data-action="study-settings-sync-now"]');
+ if(button?.disabled)return;
+ if(button)button.disabled=true;
+ if(status)status.textContent='გასაგზავნი ცვლილებები მოწმდება…';
+ try{
+  if(navigator.onLine===false)throw Error('ამჟამად ინტერნეტი არ არის — ცვლილებები ადგილობრივად ინახება.');
+  const before=(await pendingOperations()).length;
+  const completed=await flushOutbox();
+  const after=(await pendingOperations()).length;
+  const issues=(await favoriteConflicts()).length;
+  if(status)status.textContent=`გაიგზავნა ${completed} ცვლილება (მანამდე ${before}); დარჩა ${after} რიგში, ${issues} კონფლიქტი.${after||issues?' ბრაუზერის მონაცემები არ წაშალო.':' ✓'}`;
+ }catch(error){if(status)status.textContent='სინქრონიზაცია ვერ დასრულდა: '+String(error?.message||error)}
+ finally{if(button)button.disabled=false}
 }
 async function refreshConflicts(pane){
  const list=pane.querySelector('.lm-conflict-list'),status=pane.querySelector('.lm-conflict-status');
@@ -84,6 +101,7 @@ export function settingsAction(action,d,root){const pane=root.querySelector('.st
  if(action==='study-settings-conflicts-refresh'){refreshConflicts(pane);return true;}
  if(action==='study-settings-conflicts-use-server'||action==='study-settings-conflicts-use-local'){applyConflictDecision(action,d.seq,pane);return true;}
  if(action==='study-settings-diagnostics'){performDiagnostics(pane);return true;}
+ if(action==='study-settings-sync-now'){syncNow(pane);return true;}
  if(action==='study-settings-diagnostics-copy'){copyDiagnostics(pane);return true;}
  if(action==='study-settings-toggle'){const field=d.setting;if(!Object.hasOwn(defaults,field)||typeof defaults[field]!=='boolean'||field==='confirm')return true;s[field]=!s[field];}
  else if(action==='study-settings-theme'){s.theme=s.theme==='warm'?'white':'warm';}

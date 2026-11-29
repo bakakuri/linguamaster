@@ -1,3 +1,13 @@
+## V16.0 — German curriculum
+
+See CHANGELOG_V16_0.md.
+
+
+## V15.5 — Android/Supabase sync diagnostics and independent grammar QA
+See `CHANGELOG_V15_5.md` for the full breakdown.
+
+> **V15.4:** [CHANGELOG_V15_4.md](CHANGELOG_V15_4.md)
+
 ## V14.7 — A1 grammar and dialogue enrichment
 
 See `CHANGELOG_V14_7.md` and `README_V14_7.md`.

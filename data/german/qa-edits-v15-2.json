@@ -1,0 +1,391 @@
+{
+  "version": "15.2",
+  "total": 24,
+  "method": "manual targeted context examples; native-speaker approval pending",
+  "edits": [
+    {
+      "id": "de-b2-0008",
+      "level": "B2",
+      "term": "der Abstandhalter",
+      "before": {
+        "example": "Der Abstandhalter wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მანძილის დამჭერი.",
+        "examplePhonetic": "დერ აპშტანტჰალტე ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Zwischen den beiden Glasscheiben sorgt ein Abstandhalter für einen gleichmäßigen Abstand.",
+        "exampleKa": "ორი მინის ფირფიტის შორის მანძილის დამჭერი თანაბარ დაშორებას უზრუნველყოფს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0009",
+      "level": "B2",
+      "term": "der Akteur",
+      "before": {
+        "example": "Der Akteur wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მოქმედი პირი.",
+        "examplePhonetic": "დერ აკტორ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Mehrere politische Akteure beteiligten sich an den Verhandlungen.",
+        "exampleKa": "მოლაპარაკებებში რამდენიმე პოლიტიკური მოქმედი პირი მონაწილეობდა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0010",
+      "level": "B2",
+      "term": "der Anblick",
+      "before": {
+        "example": "Der Anblick wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: სანახაობა.",
+        "examplePhonetic": "დერ ანბლიკ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Anblick der verschneiten Berge beeindruckte die Reisenden.",
+        "exampleKa": "თოვლიანი მთების ხედმა მოგზაურებზე დიდი შთაბეჭდილება მოახდინა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0011",
+      "level": "B2",
+      "term": "der Anhaltspunkt",
+      "before": {
+        "example": "Der Anhaltspunkt wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ორიენტირი.",
+        "examplePhonetic": "დერ ანჰალტსპუნგკტ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Ermittler fanden einen ersten Anhaltspunkt für die Ursache des Brandes.",
+        "exampleKa": "გამომძიებლებმა ხანძრის მიზეზის შესახებ პირველი მინიშნება იპოვეს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0012",
+      "level": "B2",
+      "term": "der Anlauf",
+      "before": {
+        "example": "Der Anlauf wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: მცდელობა.",
+        "examplePhonetic": "დერ ანლაუფ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Nach zwei gescheiterten Versuchen gelang ihr der dritte Anlauf.",
+        "exampleKa": "ორი წარუმატებელი მცდელობის შემდეგ მესამე ცდა წარმატებული აღმოჩნდა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0014",
+      "level": "B2",
+      "term": "der Anschein",
+      "before": {
+        "example": "Der Anschein wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: შთაბეჭდილება.",
+        "examplePhonetic": "დერ ანშაინ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der Anschein von Sicherheit kann bei solchen Anlagen täuschen.",
+        "exampleKa": "ასეთ მოწყობილობებში უსაფრთხოების მოჩვენებითი შთაბეჭდილება შესაძლოა შეცდომაში შეგვიყვანოს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0016",
+      "level": "B2",
+      "term": "der Anstoß",
+      "before": {
+        "example": "Der Anstoß wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: ბიძგი.",
+        "examplePhonetic": "დერ ანშტოს ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Seine Rede gab den Anstoß zu einer öffentlichen Diskussion.",
+        "exampleKa": "მისმა გამოსვლამ საჯარო დისკუსიას ბიძგი მისცა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0018",
+      "level": "B2",
+      "term": "der Aufschlag",
+      "before": {
+        "example": "Der Aufschlag wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: დანამატი.",
+        "examplePhonetic": "დერ აუფშლაკ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Für die Lieferung am Wochenende wird ein Aufschlag berechnet.",
+        "exampleKa": "შაბათ-კვირას მიწოდებისთვის დამატებითი გადასახადი ირიცხება.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0019",
+      "level": "B2",
+      "term": "der Aufschub",
+      "before": {
+        "example": "Der Aufschub wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გადადება.",
+        "examplePhonetic": "დერ აუფშუპ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Wegen des Sturms beantragten die Bauarbeiter einen Aufschub.",
+        "exampleKa": "ქარიშხლის გამო მშენებლობის მუშებმა გადავადება მოითხოვეს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0020",
+      "level": "B2",
+      "term": "der Aufschwung",
+      "before": {
+        "example": "Der Aufschwung wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: აღმავლობა.",
+        "examplePhonetic": "დერ აუფშვუნგ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Die Region erlebte nach der Krise einen wirtschaftlichen Aufschwung.",
+        "exampleKa": "კრიზისის შემდეგ რეგიონმა ეკონომიკური აღმავლობა განიცადა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0022",
+      "level": "B2",
+      "term": "der Ausfall",
+      "before": {
+        "example": "Der Ausfall wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გაუმართაობა.",
+        "examplePhonetic": "დერ აუსფალ ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Der plötzliche Ausfall des Servers unterbrach den Unterricht.",
+        "exampleKa": "სერვერის მოულოდნელმა გათიშვამ გაკვეთილი შეწყვიტა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-b2-0025",
+      "level": "B2",
+      "term": "der Ausstoß",
+      "before": {
+        "example": "Der Ausstoß wurde im Bericht erwähnt.",
+        "exampleKa": "ანგარიშში ნახსენები იყო: გამონაბოლქვი.",
+        "examplePhonetic": "დერ აუსშტოს ვუადე იმ ბერიხტ ერვენტ"
+      },
+      "after": {
+        "example": "Neue Grenzwerte sollen den Ausstoß von Schadstoffen senken.",
+        "exampleKa": "ახალმა ზღვრულმა ნორმებმა მავნე ნივთიერებების გამოყოფა უნდა შეამციროს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0011",
+      "level": "C2",
+      "term": "die Approximation",
+      "before": {
+        "example": "Der Bericht behandelt die Approximation.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მიახლოებითი გამოთვლა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Approximation liefert eine brauchbare Näherung, ersetzt aber keine exakte Berechnung.",
+        "exampleKa": "მიახლოებითი გამოთვლა გამოსადეგ შეფასებას გვაძლევს, თუმცა ზუსტ გამოთვლას ვერ ანაცვლებს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0016",
+      "level": "C2",
+      "term": "der Bezugsrahmen",
+      "before": {
+        "example": "Der Bericht behandelt den Bezugsrahmen.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: საცნობარო ჩარჩო.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Ohne einen gemeinsamen Bezugsrahmen lassen sich die Ergebnisse kaum vergleichen.",
+        "exampleKa": "საერთო საცნობარო ჩარჩოს გარეშე შედეგების შედარება თითქმის შეუძლებელია.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0023",
+      "level": "C2",
+      "term": "die Dialektik",
+      "before": {
+        "example": "Der Bericht behandelt die Dialektik.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: დიალექტიკა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Dialektik zwischen Freiheit und Sicherheit prägt die Debatte.",
+        "exampleKa": "თავისუფლებასა და უსაფრთხოებას შორის დიალექტიკური ურთიერთობა დებატებს განსაზღვრავს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0024",
+      "level": "C2",
+      "term": "das Dogma",
+      "before": {
+        "example": "Der Bericht behandelt das Dogma.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: დოგმა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Ein Dogma sollte auch dann hinterfragt werden, wenn es lange akzeptiert wurde.",
+        "exampleKa": "დოგმა უნდა დავაყენოთ კითხვის ნიშნის ქვეშ მაშინაც, თუ ის დიდი ხანია მიღებულია.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0025",
+      "level": "C2",
+      "term": "der Dogmatismus",
+      "before": {
+        "example": "Der Bericht behandelt den Dogmatismus.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: დოგმატიზმი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Dogmatismus verhinderte eine offene Diskussion über neue Forschungsergebnisse.",
+        "exampleKa": "დოგმატიზმმა ახალი კვლევის შედეგების შესახებ ღია მსჯელობას ხელი შეუშალა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0026",
+      "level": "C2",
+      "term": "die Empirie",
+      "before": {
+        "example": "Der Bericht behandelt die Empirie.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ემპირიული ცოდნა, გამოცდილებითი მონაცემები.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Empirie liefert Daten, die theoretische Annahmen stützen oder widerlegen können.",
+        "exampleKa": "ემპირიული კვლევა გვაწვდის მონაცემებს, რომლებმაც თეორიული ვარაუდები შეიძლება გაამყაროს ან უარყოს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0027",
+      "level": "C2",
+      "term": "die Evidenz",
+      "before": {
+        "example": "Der Bericht behandelt die Evidenz.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მტკიცებულებითი სიცხადე.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Evidenz für einen direkten Zusammenhang bleibt bislang begrenzt.",
+        "exampleKa": "პირდაპირი კავშირის დამადასტურებელი მტკიცებულებები ჯერჯერობით შეზღუდულია.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0028",
+      "level": "C2",
+      "term": "die Exegese",
+      "before": {
+        "example": "Der Bericht behandelt die Exegese.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ტექსტის განმარტებითი ანალიზი.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Exegese des historischen Textes berücksichtigt seinen kulturellen Kontext.",
+        "exampleKa": "ისტორიული ტექსტის ინტერპრეტაცია მის კულტურულ კონტექსტსაც ითვალისწინებს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0029",
+      "level": "C2",
+      "term": "die Extrapolation",
+      "before": {
+        "example": "Der Bericht behandelt die Extrapolation.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: ექსტრაპოლაცია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Eine Extrapolation der bisherigen Entwicklung ist mit erheblichen Unsicherheiten verbunden.",
+        "exampleKa": "არსებული ტენდენციის ექსტრაპოლაცია მნიშვნელოვან გაურკვევლობებთანაა დაკავშირებული.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0032",
+      "level": "C2",
+      "term": "der Fehlschluss",
+      "before": {
+        "example": "Der Bericht behandelt den Fehlschluss.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: მცდარი დასკვნა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Der Schluss von einer Korrelation auf eine Ursache ist ein häufiger Fehlschluss.",
+        "exampleKa": "კორელაციიდან მიზეზობრიობის დასკვნა გავრცელებული მცდარი მსჯელობაა.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0033",
+      "level": "C2",
+      "term": "die Gegenhypothese",
+      "before": {
+        "example": "Der Bericht behandelt die Gegenhypothese.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: საპირისპირო ჰიპოთეზა.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Die Forschenden überprüften die Gegenhypothese anhand neuer Daten.",
+        "exampleKa": "მკვლევრებმა საპირისპირო ჰიპოთეზა ახალი მონაცემებით გადაამოწმეს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    },
+    {
+      "id": "de-c2-0035",
+      "level": "C2",
+      "term": "das Gedankenkonstrukt",
+      "before": {
+        "example": "Der Bericht behandelt das Gedankenkonstrukt.",
+        "exampleKa": "ანგარიში განიხილავს ცნებას: აზრობრივი კონსტრუქცია.",
+        "examplePhonetic": ""
+      },
+      "after": {
+        "example": "Das Gedankenkonstrukt hilft bei der Erklärung, ist aber kein direkter Beleg.",
+        "exampleKa": "აზრობრივი კონსტრუქცია ახსნას ეხმარება, მაგრამ პირდაპირ მტკიცებულებას არ წარმოადგენს.",
+        "examplePhonetic": ""
+      },
+      "review_status": "editorial-draft-awaiting-native-speaker-review"
+    }
+  ]
+}

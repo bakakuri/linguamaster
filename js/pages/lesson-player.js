@@ -3,11 +3,24 @@ import {selectedLanguage,completedLesson,currentUser} from '../core/store.js';
 import {escapeHTML} from '../core/data.js';
 import {germanLesson,hasGermanLevel,germanVocabulary,germanLessonCount} from '../data/german-course.js';
 import {b1Grammar} from '../data/lesson-grammar-b1.js';
+import {advancedGrammar} from '../data/lesson-grammar-advanced.js';
+import {productionMarkup} from './lesson-production.js';
+import {advancedTopicMarkup} from './lesson-topic-v15-1.js';
 import {recordLearningAttempt} from '../core/learning-mistakes.js';
 import {a1Dialogue} from '../data/lesson-dialogues.js';
 import {a1Grammar} from '../data/lesson-grammar-a1.js';
 import {a2Grammar} from '../data/lesson-grammar-a2.js';
-const lessonGrammar=(level,num)=>a1Grammar(level,num)||a2Grammar(level,num)||b1Grammar(level,num);
+// The first block introduces new grammar; later lessons explicitly revisit it.
+// All 467 lessons retain their original vocabulary plan/IDs.
+const grammarSize={A1:20,A2:20,B1:25};
+export function lessonGrammar(level,num){
+ const number=Number(num);if(!Number.isInteger(number)||number<1)return null;
+ if(['B2','C1','C2'].includes(level))return advancedGrammar(level,number);
+ const size=grammarSize[level];if(!size)return null;
+ const cycle=((number-1)%size)+1;
+ const unit=a1Grammar(level,cycle)||a2Grammar(level,cycle)||b1Grammar(level,cycle);
+ return unit?{...unit,isRevision:number>size}:null;
+}
 import {demoLessonTitles} from '../data/lesson-catalog.js';
 import {internalBanner} from './internal-banner.js';
 const safe=x=>escapeHTML(String(x??''));
@@ -93,18 +106,18 @@ function grammarQuestionMarkup(state,q,i){
 function grammarQuizMarkup(level,num,unit){
  const state=session(level,num),r=grammarScore(state,unit);
  return `<div class="lm-lesson-grammar-practice">
- <div class="lm-quiz-heading"><h3>🧠 ${level==='B1'?'გრამატიკის პრაქტიკა — 4 ფორმატი':level==='A2'?'გრამატიკის პრაქტიკა — 3 ფორმატი':'გრამატიკის მინი-ტესტი'}</h3><span>${r.done}/${unit.questions.length}</span></div>
+ <div class="lm-quiz-heading"><h3>🧠 ${['B1','B2','C1','C2'].includes(level)?'გრამატიკის პრაქტიკა — 4 ფორმატი':level==='A2'?'გრამატიკის პრაქტიკა — 3 ფორმატი':'გრამატიკის მინი-ტესტი'}</h3><span>${r.done}/${unit.questions.length}</span></div>
  ${unit.questions.map((q,i)=>grammarQuestionMarkup(state,q,i)).join('')}
  ${r.done===unit.questions.length?`<div role="status" class="lm-lesson-feedback ${r.pass?'is-success':'is-retry'}">
  ${r.pass?'✅ გრამატიკის ტესტი ჩაბარებულია':`შედეგი ${r.correct}/${unit.questions.length}. გადახედე წესსა და ახსნებს.`}
  ${!r.pass?'<button type="button" data-action="lesson-grammar-retry">🔁 თავიდან სცადე</button>':''}
- </div>`:`<p class="lm-lesson-hint">${level==='B1'?'შეასრულე ოთხივე: არჩევა, ჩაწერა, სიტყვების დალაგება და წინადადების გარდაქმნა. საჭიროა 4/4.':level==='A2'?'შეავსე სამივე დავალება: არჩევა, ჩაწერა და დალაგება. დასასრულებლად საჭიროა 3/3.':'ორივე პასუხი სწორად შეავსე, რომ გაკვეთილის დასრულება შეძლო.'}</p>`}
+ </div>`:`<p class="lm-lesson-hint">${['B1','B2','C1','C2'].includes(level)?'შეასრულე ოთხივე: არჩევა, ჩაწერა, სიტყვების დალაგება და წინადადების წარმოება. საჭიროა 4/4.':level==='A2'?'შეავსე სამივე დავალება: არჩევა, ჩაწერა და დალაგება. დასასრულებლად საჭიროა 3/3.':'ორივე პასუხი სწორად შეავსე, რომ გაკვეთილის დასრულება შეძლო.'}</p>`}
  </div>`;
 }
 function grammarMarkup(level,num){
  const unit=lessonGrammar(level,num);if(!unit)return '';
- return `<section class="lm-lesson-block lm-grammar-unit ${level==='A2'||level==='B1'?'lm-grammar-a2':''}" aria-label="გრამატიკის ნაწილი">
- <div class="lm-grammar-heading"><img src="assets/study/book-aa.png" alt=""><div><small>${level} · გრამატიკის თემა ${num} / ${germanLessonCount(level)} გაკვეთილი</small><h2>${safe(unit.title)}</h2></div></div>
+ return `<section class="lm-lesson-block lm-grammar-unit ${level!=='A1'?'lm-grammar-a2':''}" aria-label="გრამატიკის ნაწილი">
+ <div class="lm-grammar-heading"><img src="assets/study/book-aa.png" alt=""><div><small>${level} · ${unit.isRevision?'გრამატიკის განმტკიცება':'ახალი გრამატიკული თემა'} · გაკვეთილი ${num}/${germanLessonCount(level)}</small><h2>${safe(unit.title)}</h2></div></div>
  <p>${safe(unit.intro)}</p><div class="lm-grammar-rule"><strong>📌 წესი</strong><span lang="de">${safe(unit.rule)}</span></div>
  <div class="lm-grammar-examples" aria-label="გრამატიკის მაგალითები">
  ${unit.examples.map(([de,ka])=>`<div class="lm-grammar-example"><div><strong lang="de">${safe(de)}</strong><small>${safe(ka)}</small></div>
@@ -169,11 +182,19 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  const data=sourceLesson(level,lessonNumber);
  if(!data?.words.length)return `<div class="internal-page lm-lesson-page">${head}<section class="lm-lesson-block"><p>გაკვეთილის მასალა ვერ მოიძებნა.</p></section></div>`;
  const quiz=quizData(data.words);
+ const goal=data.plan.curriculum;
  return `<div class="internal-page lm-lesson-page">${head}
  <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>${safe(title)}</h1><p>${level} · გაკვეთილი ${lessonNumber}/${germanLessonCount(level)} · ${data.words.length} ახალი სიტყვა</p></div></div>
+ ${goal?`<section class="lm-lesson-block lm-v16-objectives" aria-label="გაკვეთილის სასწავლო მიზნები">
+ <h2>🎯 ამ გაკვეთილის მიზანი</h2><p>${safe(goal.measurableObjective)}</p>
+ <p class="lm-v16-practice"><strong>დამატებითი პრაქტიკა:</strong> ${safe(goal.practiceSuggestion)}</p>
+ <small>ძირითადი შეფასება სრულდება არსებული ლექსიკისა და გრამატიკის ტესტებით. დამატებითი პრაქტიკის შესრულება ავტომატურად არ ფასდება.</small>
+ </section>`:''}
  <section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words">${wordList(data.words)}</div></section>
  ${grammarMarkup(level,lessonNumber)}
  ${dialogueMarkup(level,lessonNumber)}
+ ${advancedTopicMarkup(level,lessonNumber)}
+ ${productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))}
  <section class="lm-lesson-block lm-lesson-quiz" id="lesson-knowledge-check">${quizMarkup(level,lessonNumber,quiz)}</section>
  <button type="button" class="lm-lesson-back" data-section="lessons">← გაკვეთილების ჩამონათვალი</button>
  <p class="lm-lesson-disclaimer">გრამატიკის მაგალითები სარედაქციო სასწავლო მასალაა და ლექსიკის წყაროს პირდაპირი ნაწყვეტი არ არის. სიტყვების მონაცემები მოწოდებული A1–C2 JSON კრებულიდანაა. CEFR კლასიფიკაცია და ფონეტიკა ოფიციალურად არ არის დამოწმებული. გაკვეთილი სრულდება მხოლოდ ტესტის ჩაბარების შემდეგ.</p></div>`;

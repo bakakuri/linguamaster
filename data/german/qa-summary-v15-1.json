@@ -1,0 +1,13 @@
+{
+  "version": "15.1",
+  "total": 6938,
+  "uniqueIds": 6938,
+  "editedExamples": 18,
+  "flaggedEntries": 3300,
+  "flagCounts": {
+    "foreign_ka_phonetic": 66,
+    "generic_example": 1672,
+    "missing_example_phonetic": 1905
+  },
+  "note": "Automated QA flags indicate review candidates, not confirmed errors. 18 examples selectively revised."
+}

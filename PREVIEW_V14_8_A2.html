@@ -1,0 +1,255 @@
+<!doctype html><html lang="ka"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffcc27">
+  <meta name="description" content="LinguaOS — უცხო ენების სწავლა ინტერაქტიულად და სახალისოდ">
+  <title>LinguaOS — ისწავლე უცხო ენები</title>
+  <link rel="icon" type="image/png" href="assets/brand-mark.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/v3-enhancements.css">
+  <link rel="stylesheet" href="css/v4-navigation.css">
+  <link rel="stylesheet" href="css/v5-hero-sticky.css">
+  <link rel="stylesheet" href="css/v6-header.css">
+  <link rel="stylesheet" href="css/v6-lessons.css">
+  <link rel="stylesheet" href="css/v6-lessons-mobile.css">
+  <link rel="stylesheet" href="css/v6-2-banner.css">
+  <link rel="stylesheet" href="css/v6-3-lessons.css">
+  <link rel="stylesheet" href="css/v7-vocabulary.css">
+  <link rel="stylesheet" href="css/v8-enhancements.css">
+  <link rel="stylesheet" href="css/v9-flip-categories.css">
+  <link rel="stylesheet" href="css/v10-vocabulary-visual.css">
+  <link rel="stylesheet" href="css/v10-exercises-cards.css">
+  <link rel="stylesheet" href="css/v11-achievements.css">
+  <link rel="stylesheet" href="css/v11-vocabulary-card.css">
+  <link rel="stylesheet" href="css/v12-progress.css">
+  <link rel="stylesheet" href="css/v13-study-base.css">
+  <link rel="stylesheet" href="css/v13-audio-pages.css">
+  <link rel="stylesheet" href="css/v13-quiz-grammar.css">
+  <link rel="stylesheet" href="css/v13-settings.css">
+  <link rel="stylesheet" href="css/v14-2-learning.css">
+  <link rel="stylesheet" href="css/v14-3-offline.css">
+  <link rel="stylesheet" href="css/v14-5-diagnostics.css">
+  <script type="module" src="js/app.js"></script>
+  <link rel="stylesheet" href="css/v14-6-conflicts.css">
+ <link rel="stylesheet" href="css/v14-6-lesson-dialogues.css">
+  <link rel="stylesheet" href="css/v14-7-grammar-curriculum.css">
+  <link rel="stylesheet" href="css/v14-8-a2-assessment.css">
+</head><body><div id="app"><main class="screen dashboard-screen"><div class="dashboard-frame"><header class="dash-header">
+ <button class="icon-round" data-action="menu" aria-label="მენიუს ჩვენება ან დამალვა" aria-expanded="true"><span class="hamburger"><i></i><i></i><i></i></span></button>
+ <a class="logo-lockup brand-link" href="#dashboard/home" aria-label="LinguaOS — მთავარ გვერდზე გადასვლა"><img src="assets/brand-mark.png" alt="ლოგო" class="" loading="lazy"><span class="brand-text">Lingua<span>OS</span></span></a><div class="dash-head-tools"><div class="language-switcher"><button class="language-trigger" type="button" data-action="language-menu" aria-label="სასწავლო ენის არჩევა — გერმანული" aria-expanded="false" aria-haspopup="true"><img src="assets/de.png" alt="არჩეული ენის დროშა" class="" loading="lazy"><span class="language-caret" aria-hidden="true">⌄</span></button><div class="language-popover" id="language-popover" role="menu" aria-label="აირჩიე სასწავლო ენა" hidden><span class="language-popover-label">სასწავლო ენა</span><button class="language-choice is-selected" type="button" role="menuitemradio" aria-checked="true" data-lang="de"><img src="assets/de.png" alt="" class="" loading="lazy"><span>გერმანული</span><span class="choice-check" aria-hidden="true">✓</span></button><button class="language-choice " type="button" role="menuitemradio" aria-checked="false" data-lang="en"><img src="assets/en.png" alt="" class="" loading="lazy"><span>ინგლისური</span><span class="choice-check" aria-hidden="true"></span></button><button class="language-choice " type="button" role="menuitemradio" aria-checked="false" data-lang="es"><img src="assets/es.png" alt="" class="" loading="lazy"><span>ესპანური</span><span class="choice-check" aria-hidden="true"></span></button><button class="language-choice " type="button" role="menuitemradio" aria-checked="false" data-lang="fr"><img src="assets/fr.png" alt="" class="" loading="lazy"><span>ფრანგული</span><span class="choice-check" aria-hidden="true"></span></button><button class="language-choice " type="button" role="menuitemradio" aria-checked="false" data-lang="it"><img src="assets/it.png" alt="" class="" loading="lazy"><span>იტალიური</span><span class="choice-check" aria-hidden="true"></span></button></div></div><button class="icon-round" data-action="notifications" aria-label="შეტყობინებები"><span class="bell-symbol"><img src="assets/bell.png" alt="" class="" loading="lazy"><i class="bell-dot"></i></span></button><button class="avatar" data-section="settings" aria-label="პროფილი და პარამეტრები"></button></div>
+ </header><div class="dash-grid "><nav class="sidebar" aria-label="ძირითადი მენიუ"><button style="--stagger:0" class="nav-item " aria-current="false" data-section="home" title="მთავარი"><img src="assets/home.png" alt="" class="" loading="lazy"><span>მთავარი</span></button><button style="--stagger:1" class="nav-item " aria-current="false" data-section="lessons" title="გაკვეთილები"><img src="assets/graduation-tight.png" alt="" class="" loading="lazy"><span>გაკვეთილები</span></button><button style="--stagger:2" class="nav-item " aria-current="false" data-section="words" title="ლექსიკა"><img src="assets/words.png" alt="" class="" loading="lazy"><span>ლექსიკა</span></button><button style="--stagger:3" class="nav-item " aria-current="false" data-section="games" title="ვარჯიშები"><img src="assets/games.png" alt="" class="" loading="lazy"><span>ვარჯიშები</span></button><button style="--stagger:4" class="nav-item " aria-current="false" data-section="trophy" title="მიღწევები"><img src="assets/trophy.png" alt="" class="" loading="lazy"><span>მიღწევები</span></button><button style="--stagger:5" class="nav-item " aria-current="false" data-section="progress" title="პროგრესი"><img src="assets/progress.png" alt="" class="" loading="lazy"><span>პროგრესი</span></button><button style="--stagger:6" class="nav-item " aria-current="false" data-section="listen" title="მოსმენა"><img src="assets/listen.png" alt="" class="" loading="lazy"><span>მოსმენა</span></button><button style="--stagger:7" class="nav-item " aria-current="false" data-section="speak" title="საუბარი"><img src="assets/speak.png" alt="" class="" loading="lazy"><span>საუბარი</span></button><button style="--stagger:8" class="nav-item " aria-current="false" data-section="grammar" title="გრამატიკა"><img src="assets/grammar.png" alt="" class="" loading="lazy"><span>გრამატიკა</span></button><button style="--stagger:9" class="nav-item " aria-current="false" data-section="quiz" title="ქვიზი"><img src="assets/quiz.png" alt="" class="" loading="lazy"><span>ქვიზი</span></button><button style="--stagger:10" class="nav-item " aria-current="false" data-section="settings" title="პარამეტრები"><img src="assets/settings.png" alt="" class="" loading="lazy"><span>პარამეტრები</span></button></nav>
+ <div class="dashboard-content" id="dashboard-content"><div class="internal-page lm-lesson-page"><section class="lesson-banner internal-banner" aria-label="გაკვეთილი 1 — ბანერი">
+    <img src="assets/lesson-city-full-de.jpg" alt="გერმანული ენის ქალაქი" class="lesson-banner-city" loading="lazy">
+    <img src="assets/lesson-banner-flag-de.png" alt="გერმანული ენის დროშა" class="lesson-banner-corner-flag" loading="lazy">
+    <div class="lesson-banner-glass" aria-hidden="true"></div>
+    <div class="lesson-banner-copy"><img src="assets/lessons.png" alt="" class="lesson-heading-book" loading="lazy">
+      <div><h1>გაკვეთილი 1</h1><p>გააგრძელე სწავლა და შეამოწმე ცოდნა</p></div>
+    </div>
+    <img src="assets/lessons-mascot.png" alt="მოსწავლე წიგნით" class="lesson-banner-girl" loading="lazy">
+ </section>
+ <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>არსებითი სახელები: საზოგადოება და ადამიანები</h1><p>A2 · გაკვეთილი 1/20 · 15 ახალი სიტყვა</p></div></div>
+ <section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words"><details class="lm-lesson-word" open>
+ <summary><span class="lm-lesson-index">01</span><strong>das Bargeld</strong><small>ნაღდი ფული</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /bˈaɾɡɛlt/ <span>· ბარგელტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Bargeld“?</p><p>რას ნიშნავს სიტყვა „Bargeld“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ბარგელტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია ან არ არის რელევანტური.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Bargeld" aria-label="das Bargeld სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Bargeld“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">02</span><strong>das Bruttogehalt</strong><small>ხელფასი გადასახადებამდე</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /bɾˈʊtoːɡˌeːalt/ <span>· ბრუტოგეალტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Bruttogehalt“?</p><p>რას ნიშნავს სიტყვა „Bruttogehalt“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ბრუტოგეალტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Bruttogehälter.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Bruttogehalt" aria-label="das Bruttogehalt სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Bruttogehalt“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">03</span><strong>das Einschreiben</strong><small>რეგისტრირებული წერილი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /ˈaɪnʃrˌaɪbən/ <span>· აინშრაიბენ</span></p>
+ <p lang="de">Was bedeutet das Wort „Einschreiben“?</p><p>რას ნიშნავს სიტყვა „Einschreiben“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ აინშრაიბენ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Einschreiben.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Einschreiben" aria-label="das Einschreiben სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Einschreiben“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">04</span><strong>das Fahrzeug</strong><small>სატრანსპორტო საშუალება</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˈɑːɾtsɔøk/ <span>· ფარცოიკ</span></p>
+ <p lang="de">Was bedeutet das Wort „Fahrzeug“?</p><p>რას ნიშნავს სიტყვა „Fahrzeug“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფარცოიკ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Fahrzeuge.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Fahrzeug" aria-label="das Fahrzeug სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Fahrzeug“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">05</span><strong>das Fensterbrett</strong><small>ფანჯრის რაფა</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˌɛnstɜbɾˈɛt/ <span>· ფენსტებრეტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Fensterbrett“?</p><p>რას ნიშნავს სიტყვა „Fensterbrett“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფენსტებრეტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Fensterbretter.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Fensterbrett" aria-label="das Fensterbrett სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Fensterbrett“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">06</span><strong>das Fernweh</strong><small>მოგზაურობის სურვილი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˈɛɾnveː/ <span>· ფერნვე</span></p>
+ <p lang="de">Was bedeutet das Wort „Fernweh“?</p><p>რას ნიშნავს სიტყვა „Fernweh“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფერნვე</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია ან არ არის რელევანტური.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Fernweh" aria-label="das Fernweh სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Fernweh“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">07</span><strong>das Fieberthermometer</strong><small>თერმომეტრი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˌiːbɜtɜmoːmˈeːtɜ/ <span>· ფიბეტემომეტე</span></p>
+ <p lang="de">Was bedeutet das Wort „Fieberthermometer“?</p><p>რას ნიშნავს სიტყვა „Fieberthermometer“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფიბეტემომეტე</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Fieberthermometer.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Fieberthermometer" aria-label="das Fieberthermometer სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Fieberthermometer“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">08</span><strong>das Flugticket</strong><small>ავიაბილეთი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /flˈuːɡtɪkət/ <span>· ფლუგტიკეტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Flugticket“?</p><p>რას ნიშნავს სიტყვა „Flugticket“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფლუგტიკეტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Flugtickets.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Flugticket" aria-label="das Flugticket სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Flugticket“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">09</span><strong>das Forschungsprojekt</strong><small>კვლევითი პროექტი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˈɔɾʃʊŋʃpɾˌoːjɛkt/ <span>· ფორშუნგშპროიეკტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Forschungsprojekt“?</p><p>რას ნიშნავს სიტყვა „Forschungsprojekt“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფორშუნგშპროიეკტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Forschungsprojekte.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Forschungsprojekt" aria-label="das Forschungsprojekt სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Forschungsprojekt“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">10</span><strong>das Freizeitangebot</strong><small>თავისუფალი დროის აქტივობის შეთავაზება</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /frˈaɪtsaɪtˌaŋeːbˌoːt/ <span>· ფრაიცაიტანგებოტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Freizeitangebot“?</p><p>რას ნიშნავს სიტყვა „Freizeitangebot“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფრაიცაიტანგებოტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Freizeitangebote.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Freizeitangebot" aria-label="das Freizeitangebot სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Freizeitangebot“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">11</span><strong>das Frühstücksbuffet</strong><small>საუზმის ბუფეტი</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /frˈyːʃtʏksbˌʊfət/ <span>· ფრიუშტიუქსბუფეტ</span></p>
+ <p lang="de">Was bedeutet das Wort „Frühstücksbuffet“?</p><p>რას ნიშნავს სიტყვა „Frühstücksbuffet“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფრიუშტიუქსბუფეტ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Frühstücksbuffets.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Frühstücksbuffet" aria-label="das Frühstücksbuffet სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Frühstücksbuffet“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">12</span><strong>das Fundsachenbüro</strong><small>დაკარგული ნივთების ბიურო</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /fˈʊndzaxˌɛnbyːrˌoː/ <span>· ფუნდზახენბიურო</span></p>
+ <p lang="de">Was bedeutet das Wort „Fundsachenbüro“?</p><p>რას ნიშნავს სიტყვა „Fundsachenbüro“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ ფუნდზახენბიურო</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Fundsachenbüros.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Fundsachenbüro" aria-label="das Fundsachenbüro სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Fundsachenbüro“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">13</span><strong>das Gedächtnis</strong><small>მეხსიერება</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /ɡədˈɛçtnɪs/ <span>· გედეხტნის</span></p>
+ <p lang="de">Was bedeutet das Wort „Gedächtnis“?</p><p>რას ნიშნავს სიტყვა „Gedächtnis“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ გედეხტნის</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა ამ ჩანაწერში დაუდასტურებელია ან არ არის რელევანტური.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Gedächtnis" aria-label="das Gedächtnis სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Gedächtnis“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">14</span><strong>das Gefrierfach</strong><small>საყინულე განყოფილება</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /ɡəfrˈiːɾfax/ <span>· გეფრირფახ</span></p>
+ <p lang="de">Was bedeutet das Wort „Gefrierfach“?</p><p>რას ნიშნავს სიტყვა „Gefrierfach“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ გეფრირფახ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Gefrierfächer.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Gefrierfach" aria-label="das Gefrierfach სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Gefrierfach“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details><details class="lm-lesson-word" >
+ <summary><span class="lm-lesson-index">15</span><strong>das Gegenteil</strong><small>საპირისპირო</small></summary>
+ <div class="lm-word-inner"><p><b>IPA:</b> /ɡeːɡəntˈaɪl/ <span>· გეგენტაილ</span></p>
+ <p lang="de">Was bedeutet das Wort „Gegenteil“?</p><p>რას ნიშნავს სიტყვა „Gegenteil“?</p>
+ <small>წინადადების ქართული ფონეტიკური მიახლოება: ვას ბედოიტეტ დას ვორტ გეგენტაილ</small>
+ <small>📘 გერმანულში არსებითი სახელი დიდი ასოთი იწერება. განსაზღვრული არტიკლი: das. მრავლობითი ფორმა: die Gegenteile.</small>
+ 
+ 
+ 
+ <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="das Gegenteil" aria-label="das Gegenteil სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-term="Was bedeutet das Wort „Gegenteil“?" aria-label="მაგალითის მოსმენა">▶ წინადადება</button></div></div></details></div></section>
+ <section class="lm-lesson-block lm-grammar-unit lm-grammar-a2" aria-label="გრამატიკის ნაწილი">
+ <div class="lm-grammar-heading"><img src="assets/study/book-aa.png" alt=""><div><small>A2 · გრამატიკის გაკვეთილი 1/20</small><h2>დატივი: ვის? რასთან?</h2></div></div>
+ <p>დატივით ხშირად აღინიშნება ადამიანი, რომელსაც რაღაცას ვაძლევთ ან ვეხმარებით. mit, bei, nach, von, zu ყოველთვის დატივს მოითხოვს.</p><div class="lm-grammar-rule"><strong>📌 წესი</strong><span lang="de">der → dem · die → der · das → dem · die (მრავლ.) → den</span></div>
+ <div class="lm-grammar-examples" aria-label="გრამატიკის მაგალითები">
+ <div class="lm-grammar-example"><div><strong lang="de">Ich helfe dem Nachbarn.</strong><small>მეზობელს ვეხმარები.</small></div>
+ <button type="button" data-action="lesson-speak" data-term="Ich helfe dem Nachbarn." aria-label="მაგალითის მოსმენა">🔊</button></div><div class="lm-grammar-example"><div><strong lang="de">Ich fahre mit der Bahn.</strong><small>მატარებლით მივდივარ.</small></div>
+ <button type="button" data-action="lesson-speak" data-term="Ich fahre mit der Bahn." aria-label="მაგალითის მოსმენა">🔊</button></div><div class="lm-grammar-example"><div><strong lang="de">Wir sprechen mit den Kindern.</strong><small>ბავშვებს ვესაუბრებით.</small></div>
+ <button type="button" data-action="lesson-speak" data-term="Wir sprechen mit den Kindern." aria-label="მაგალითის მოსმენა">🔊</button></div>
+ </div>
+ <div class="lm-lesson-grammar-practice">
+ <div class="lm-quiz-heading"><h3>🧠 გრამატიკის პრაქტიკა — 3 ფორმატი</h3><span>0/3</span></div>
+ <fieldset class="lm-lesson-question lm-grammar-question "><legend>1. Ich helfe ___ Mann.</legend><button type="button" class="lm-lesson-choice   "
+  data-action="lesson-grammar-answer" data-question="0" data-choice="0" >A. den</button><button type="button" class="lm-lesson-choice   "
+  data-action="lesson-grammar-answer" data-question="0" data-choice="1" >B. dem</button><button type="button" class="lm-lesson-choice   "
+  data-action="lesson-grammar-answer" data-question="0" data-choice="2" >C. der</button></fieldset><fieldset class="lm-lesson-question lm-grammar-question lm-a2-fill-question"><legend>2. Ich spreche mit ___ Frau.</legend><div class="lm-a2-fill"><label for="a2-blank-1">შეავსე გამოტოვებული ადგილი გერმანულად</label>
+  <input id="a2-blank-1" class="lm-a2-input" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false"
+  maxlength="90" placeholder="ჩაწერე პასუხი…" value="" >
+  <button type="button" class="lm-a2-verify" data-action="lesson-grammar-check" data-question="1">შეამოწმე ✓</button></div></fieldset><fieldset class="lm-lesson-question lm-grammar-question lm-a2-order-question"><legend>3. დაალაგე სიტყვები სწორ წინადადებად:</legend><div class="lm-a2-order"><p class="lm-a2-instruction">დააჭირე სიტყვებს სწორი თანმიმდევრობით</p>
+  <div class="lm-a2-order-answer" aria-live="polite">აქ გამოჩნდება შენ მიერ დალაგებული წინადადება</div>
+  <div class="lm-a2-order-choices"><button type="button" data-action="lesson-grammar-token" data-question="2" data-token="3" >Nachbarn.</button><button type="button" data-action="lesson-grammar-token" data-question="2" data-token="2" >dem</button><button type="button" data-action="lesson-grammar-token" data-question="2" data-token="1" >helfe</button><button type="button" data-action="lesson-grammar-token" data-question="2" data-token="0" >Ich</button></div>
+  <div class="lm-a2-order-actions"><button type="button" data-action="lesson-grammar-undo" data-question="2" disabled>↶ გაუქმება</button>
+  <button type="button" class="lm-a2-verify" data-action="lesson-grammar-check" data-question="2" disabled>შეამოწმე ✓</button></div></div></fieldset>
+ <p class="lm-lesson-hint">შეავსე სამივე დავალება: არჩევა, ჩაწერა და დალაგება. დასასრულებლად საჭიროა 3/3.</p>
+ </div>
+ </section>
+ 
+ <section class="lm-lesson-block lm-lesson-quiz" id="lesson-knowledge-check"><div class="lm-lesson-quiz-body"><div class="lm-quiz-heading"><h2>ცოდნის შემოწმება</h2><span>0/5 შეკითხვა</span></div>
+ <fieldset class="lm-lesson-question"><legend>1. რას ნიშნავს „das Bargeld“?</legend>
+ <button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="0" data-choice="0" >A. სატრანსპორტო საშუალება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="0" data-choice="1" >B. თერმომეტრი</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="0" data-choice="2" >C. ნაღდი ფული</button>
+ </fieldset><fieldset class="lm-lesson-question"><legend>2. რას ნიშნავს „das Fahrzeug“?</legend>
+ <button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="1" data-choice="0" >A. სატრანსპორტო საშუალება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="1" data-choice="1" >B. თერმომეტრი</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="1" data-choice="2" >C. თავისუფალი დროის აქტივობის შეთავაზება</button>
+ </fieldset><fieldset class="lm-lesson-question"><legend>3. რას ნიშნავს „das Fieberthermometer“?</legend>
+ <button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="2" data-choice="0" >A. თერმომეტრი</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="2" data-choice="1" >B. თავისუფალი დროის აქტივობის შეთავაზება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="2" data-choice="2" >C. მეხსიერება</button>
+ </fieldset><fieldset class="lm-lesson-question"><legend>4. რას ნიშნავს „das Freizeitangebot“?</legend>
+ <button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="3" data-choice="0" >A. მეხსიერება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="3" data-choice="1" >B. თავისუფალი დროის აქტივობის შეთავაზება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="3" data-choice="2" >C. ნაღდი ფული</button>
+ </fieldset><fieldset class="lm-lesson-question"><legend>5. რას ნიშნავს „das Gedächtnis“?</legend>
+ <button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="4" data-choice="0" >A. ნაღდი ფული</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="4" data-choice="1" >B. სატრანსპორტო საშუალება</button><button type="button" class="lm-lesson-choice   "
+ data-action="lesson-answer" data-question="4" data-choice="2" >C. მეხსიერება</button>
+ </fieldset>
+ <p class="lm-lesson-hint">დაასრულე 5 შეკითხვა. ჩასაბარებლად საჭიროა მინიმუმ 4 სწორი პასუხი.</p>
+ <div class="lm-assessment-summary" role="status" aria-label="გაკვეთილის შეფასების შეჯამება">
+ <div class="lm-assessment-title"><strong>📊 შენი შეფასება</strong><span>0% · 0/8</span></div>
+ <div class="lm-assessment-meter"><span style="width:0%"></span></div>
+ <div class="lm-assessment-breakdown"><span>📘 ლექსიკა: <b>0/5</b> · მინ. 4</span>
+ <span>🧠 A2 გრამატიკა: <b>0/3</b> · ყველა სწორი</span></div>
+ <small>ჯერ დაასრულე ლექსიკის ტესტი მინიმუმ 4 სწორი პასუხით.</small>
+ </div>
+ <button class="gold-button lm-lesson-complete" data-action="complete-lesson" type="button" disabled>გაკვეთილის დასრულება და შენახვა ✓</button></div></section>
+ <button type="button" class="lm-lesson-back" data-section="lessons">← გაკვეთილების ჩამონათვალი</button>
+ <p class="lm-lesson-disclaimer">გრამატიკის მაგალითები სარედაქციო სასწავლო მასალაა და ლექსიკის წყაროს პირდაპირი ნაწყვეტი არ არის. სიტყვების მონაცემები მოწოდებული A1–C2 JSON კრებულიდანაა. CEFR კლასიფიკაცია და ფონეტიკა ოფიციალურად არ არის დამოწმებული. გაკვეთილი სრულდება მხოლოდ ტესტის ჩაბარების შემდეგ.</p></div></div></div></div></main></div><div id="toast"></div></body></html>

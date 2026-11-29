@@ -1,0 +1,71 @@
+{
+  "caveat": "Source-derived; phonetics and CEFR are unverified. Sample sentence pronunciations may be Georgian approximations rather than IPA. No automatic linguistic corrections performed.",
+  "levels": [
+    {
+      "level": "A1",
+      "total": 2133,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 66,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 2066,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 1833
+    },
+    {
+      "level": "A2",
+      "total": 691,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 0,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 691,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 391
+    },
+    {
+      "level": "B1",
+      "total": 1037,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 0,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 1037,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 737
+    },
+    {
+      "level": "B2",
+      "total": 1087,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 0,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 1087,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 787
+    },
+    {
+      "level": "C1",
+      "total": 1296,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 0,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 1296,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 996
+    },
+    {
+      "level": "C2",
+      "total": 694,
+      "missing_word_ipa": 0,
+      "missing_ka_phonetic": 0,
+      "missing_example": 0,
+      "missing_example_ka": 0,
+      "example_pronunciation_not_ipa_or_missing": 694,
+      "assigned_to_lessons": 300,
+      "remaining_in_vocab_only": 394
+    }
+  ]
+}

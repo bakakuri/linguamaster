@@ -1,0 +1,243 @@
+{
+  "scope": "A1 first three lessons",
+  "count": 12,
+  "changes": [
+    {
+      "id": "de-greetings-03",
+      "term": "Bitte",
+      "before": {
+        "example": "Bitte, komm herein.",
+        "exampleKa": "გთხოვთ, შემოდით.",
+        "examplePhonetic": "/bˈɪtə kˈɔm hɛrˈaɪn/",
+        "qaFlags": [
+          "foreign_ka_phonetic"
+        ]
+      },
+      "after": {
+        "example": "Bitte, komm herein.",
+        "exampleKa": "გთხოვ, შემოდი.",
+        "examplePhonetic": "/bˈɪtə kˈɔm hɛrˈaɪn/",
+        "qaFlags": [
+          "foreign_ka_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-det-0008",
+      "term": "der",
+      "before": {
+        "example": "Der Mann ist hier.",
+        "exampleKa": "კაცი აქ არის.",
+        "examplePhonetic": "დერ მან ისტ ჰირ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Der Mann liest ein Buch.",
+        "exampleKa": "კაცი წიგნს კითხულობს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-q-0012",
+      "term": "wem",
+      "before": {
+        "example": "„wem“ ist ein Fragewort.",
+        "exampleKa": "„wem“ არის კითხვითი სიტყვა.",
+        "examplePhonetic": "ვემ ისტ აინ ფრაგევორტ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Wem gehört diese Tasche?",
+        "exampleKa": "ვის ეკუთვნის ეს ჩანთა?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-q-0013",
+      "term": "wen",
+      "before": {
+        "example": "„wen“ ist ein Fragewort.",
+        "exampleKa": "„wen“ არის კითხვითი სიტყვა.",
+        "examplePhonetic": "ვენ ისტ აინ ფრაგევორტ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Wen besuchst du?",
+        "exampleKa": "ვის სტუმრობ?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-q-0023",
+      "term": "wieso",
+      "before": {
+        "example": "„wieso“ ist ein Fragewort.",
+        "exampleKa": "„wieso“ არის კითხვითი სიტყვა.",
+        "examplePhonetic": "ვიზო ისტ აინ ფრაგევორტ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Wieso lernst du Deutsch?",
+        "exampleKa": "რატომ სწავლობ გერმანულს?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-n-0029",
+      "term": "die Antwort",
+      "before": {
+        "example": "Die Antwort ist hier.",
+        "exampleKa": "პასუხი აქ არის.",
+        "examplePhonetic": "დი ანტვორტ ისტ ჰირ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Ich weiß die Antwort.",
+        "exampleKa": "მე პასუხი ვიცი.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-n-0290",
+      "term": "die Frage",
+      "before": {
+        "example": "Die Frage ist hier.",
+        "exampleKa": "კითხვა აქ არის.",
+        "examplePhonetic": "დი ფრაგე ისტ ჰირ",
+        "qaFlags": [
+          "generic_example"
+        ]
+      },
+      "after": {
+        "example": "Ich habe eine Frage.",
+        "exampleKa": "მე კითხვა მაქვს.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-pro-0008",
+      "term": "dein",
+      "before": {
+        "example": "Das bedeutet „dein“.",
+        "exampleKa": "ეს ნიშნავს: „შენი“.",
+        "examplePhonetic": "დას ბედოიტეტ დაინ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Ist das dein Stift?",
+        "exampleKa": "ეს შენი კალამია?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-pro-0032",
+      "term": "Ihr",
+      "before": {
+        "example": "Das bedeutet „Ihr“.",
+        "exampleKa": "ეს ნიშნავს: „თქვენი, თავაზიანი“.",
+        "examplePhonetic": "დას ბედოიტეტ ირ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Ist das Ihr Buch?",
+        "exampleKa": "ეს თქვენი წიგნია?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-pro-0044",
+      "term": "mein",
+      "before": {
+        "example": "Das bedeutet „mein“.",
+        "exampleKa": "ეს ნიშნავს: „ჩემი“.",
+        "examplePhonetic": "დას ბედოიტეტ მაინ",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Das ist mein Buch.",
+        "exampleKa": "ეს ჩემი წიგნია.",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-pro-0062",
+      "term": "welche",
+      "before": {
+        "example": "Das bedeutet „welche“.",
+        "exampleKa": "ეს ნიშნავს: „რომელი, მდედრობითი ან მრავლობითი“.",
+        "examplePhonetic": "დას ბედოიტეტ ველხე",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Welche Farbe gefällt dir?",
+        "exampleKa": "რომელი ფერი მოგწონს?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    },
+    {
+      "id": "de-pro-0063",
+      "term": "welcher",
+      "before": {
+        "example": "Das bedeutet „welcher“.",
+        "exampleKa": "ეს ნიშნავს: „რომელი, მამრობითი“.",
+        "examplePhonetic": "დას ბედოიტეტ ველხე",
+        "qaFlags": null
+      },
+      "after": {
+        "example": "Welcher Bus fährt zum Bahnhof?",
+        "exampleKa": "რომელი ავტობუსი მიდის სადგურამდე?",
+        "examplePhonetic": "",
+        "qaFlags": [
+          "missing_example_phonetic"
+        ]
+      },
+      "reason": "A1 lesson example naturalness/Georgian translation correction"
+    }
+  ],
+  "note": "Editorial examples reviewed; no automatically generated phonetic guesses"
+}

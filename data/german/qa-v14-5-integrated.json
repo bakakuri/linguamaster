@@ -1,0 +1,38 @@
+{
+  "source": "User-provided German lexicon + retained demo entries",
+  "audit": "Heuristic source-quality warnings, not confirmed errors",
+  "levels": {
+    "A1": {
+      "words": 2133,
+      "flagged": 933,
+      "unflagged": 1200
+    },
+    "A2": {
+      "words": 691,
+      "flagged": 0,
+      "unflagged": 691
+    },
+    "B1": {
+      "words": 1037,
+      "flagged": 0,
+      "unflagged": 1037
+    },
+    "B2": {
+      "words": 1087,
+      "flagged": 471,
+      "unflagged": 616
+    },
+    "C1": {
+      "words": 1296,
+      "flagged": 1194,
+      "unflagged": 102
+    },
+    "C2": {
+      "words": 694,
+      "flagged": 694,
+      "unflagged": 0
+    }
+  },
+  "flagged_words": 3292,
+  "recommendation": "Prioritize manually reviewing general examples and missing phonetics; preserve original text until verified"
+}

@@ -1,0 +1,67 @@
+{
+  "origin": "User-provided lexicon, NOT independent CEFR or pronunciation validation",
+  "levels": {
+    "A1": {
+      "entries": 2133,
+      "assigned_to_lessons": 300,
+      "unassigned": 1833,
+      "flag_counts": {
+        "foreign_ka_phonetic": 66,
+        "generic_example": 869
+      }
+    },
+    "A2": {
+      "entries": 691,
+      "assigned_to_lessons": 300,
+      "unassigned": 391,
+      "flag_counts": {}
+    },
+    "B1": {
+      "entries": 1037,
+      "assigned_to_lessons": 300,
+      "unassigned": 737,
+      "flag_counts": {}
+    },
+    "B2": {
+      "entries": 1087,
+      "assigned_to_lessons": 300,
+      "unassigned": 787,
+      "flag_counts": {
+        "generic_example": 471
+      }
+    },
+    "C1": {
+      "entries": 1296,
+      "assigned_to_lessons": 300,
+      "unassigned": 996,
+      "flag_counts": {
+        "missing_example_phonetic": 1194
+      }
+    },
+    "C2": {
+      "entries": 694,
+      "assigned_to_lessons": 300,
+      "unassigned": 394,
+      "flag_counts": {
+        "generic_example": 347,
+        "missing_example_phonetic": 694
+      }
+    }
+  },
+  "total": 6938,
+  "flags": {
+    "foreign_ka_phonetic": 66,
+    "generic_example": 1687,
+    "missing_example_phonetic": 1888
+  },
+  "explanation": {
+    "ipa_contains_format_controls": "Invisible zero-width joiners / formatting characters embedded in IPA; needs review",
+    "generic_example": "The sample is a meta-language statement or generic placeholder instead of a natural usage sentence",
+    "missing_example_phonetic": "Sample pronunciation is absent, not necessarily incorrect",
+    "exact_duplicate": "Same normalized term, part of speech and translation within a CEFR level",
+    "article_conflict": "Same lemma and translation appears with different nominative definite articles in the same level; could indicate ambiguity",
+    "foreign_ka_phonetic": "Georgian pronunciation approximation contains no Georgian characters"
+  },
+  "flagged_entries": 3292,
+  "total_flags": 3641
+}

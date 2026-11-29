@@ -1,0 +1,85 @@
+[
+  {
+    "id": "de-n-0247",
+    "changes": [
+      {
+        "field": "term",
+        "before": "der Fahrkarte",
+        "after": "die Fahrkarte"
+      },
+      {
+        "field": "phonetic",
+        "before": "/dɛɾ fˈɑːɾkaɾtə/",
+        "after": "/diː ˈfaːɐ̯ˌkaʁtə/"
+      },
+      {
+        "field": "phoneticKa",
+        "before": "დერ ფარკარტე",
+        "after": "დი ფარკარტე"
+      },
+      {
+        "field": "example",
+        "before": "Der Fahrkarte ist hier.",
+        "after": "Die Fahrkarte ist hier."
+      },
+      {
+        "field": "examplePhonetic",
+        "before": "დერ ფარკარტე ისტ ჰირ",
+        "after": "დი ფარკარტე ისტ ჰირ"
+      },
+      {
+        "field": "grammarTip",
+        "before": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: der (მამრობითი); Akkusativ: den Fahrkarte; Dativ: dem Fahrkarte. მრავლობითი: die Fahrkarten.",
+        "after": "die Fahrkarte — მდედრობითი სქესის არსებითი სახელი. Akkusativ: die Fahrkarte; Dativ: der Fahrkarte; მრავლობითი: die Fahrkarten."
+      }
+    ],
+    "note": "Identifiable gender and agreement error corrected manually; remaining phonetic inventory unverified."
+  },
+  {
+    "id": "de-n-0285",
+    "changes": [
+      {
+        "field": "term",
+        "before": "der Flugzeug",
+        "after": "das Flugzeug"
+      },
+      {
+        "field": "phonetic",
+        "before": "/dɛɾ flˈuːɡtsɔøk/",
+        "after": "/das ˈfluːkˌt͡sɔɪ̯k/"
+      },
+      {
+        "field": "phoneticKa",
+        "before": "დერ ფლუგცოიკ",
+        "after": "დას ფლუგცოიკ"
+      },
+      {
+        "field": "example",
+        "before": "Der Flugzeug ist hier.",
+        "after": "Das Flugzeug ist hier."
+      },
+      {
+        "field": "examplePhonetic",
+        "before": "დერ ფლუგცოიკ ისტ ჰირ",
+        "after": "დას ფლუგცოიკ ისტ ჰირ"
+      },
+      {
+        "field": "grammarTip",
+        "before": "გერმანული არსებითი სახელი დიდი ასოთი იწერება. არტიკლი: der (მამრობითი); Akkusativ: den Flugzeug; Dativ: dem Flugzeug. მრავლობითი: die Flugzeuge.",
+        "after": "das Flugzeug — საშუალო სქესის არსებითი სახელი. Akkusativ: das Flugzeug; Dativ: dem Flugzeug; მრავლობითი: die Flugzeuge."
+      }
+    ],
+    "note": "Identifiable gender and agreement error corrected manually; remaining phonetic inventory unverified."
+  },
+  {
+    "id": "de-n-0644 / de-adj-0136",
+    "changes": [
+      {
+        "field": "curriculum placement",
+        "before": "die Orange (fruit) in colors",
+        "after": "orange (color) in colors"
+      }
+    ],
+    "note": "Vocabulary entries preserved, only lesson selection changed."
+  }
+]

@@ -1,0 +1,12 @@
+/* Supplemental A1 dialogue and sentence audio, without modifying the shell. */
+.lm-dialogue-grammar{color:#604537;line-height:1.6;font-size:13px;background:#fff7e3;border-radius:13px;padding:10px 12px}
+.lm-dialogue-lines{display:grid;gap:8px;margin-top:12px}
+.lm-dialogue-line{display:grid;grid-template-columns:54px minmax(0,1fr) 44px;align-items:center;gap:8px;background:#fffdf5;border:1px solid #f0dfbb;padding:8px;border-radius:13px}
+.lm-dialogue-line>strong{font-size:12px;color:#713e52}
+.lm-dialogue-line p{margin:0 0 2px;font-size:14px;font-weight:700;color:#382a22;overflow-wrap:anywhere}
+.lm-dialogue-line small{font-size:11px;color:#746051;overflow-wrap:anywhere}
+.lm-dialogue-line button,.lm-lesson-tts-actions button{border:1px solid #f4d776;border-radius:12px;background:#fff1b5;min-height:44px;color:#3c2b16;font-weight:750}
+.lm-lesson-tts-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.lm-lesson-tts-actions button{padding:7px 12px;font-size:12px}
+.lm-dialogue-note{font-size:11px;color:#826548;margin:10px 0 0}
+@media(max-width:350px){.lm-dialogue-line{grid-template-columns:42px minmax(0,1fr) 44px;gap:5px;padding:6px}.lm-dialogue-line p{font-size:12px}}

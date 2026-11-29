@@ -1,0 +1,47 @@
+/* LinguaOS V14.9 — static first-visit shell, cache visited images/level JSON.
+   Auth, progress and Supabase REST writes are NEVER handled by this worker. */
+const CACHE='linguaos-v149-static';
+const CORE=["./","./index.html","./manifest.json","./data/german/A1.json","./data/german/lessons-A1.json","./assets/brand-mark.png","./assets/app-icon-192.png","./assets/app-icon-512.png","./css/animations.css","./css/auth.css","./css/base.css","./css/dashboard.css","./css/landing.css","./css/v10-exercises-cards.css","./css/v10-vocabulary-visual.css","./css/v11-achievements.css","./css/v11-vocabulary-card.css","./css/v12-progress.css","./css/v13-audio-pages.css","./css/v13-quiz-grammar.css","./css/v13-settings.css","./css/v13-study-base.css","./css/v14-2-learning.css","./css/v14-3-offline.css","./css/v14-5-diagnostics.css","./css/v14-6-conflicts.css","./css/v14-6-lesson-dialogues.css","./css/v14-7-grammar-curriculum.css","./css/v14-8-a2-assessment.css","./css/v3-enhancements.css","./css/v4-navigation.css","./css/v5-hero-sticky.css","./css/v6-2-banner.css","./css/v6-3-lessons.css","./css/v6-header.css","./css/v6-lessons-mobile.css","./css/v6-lessons.css","./css/v7-vocabulary.css","./css/v8-enhancements.css","./css/v9-flip-categories.css","./js/app.js","./js/core/data.js","./js/core/device-diagnostics.js","./js/core/offline-outbox.js","./js/core/progress-sync.js","./js/core/srs.js","./js/core/store.js","./js/core/supabase.js","./js/data/german-course.js","./js/data/lesson-dialogues.js","./js/data/lesson-grammar-a1.js","./js/data/lesson-grammar-a2.js","./js/data/lesson-catalog.js","./js/data/vocabulary-catalog.js","./js/data/vocabulary-extra.js","./js/pages/achievements.js","./js/pages/auth.js","./js/pages/dashboard.js","./js/pages/exercises.js","./js/pages/internal-banner.js","./js/pages/landing.js","./js/pages/lesson-player.js","./js/pages/lessons.js","./js/pages/modules.js","./js/pages/progress.js","./js/pages/study-content.js","./js/pages/study-grammar.js","./js/pages/study-listening.js","./js/pages/study-quiz.js","./js/pages/study-settings.js","./js/pages/study-shared.js","./js/pages/study-speaking.js","./js/pages/vocabulary.js","./assets/de.png","./assets/lessons-mascot.png","./assets/lesson-banner-flag-de.png","./assets/lesson-city-full-de.jpg","./assets/hero-city-de.jpg","./css/v14-9-learning.css","./js/core/learning-mistakes.js","./js/data/lesson-grammar-b1.js","./js/data/curriculum-totals.js","./js/pages/mistake-practice.js","./data/german/curriculum-summary.json"];
+const url=path=>new URL(path,self.registration.scope).href;
+self.addEventListener('install',event=>{
+ event.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  await cache.addAll(CORE.map(url));
+  await self.skipWaiting();
+ })());
+});
+self.addEventListener('activate',event=>{
+ event.waitUntil((async()=>{
+  for(const key of await caches.keys())if(key.startsWith('linguaos-v')&&key!==CACHE)await caches.delete(key);
+  await self.clients.claim();
+ })());
+});
+self.addEventListener('fetch',event=>{
+ const request=event.request;
+ if(request.method!=='GET')return;
+ const target=new URL(request.url);
+ if(target.origin!==self.location.origin)return;
+ if(request.mode==='navigate'){
+  event.respondWith((async()=>{
+   try{return await fetch(request)}catch(error){
+    const cached=await caches.match(url('./index.html'));
+    if(cached)return cached;
+    throw error;
+   }
+  })());
+  return;
+ }
+ if(!/\.(?:css|js|json|png|jpe?g|webp|svg|woff2?)$/i.test(target.pathname))return;
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  const cached=await cache.match(request);
+  if(cached){
+   // Refresh the cached resource in the background, but keep the current view usable offline.
+   event.waitUntil(fetch(request).then(r=>{if(r.ok&&r.type==='basic')return cache.put(request,r.clone())}).catch(()=>{}));
+   return cached;
+  }
+  const response=await fetch(request);
+  if(response.ok&&response.type==='basic')event.waitUntil(cache.put(request,response.clone()));
+  return response;
+ })());
+});

@@ -1,0 +1,131 @@
+.syllabus-modal[hidden]{display:none!important}
+.syllabus-modal{position:fixed;inset:0;z-index:400;display:grid;place-items:center;padding:18px}
+.syllabus-backdrop{position:absolute;inset:0;background:#25130585;backdrop-filter:blur(4px)}
+.syllabus-dialog{position:relative;z-index:1;background:linear-gradient(#fff,#fff6df);width:min(100%,490px);border:2px solid #fff;
+ border-radius:28px;padding:22px;box-shadow:0 15px 55px #2d120d5b;animation:syllabusEnter .25s ease-out both}
+.syllabus-dialog h2{padding-right:40px;margin:4px 0 7px;font-size:23px}.syllabus-dialog p{color:#685342;font-size:13px;margin-bottom:17px}
+.syllabus-close{position:absolute;right:12px;top:12px;width:43px;height:43px;display:grid;place-items:center;border-radius:50%;background:#fff;border:1px solid #e6d9bd;font-size:28px}
+.syllabus-rows{display:grid;gap:8px}.syllabus-row{display:flex;gap:11px;align-items:center;min-height:60px;border:1px solid #f0dcaa;
+ border-radius:17px;background:#fff9ec;padding:7px 10px;text-align:left}
+.syllabus-row>span{width:35px;height:35px;border-radius:50%;background:#ffcb2c;display:grid;place-items:center;flex:none;font-weight:950}
+.syllabus-row b{flex:1;font-size:14px}
+@keyframes syllabusEnter{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:760px){
+ .lessons-page{gap:10px}
+ .lesson-banner{height:175px;border-radius:23px}
+ .lesson-banner-copy h1{font-size:clamp(21px,4vw,29px)}
+ .lesson-banner-copy p{font-size:12px}
+ .lesson-banner-copy .lesson-heading-book{width:47px;height:45px}
+ .lesson-banner-girl{width:49%}
+ .lesson-course-strip{min-height:63px;padding:7px 10px;gap:7px}
+ .lesson-course-flag{height:43px;width:46px}
+ .lesson-course-label strong{font-size:17px}
+ .lesson-course-label small{font-size:10px}
+ .lesson-course-change{min-height:42px;font-size:11px;padding:7px 10px}
+ .cefr-grid{gap:6px}
+ .cefr-level{min-height:78px;border-radius:17px}
+ .cefr-level small{font-size:9px}
+ .lesson-progress-card{min-height:103px;padding:12px;gap:9px;border-radius:23px}
+ .lesson-progress-donut{width:75px}
+ .lesson-progress-donut:before{inset:9px}
+ .lesson-progress-copy{gap:6px}
+ .lesson-progress-copy strong{font-size:15px}
+ .lesson-progress-copy small{font-size:11px}
+ .lesson-trophy{width:85px}
+ .lesson-trophy img{height:62px}
+ .lesson-list{padding-left:31px;gap:10px}
+ .lesson-list:before{left:13px}
+ .timeline-dot{left:-30px;width:26px;height:26px}
+ .lesson-row{padding:8px;min-height:76px;gap:9px;border-radius:21px}
+ .lesson-number{width:41px;height:41px;font-size:22px}
+ .lesson-row-copy>strong{font-size:13px}
+ .lesson-meta{font-size:9px;gap:4px}
+ .lesson-status{width:36px;height:36px}
+ .lesson-actions{gap:10px}
+ .lesson-first-button{min-height:53px;font-size:15px}
+ .lesson-syllabus-button{min-width:125px;min-height:51px;font-size:12px;padding:8px}
+ .lesson-syllabus-button img{width:28px;height:28px}
+ .lesson-tool{min-height:109px;border-radius:19px}
+ .lesson-tool img{width:55px;height:49px}
+}
+@media(max-width:460px){
+ .lessons-page{gap:9px}
+ .lesson-banner{height:166px;border-radius:19px}
+ .lesson-banner-city{object-position:53% center}
+ .lesson-banner-copy{left:4%;bottom:19%;gap:3px;max-width:61%}
+ .lesson-banner-copy .lesson-heading-book{width:31px;height:35px}
+ .lesson-banner-copy h1{font-size:clamp(17px,5.2vw,21px);letter-spacing:-.35px}
+ .lesson-banner-copy p{font-size:clamp(9px,2.8vw,11px);margin-top:3px;line-height:1.25}
+ .lesson-banner-girl{right:-6%;width:50%;height:110%}
+ .lesson-course-strip{min-height:58px;padding:6px 8px;border-radius:20px;gap:4px}
+ .lesson-course-flag{width:34px;height:34px}
+ .lesson-course-label{gap:2px}
+ .lesson-course-label strong{font-size:clamp(13px,3.6vw,16px)}
+ .lesson-course-label small{font-size:clamp(7px,2.25vw,9px)}
+ .lesson-course-change{min-height:39px;font-size:clamp(8px,2.45vw,11px);padding:5px 7px;gap:3px}
+ .lesson-course-change>span:first-child{font-size:16px}
+ .cefr-grid{gap:3px}
+ .cefr-level{min-height:69px;padding:7px 1px 3px;gap:3px;border-radius:15px;border-width:1px}
+ .cefr-level strong{font-size:clamp(13px,3.6vw,16px)}
+ .cefr-level.is-current strong{font-size:clamp(16px,4vw,19px)}
+ .cefr-level small{font-size:clamp(6.6px,1.9vw,8px);line-height:1.14}
+ .cefr-level .level-lock{width:15px;height:16px}
+ .cefr-level .level-check{width:22px;height:22px;right:-3px;top:-8px}
+ .cefr-level .level-star{left:5px;top:4px;font-size:10px}
+ .lesson-progress-card{min-height:86px;padding:8px;gap:6px;border-radius:19px}
+ .lesson-progress-donut{width:58px}
+ .lesson-progress-donut:before{inset:7px}
+ .lesson-progress-donut span{font-size:17px}
+ .lesson-progress-copy{gap:5px}
+ .lesson-progress-copy strong{font-size:clamp(11px,3.3vw,14px)}
+ .lesson-progress-copy small{font-size:clamp(8px,2.5vw,10px)}
+ .lesson-progress-track{height:10px}
+ .lesson-trophy{width:49px}
+ .lesson-trophy img{height:49px}
+ .lesson-trophy span{padding:0 5px;font-size:8px;margin-top:-5px}
+ .lesson-list{padding-left:22px;gap:7px}
+ .lesson-list:before{left:8px;top:26px;bottom:27px;width:2px}
+ .timeline-dot{left:-22px;width:20px;height:20px;border-width:2px}
+ .lesson-row{min-height:71px;padding:7px 5px;gap:5px;border-radius:18px}
+ .lesson-number{width:34px;height:34px;font-size:18px;border-width:2px}
+ .lesson-row-copy>strong{font-size:clamp(10px,2.75vw,12px);line-height:1.22}
+ .lesson-meta{font-size:clamp(7px,1.95vw,9px);gap:3px}
+ .lesson-meta i{height:10px}
+ .lesson-inline-progress>span{height:7px}
+ .lesson-inline-progress em{font-size:9px}
+ .lesson-status{width:29px;height:29px}
+ .lesson-actions{gap:7px}
+ .lesson-first-button{min-height:49px;font-size:clamp(11px,3.1vw,14px);padding:6px 8px;gap:5px}
+ .lesson-first-button span{font-size:20px}
+ .lesson-syllabus-button{min-width:93px;min-height:47px;padding:5px;gap:2px;font-size:clamp(9px,2.5vw,11px)}
+ .lesson-syllabus-button img{height:24px;width:24px}
+ .lesson-tools-section h2{font-size:16px;margin:6px 0 10px}
+ .lesson-tools{gap:5px}
+ .lesson-tool{min-height:85px;border-radius:16px;padding:5px 2px}
+ .lesson-tool img{height:37px;width:40px}
+ .lesson-tool strong{font-size:clamp(9px,2.65vw,11px)}
+ .lesson-tool small{font-size:clamp(7px,2.05vw,9px)}
+ .lesson-data-note{font-size:9px}
+}
+@media(max-width:350px){
+ .lesson-banner{height:150px}
+ .lesson-banner-copy .lesson-heading-book{width:25px;height:29px}
+ .lesson-banner-copy h1{font-size:17px}
+ .lesson-banner-copy p{font-size:9px}
+ .lesson-course-change{padding:4px 4px;font-size:8px}
+ .lesson-course-label small{font-size:7px}
+ .lesson-progress-donut{width:51px}
+ .lesson-trophy{width:43px}
+ .lesson-trophy img{height:44px}
+ .lesson-row-copy>strong{font-size:10px}
+ .lesson-meta{font-size:7px}
+ .lesson-status{width:25px;height:25px}
+}
+@media(prefers-reduced-motion:reduce){.lesson-banner-girl,.lesson-progress-donut,.lesson-tool,.cefr-level,.syllabus-dialog{animation:none!important;transition:none!important}}
+
+/* The lesson metadata uses real transparent PNGs, not emoji substitutes. */
+.lesson-meta span{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+.lesson-meta img{width:15px;height:15px;object-fit:contain;vertical-align:middle}
+@media(max-width:460px){.lesson-meta span{gap:2px}.lesson-meta img{width:11px;height:11px}}
+@media(max-width:350px){.lesson-meta img{width:9px;height:9px}}
+@media(max-width:460px){.lesson-banner-girl{right:0;width:48%}}

@@ -1,0 +1,97 @@
+/* Lessons screen: editable HTML text layered over locally supplied artwork. */
+.lessons-page{display:grid;gap:11px;padding-bottom:25px;min-width:0}
+.lessons-page>section,.lessons-page>div{min-width:0}
+.lesson-banner{
+ position:relative;isolation:isolate;overflow:hidden;height:clamp(175px,25vw,300px);
+ border-radius:27px;box-shadow:0 8px 22px #ab8b4440,inset 0 0 0 2px #fff;
+ background:linear-gradient(135deg,#c4e6fd,#fff2b3);
+}
+.lesson-banner-city{position:absolute;left:0;top:0;bottom:0;width:76%;height:100%;object-fit:cover;object-position:left center;z-index:-2;mask-image:linear-gradient(to right,black 0%,black 76%,transparent 100%);-webkit-mask-image:linear-gradient(to right,black 0%,black 76%,transparent 100%)}
+.lesson-banner-glass{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,252,239,.14) 0%,rgba(255,248,224,.18) 28%,rgba(255,246,222,.34) 52%,rgba(255,248,235,.62) 76%,rgba(255,251,243,.88) 100%);z-index:-1}
+.lesson-banner-corner-flag{position:absolute;left:0;top:0;width:108px;height:82px;object-fit:cover;object-position:center;z-index:3;clip-path:polygon(0 0,100% 0,72% 100%,0 100%);border-top-left-radius:27px;border-bottom-right-radius:26px;filter:drop-shadow(0 6px 7px rgba(71,43,16,.28));opacity:.98}
+.lesson-banner-girl{position:absolute;bottom:-2%;right:-1.5%;height:116%;width:46%;object-fit:contain;object-position:bottom right;filter:drop-shadow(-3px 6px 8px #ae78263d);animation:lessonMascotFloat 5s ease-in-out infinite;z-index:2}
+.lesson-banner-copy{position:absolute;z-index:3;left:4.2%;bottom:14%;display:flex;align-items:center;gap:8px;max-width:60%;color:#351807;text-shadow:0 2px 5px #fff8e7c7}
+.lesson-banner-copy .lesson-heading-book{width:61px;height:57px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px #7e51182b)}
+.lesson-banner-copy h1{font-size:clamp(23px,3.1vw,39px);letter-spacing:-.6px;line-height:1.13}
+.lesson-banner-copy p{font-size:clamp(12px,1.45vw,19px);margin-top:5px;font-weight:750}
+.lesson-course-strip{
+ display:flex;align-items:center;gap:11px;padding:9px 13px;min-height:70px;
+ background:linear-gradient(120deg,#fff,#fffaf3);border:1.5px solid #fff;
+ box-shadow:0 5px 16px #ad874f32,0 2px 0 #f5dfb1;
+ border-radius:25px;
+}
+.lesson-course-flag{width:54px;height:47px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 3px #9e5a232b)}
+.lesson-course-label{display:flex;min-width:0;flex:1;flex-direction:column;gap:2px;justify-content:center}
+.lesson-course-label strong{font-size:clamp(17px,2.2vw,27px);font-weight:950;white-space:nowrap}
+.lesson-course-label small{font-size:clamp(10px,1.4vw,15px);color:#403028;white-space:nowrap}
+
+.cefr-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cefr-level{position:relative;min-width:0;min-height:93px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:9px 2px 6px;
+ border-radius:22px;border:2px solid #fff;background:linear-gradient(150deg,#fff,#f5f1fa);box-shadow:0 5px 13px #af90ba39,0 2px 1px #d8cdd5;color:#361907;
+ transition:transform .22s,box-shadow .22s,background .22s}
+.cefr-level strong{font-size:clamp(16px,2.1vw,23px);line-height:1;font-weight:950}
+.cefr-level small{font-size:clamp(9px,1.12vw,12px);line-height:1.13;overflow-wrap:anywhere;text-align:center;font-weight:780}
+.cefr-level.is-current{color:#fff;border-color:#fff5ad;background:linear-gradient(#fff02d,#ffc400 50%,#f49a00);box-shadow:0 5px 0 #de8400,0 10px 20px #d5904152,text-shadow 0 1px #a25d16}
+.cefr-level.is-current strong{font-size:clamp(19px,2.3vw,26px)}
+.cefr-level .level-lock{width:20px;height:21px;object-fit:contain;filter:grayscale(1);opacity:.88}
+.cefr-level .level-check{position:absolute;right:-8px;top:-9px;width:31px;height:31px}
+.cefr-level .level-star{position:absolute;left:8px;top:6px;font-size:14px;color:#fff6bc;text-shadow:0 1px 3px #984900}
+.cefr-level:hover{transform:translateY(-3px);box-shadow:0 8px 18px #c9a05d55}
+.lesson-progress-card{display:flex;align-items:center;gap:15px;border-radius:27px;padding:13px 19px;min-height:116px;
+ background:linear-gradient(120deg,#fff,#fffaf6);border:2px solid white;box-shadow:0 7px 21px #9d82b93a}
+.lesson-progress-donut{--percent:60;flex:none;width:93px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;
+ background:conic-gradient(#ffba00 calc(var(--percent)*1%),#f3e5d2 0);box-shadow:0 2px 11px #dda54a46;position:relative;
+ animation:lessonRingReveal .78s ease-out both}
+.lesson-progress-donut:before{content:"";position:absolute;inset:11px;border-radius:50%;background:#fffaf4;box-shadow:inset 0 2px 5px #6c40161d}
+.lesson-progress-donut span{position:relative;z-index:1;font-size:clamp(20px,2.6vw,30px);font-weight:950}
+.lesson-progress-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.lesson-progress-copy strong{font-size:clamp(15px,2vw,21px);line-height:1.15;font-weight:950}
+.lesson-progress-copy small{color:#574a41;font-size:clamp(10px,1.3vw,14px)}
+.lesson-progress-track{height:15px;width:100%;border-radius:99px;background:linear-gradient(#dedce5,#f0edf2);border:1px solid #d1cad6;box-shadow:inset 0 2px 5px #5554;overflow:hidden}
+.lesson-progress-track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(#fff43a,#ffc500 70%,#ed9200);transition:width .6s cubic-bezier(.2,.8,.3,1);box-shadow:inset 0 2px 2px #fff8b0}
+.lesson-trophy{width:125px;flex:none;text-align:center;display:grid;place-items:center;gap:0;color:#fff;font-weight:950;text-shadow:0 1px 2px #8e4300}
+.lesson-trophy img{height:74px;width:100%;object-fit:contain;filter:drop-shadow(0 4px 5px #ba752537)}
+.lesson-trophy span{margin-top:-7px;padding:1px 20px;background:linear-gradient(#ffdc3a,#e98e04);border:1px solid #ffebb2;border-radius:0 0 45% 45%;font-size:13px}
+.lesson-list{position:relative;display:grid;gap:9px;padding-left:36px;padding-top:4px}
+.lesson-list:before{content:"";position:absolute;left:16px;top:29px;bottom:33px;width:3px;border-radius:5px;background:linear-gradient(#ffe836 0%,#ffb500 52%,#d3cad3 52%)}
+.lesson-timeline-item{position:relative;min-width:0}
+.timeline-dot{position:absolute;left:-35px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:3px solid #fff;
+ background:linear-gradient(#fff5a4,#ffc32b);box-shadow:0 2px 5px #b5804d50;z-index:2}
+.lesson-timeline-item.done .timeline-dot{background:#69cf2a url('../assets/lessons-status-complete.png') center/contain no-repeat}
+.lesson-timeline-item.locked .timeline-dot{background:linear-gradient(#e8e5e9,#bab5bd)}
+.lesson-row{display:flex;align-items:center;gap:12px;width:100%;min-height:81px;padding:10px 11px;background:linear-gradient(110deg,#fff,#fffaf7);
+ border:2px solid #fff;border-radius:25px;box-shadow:0 4px 12px #9b7f9850;transition:transform .22s,box-shadow .22s}
+.lesson-row.done{background:linear-gradient(100deg,#fffef2,#fff1af);border-color:#ffdd37;box-shadow:0 3px 0 #eaaa04,0 6px 13px #c88f3236}
+.lesson-row.ongoing{background:linear-gradient(100deg,#fff,#fffdfb)}
+.lesson-row:hover{transform:translateX(3px);box-shadow:0 8px 15px #b79e7e58}
+.lesson-number{display:grid;place-items:center;flex:none;width:51px;height:51px;border-radius:50%;color:#fff;font-size:27px;font-weight:950;text-shadow:0 1px #b05b04;
+ background:linear-gradient(#ffe944,#ffbb00 65%,#f29b00);border:3px solid white;box-shadow:0 3px 8px #c587253d}
+.lesson-row-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;text-align:left}
+.lesson-row-copy>strong{font-size:clamp(13px,1.62vw,19px);line-height:1.24;font-weight:930;overflow-wrap:normal}
+.lesson-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:#654a38;font-size:clamp(10px,1.08vw,13px);font-weight:720}
+.lesson-meta i{display:inline-block;width:1px;height:13px;background:#ac9c91}
+.lesson-status{flex:none;width:47px;height:47px;object-fit:contain}
+.lesson-inline-progress{display:flex;align-items:center;gap:12px;width:100%}
+.lesson-inline-progress>span{flex:1;height:10px;background:#e6e1e7;border:1px solid #d2cbd4;border-radius:15px;overflow:hidden}
+.lesson-inline-progress b{display:block;height:100%;border-radius:15px;background:linear-gradient(#ffeb23,#ffad03);box-shadow:inset 0 2px 2px #fff9b4}
+.lesson-inline-progress em{font-style:normal;font-size:11px;color:#54483e;font-weight:900}
+.lesson-actions{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.lesson-first-button{min-width:0;min-height:58px;flex:1;font-size:clamp(15px,1.8vw,22px);justify-content:space-evenly}
+.lesson-first-button span{font-size:26px}
+.lesson-syllabus-button{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;min-height:56px;min-width:150px;
+ background:linear-gradient(#fff,#fdf9f6);border:2px solid #fff;border-radius:100px;box-shadow:0 4px 15px #a78b6d37,0 2px 0 #f6e0bf;font-weight:900}
+.lesson-syllabus-button img{height:32px;width:32px;object-fit:contain}
+.lesson-tools-section h2{font-size:clamp(17px,2.1vw,25px);margin:7px 0 14px;font-weight:950;color:#50230e}
+.lesson-tools-section h2 span{color:#f39b00;font-size:1.25em}
+.lesson-tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.lesson-tool{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:127px;padding:10px 3px;
+ background:linear-gradient(#fff,#faf7ff);border-radius:24px;border:2px solid #fff;box-shadow:0 5px 16px #ad8da12d;transition:transform .23s,box-shadow .23s}
+.lesson-tool:nth-child(2){background:linear-gradient(#fffef9,#fff3dc)}
+.lesson-tool img{width:65px;height:60px;object-fit:contain;transition:transform .25s}
+.lesson-tool strong{font-size:clamp(12px,1.4vw,17px);font-weight:950}
+.lesson-tool small{font-size:clamp(9px,1.1vw,12px);font-weight:720;color:#57463e;line-height:1.2;text-align:center}
+.lesson-tool:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 11px 19px #c6a15b55}
+.lesson-tool:hover img{transform:scale(1.09) rotate(3deg)}
+.lesson-data-note{font-size:11px;color:#74675b;text-align:center;padding:0 8px}
+@keyframes lessonMascotFloat{0%,100%{transform:translateY(0) rotate(-.3deg)}50%{transform:translateY(-5px) rotate(.6deg)}}
+@keyframes lessonRingReveal{from{transform:scale(.86);opacity:.6}to{transform:scale(1);opacity:1}}

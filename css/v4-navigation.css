@@ -1,0 +1,63 @@
+/* LinguaOS V4: persistent dashboard shell and in-place microinteractions. */
+/* An ancestor with overflow:hidden breaks CSS sticky. The dashboard must
+   allow document scrolling; its internal cards still clip when required. */
+.dashboard-screen{overflow:visible!important;animation:none!important}
+.dashboard-grid,.dash-grid{align-items:stretch}
+.sidebar{position:sticky;top:8px;align-self:start;max-height:calc(100dvh - 16px);overflow-y:auto;overflow-x:hidden;scrollbar-width:none;overscroll-behavior:contain;z-index:12;animation:none!important;isolation:isolate}
+.sidebar::-webkit-scrollbar{display:none}
+.dash-header{animation:none!important}
+/* Avoid re-entering all menu items; only the active selection changes. */
+.sidebar .nav-item{animation:none!important;transition:transform .21s cubic-bezier(.25,1.5,.5,1),box-shadow .23s ease,background-color .25s ease,filter .25s ease}
+.sidebar .nav-item.active{transform:translateX(1px);box-shadow:0 4px 0 #ea9200,0 7px 12px #ad6a1538}
+.sidebar .nav-item.nav-selected img{animation:navFocusBounce .37s cubic-bezier(.2,1.7,.5,1) both!important}
+.sidebar .nav-item.nav-selected:before{content:"";position:absolute;inset:-2px;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 1px #ffd938b0;animation:selectedHalo .55s ease-out both}
+.sidebar .nav-item{position:relative}
+/* Lesson graduation asset trimmed to its actual non-transparent pixels. */
+.sidebar .nav-item[data-section="lessons"] img{height:28px;object-position:center;margin:0}
+/* The shell does not animate on route changes. Only the newly mounted view does. */
+.dashboard-content.view-transition>.module-panel,
+.dashboard-content.view-transition>.dash-hero{animation:contentReveal .3s cubic-bezier(.2,.7,.2,1) both}
+.dashboard-content.view-transition>.feature-grid .feature-card{animation:cardEnter .38s both;animation-delay:calc(var(--stagger,0)*35ms)}
+.content-refresh{animation:inPlaceSlide .32s cubic-bezier(.18,.84,.3,1) both!important}
+/* Press feedback is local to the pressed control. */
+button{position:relative}
+.tap-ripple{position:absolute!important;z-index:10;width:10px;height:10px;border-radius:100%;background:radial-gradient(circle,#ffffffb2 10%,#ffd45b8a 50%,transparent 72%);pointer-events:none;transform:translate(-50%,-50%) scale(0);animation:ripplePop .48s ease-out both!important}
+.nav-item:active img,.feature-card:active img{transform:scale(.92) rotate(-2deg)!important}
+.carousel-arrow:active{transform:translateY(-50%) scale(.88)!important}
+.nav-item.active img{filter:drop-shadow(0 3px 3px #b97b3a2e)}
+.language-choice.is-selected img{animation:languagePicked .4s ease both}
+.course-carousel .course-city{will-change:transform,opacity}
+.course-carousel .carousel-inner{will-change:transform,opacity}
+.quiz-option.correct{animation:answerCorrect .36s ease-out}
+.quiz-option.wrong{animation:answerWrong .28s ease-out}
+.flashcard.is-flipped{animation:flipMoment .44s ease-in-out both!important}
+.search-results{animation:popOpen .18s ease-out both}
+.search-results button{transition:background-color .2s,transform .2s}
+.search-results button:hover{background-color:#fff4c8;transform:translateX(3px)}
+.dash-grid{transition:grid-template-columns .3s cubic-bezier(.2,.75,.2,1)}
+.dash-grid.nav-hidden .sidebar{display:none}
+/* The static header and sidebar are unaffected by .view-transition. */
+@keyframes navFocusBounce{0%{transform:scale(.88) translateY(2px)}55%{transform:scale(1.15) translateY(-2px)}100%{transform:scale(1) translateY(0)}}
+@keyframes selectedHalo{0%{opacity:.85;transform:scale(.86)}100%{opacity:0;transform:scale(1.13)}}
+@keyframes contentReveal{from{opacity:.65;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes inPlaceSlide{from{opacity:.6;transform:translateX(18px) scale(.98)}to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes ripplePop{0%{transform:translate(-50%,-50%) scale(0);opacity:.8}100%{transform:translate(-50%,-50%) scale(15);opacity:0}}
+@keyframes languagePicked{0%{transform:rotate(-10deg) scale(.9)}55%{transform:rotate(4deg) scale(1.08)}100%{transform:rotate(0) scale(1)}}
+@keyframes answerCorrect{0%,100%{transform:scale(1)}45%{transform:scale(1.02);box-shadow:0 0 0 3px #a6db8b88}}
+@keyframes answerWrong{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@keyframes flipMoment{0%{transform:perspective(750px) rotateY(0deg)}48%{transform:perspective(750px) rotateY(90deg)}100%{transform:perspective(750px) rotateY(0deg)}}
+/* User motion preferences supersede all effects, including important ones. */
+@media(prefers-reduced-motion:reduce){
+ .sidebar,.dash-header,.sidebar .nav-item,.sidebar .nav-item.nav-selected img,.dashboard-content.view-transition>*,.dashboard-content.view-transition>.feature-grid .feature-card,.content-refresh,.tap-ripple,.quiz-option,.flashcard.is-flipped,.language-choice.is-selected img{animation:none!important;transition:none!important}
+ .dash-grid{transition:none!important}
+}
+/* Prevent the oversized decorative ellipse from causing horizontal scroll. */
+.dashboard-screen:after{left:0!important;width:100%!important;transform:none!important}
+.dashboard-screen:after{display:none!important}
+.feature-card span{max-width:100%;overflow-wrap:anywhere;text-align:center}
+@media(max-width:350px){
+ .feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .feature-card{min-height:90px}
+ .feature-card img{width:min(80%,63px);height:43px}
+ .feature-card span{font-size:9px;line-height:1.2}
+}

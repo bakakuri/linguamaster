@@ -1,0 +1,11 @@
+{
+  "total_words": 6938,
+  "flagged_words": 3300,
+  "flags": {
+    "foreign_ka_phonetic": 66,
+    "generic_example": 1684,
+    "missing_example_phonetic": 1899
+  },
+  "reviewed_examples": 12,
+  "scope": "user-provided lexicon; independent Goethe/CEFR validation not performed"
+}

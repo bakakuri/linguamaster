@@ -1,0 +1,16 @@
+/* V14.5: settings-only device diagnostics; no changes to header/nav/banner. */
+.study-settings .lm-diag-help{font-size:13px;color:#6d5747;line-height:1.6;margin:4px 0 11px}
+.study-settings .lm-diag-actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 10px}
+.study-settings .lm-diag-actions button{min-height:44px;white-space:normal;font-weight:750}
+.study-settings .lm-diag-status{font-size:12px;font-weight:700;margin:8px 0;color:#68441e}
+.study-settings .lm-diag-results{display:grid;gap:8px}
+.study-settings .lm-diag-row{display:grid;gap:3px;padding:10px 12px;border:1px solid #e8dcc0;border-radius:13px;background:#fffdf7;font-size:12px;line-height:1.4;color:#524237;overflow-wrap:anywhere}
+.study-settings .lm-diag-row b{font-size:13px;color:#382b22}
+.study-settings .lm-diag-ok{border-left:4px solid #48ad61}
+.study-settings .lm-diag-warning{border-left:4px solid #e8aa23}
+.study-settings .lm-diag-error{border-left:4px solid #dd6f56}
+.study-settings .lm-diag-report{display:block;width:100%;min-height:140px;max-height:250px;resize:vertical;font-size:12px;background:#fffcf7;border:1px solid #dccaa5;border-radius:10px;padding:10px;box-sizing:border-box}
+.study-settings .lm-diag-report[hidden]{display:none!important}
+@media(max-width:360px){.study-settings .lm-diag-actions{gap:6px}.study-settings .lm-diag-actions button{font-size:12px;padding:7px 10px}}
+
+.lm-lesson-page .lm-source-note{display:block;padding:5px 8px;border-left:3px solid #dbb959;border-radius:5px;background:#fff6d9;color:#6d542b;font-size:11px;line-height:1.5;margin-top:6px}

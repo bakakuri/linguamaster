@@ -1,0 +1,5 @@
+/* V11: 15% taller vocabulary flip-card, relative to V10.1. */
+.vocab-flashcard{height:210px!important}
+@media(max-width:760px){.vocab-flashcard{height:184px!important}}
+@media(max-width:460px){.vocab-flashcard{height:173px!important}}
+@media(max-width:350px){.vocab-flashcard{height:173px!important}}

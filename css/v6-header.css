@@ -1,0 +1,46 @@
+/* Shared authenticated header. One DOM instance persists across pages. */
+.dashboard-screen{overflow:visible!important}
+.dashboard-frame{max-width:1200px}
+.dash-header{
+ position:sticky!important;top:4px;z-index:150;
+ min-height:57px;padding:5px 9px!important;margin:0 0 9px!important;
+ background:linear-gradient(118deg,rgba(255,252,255,.96),rgba(255,251,231,.95));
+ border:1px solid #fff;border-radius:27px;box-shadow:0 5px 18px #976b3b2b;
+ animation:none!important;
+}
+.dash-header>.icon-round{width:47px;height:47px;border:2px solid white;box-shadow:0 4px 13px #7b50332b}
+.dash-header .logo-lockup{position:relative;gap:5px;text-decoration:none;overflow:visible}
+.dash-header .logo-lockup img{width:46px;height:47px;object-fit:contain;flex:none}
+.dash-header .brand-text{
+ display:inline-block;position:relative;font-size:clamp(26px,3vw,37px)!important;
+ line-height:1.08;letter-spacing:-1px!important;font-weight:1000;
+}
+.dash-header .brand-text:after{
+ content:"";height:4px;border-radius:70%;background:linear-gradient(90deg,#ffd324,#ffb000);
+ position:absolute;left:13%;right:1%;bottom:-8px;transform:rotate(-2deg);
+}
+.dash-head-tools{gap:7px}
+.dash-head-tools .language-trigger{background:linear-gradient(#fff,#fff9f1);border:2px solid white;box-shadow:0 5px 11px #87674429}
+.dash-head-tools .icon-round{background:#fff;border:2px solid white}
+.dash-head-tools .avatar{border:3px solid #ffcf34;box-shadow:inset 0 0 0 2px #fff,0 3px 9px #85612240}
+.sidebar{top:73px!important;max-height:calc(100dvh - 81px);overflow:auto!important;animation:none!important}
+@media(max-width:760px){
+ .dashboard-screen{padding:6px 5px 40px}
+ .dash-header{min-height:53px;padding:4px 5px!important;border-radius:24px}
+ .dash-header>.icon-round{width:42px;height:42px}
+ .dash-header .logo-lockup img{width:35px;height:36px}
+ .dash-header .brand-text{font-size:clamp(19px,5.9vw,25px)!important;letter-spacing:-.7px!important}
+ .dash-header .brand-text:after{height:3px;bottom:-5px}
+ .dash-head-tools{gap:3px}
+ .sidebar{top:67px!important;max-height:calc(100dvh - 72px)}
+ .dash-grid{grid-template-columns:58px minmax(0,1fr);gap:6px}
+ .nav-item{height:45px;min-height:45px}
+}
+@media(max-width:350px){
+ .dash-header .brand-text{font-size:18px!important}
+ .dash-header .logo-lockup img{width:29px;height:31px}
+ .dash-head-tools{gap:2px}
+ .dash-grid{grid-template-columns:52px minmax(0,1fr);gap:5px}
+ .sidebar{padding:4px 1px 6px}
+ .sidebar .nav-item span{font-size:7.4px}
+}

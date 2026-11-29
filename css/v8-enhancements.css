@@ -1,0 +1,84 @@
+/* V8: scoped compact vocabulary card and common lesson-style banner for other internal pages. */
+.vocab-flashcard{height:clamp(178px,21vw,259px)}
+.vocab-card-top{min-height:37px;padding:3px 9px 0}
+.vocab-counter{padding:4px 9px;font-size:clamp(10px,1.2vw,13px)}
+.vocab-speaker{width:39px;height:39px}
+.vocab-favorite{width:35px;height:35px}
+.vocab-card-body{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:2px 10px}
+.vocab-word-display{height:auto;min-height:100%;gap:4px;padding:5px 0}
+.vocab-word-title{font-size:clamp(22px,3.2vw,38px);line-height:1.09}
+.vocab-word-title.vocab-word-ka{font-size:clamp(21px,2.9vw,34px)}
+.vocab-pronunciation{font-size:clamp(10px,1.35vw,14px);min-height:0;line-height:1.1;overflow-wrap:anywhere;color:#766155}
+.vocab-foreign-example{font-size:clamp(11px,1.7vw,16px);line-height:1.18}
+.vocab-example-phonetic{font-size:clamp(9px,1.18vw,12px);line-height:1.15;color:#726159;font-weight:600;overflow-wrap:anywhere;text-wrap:balance}
+.vocab-translation-hint{font-size:10px;margin:3px 0 0;color:#776457}
+.vocab-card-foot{height:30px;min-height:30px;padding:0 9px 5px}
+.vocab-card-meta{display:flex;align-items:center;gap:6px;min-width:0;width:100%;font-size:clamp(10px,1.3vw,13px);font-weight:850}
+.vocab-category-label{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#654321;max-width:72%}
+.vocab-level-badge{display:inline-flex;align-items:center;justify-content:center;color:#5c360c;background:#fff0bb;border:1px solid #e7b246;border-radius:8px;min-width:28px;padding:2px 6px;font-weight:950}
+.vocab-actions{grid-template-columns:1fr 1.28fr 1fr;gap:7px}
+.vocab-action{white-space:normal;text-align:center;line-height:1.1;font-size:clamp(11px,1.32vw,14px);min-height:51px}
+.vocab-action-learn{background:linear-gradient(170deg,#d5ffab 0%,#76db4c 44%,#35b729 100%);border:2px solid #edfcd9;color:#184c16;box-shadow:0 4px 0 #248d22,0 8px 16px #368f3844;font-weight:950;transition:transform .2s,filter .2s}
+.vocab-action-learn.is-known{background:linear-gradient(#dffed6,#a1eb79);box-shadow:0 3px 0 #408e3a}
+.vocab-action-learn img{width:24px;height:24px}
+.vocab-action-learn:active{transform:scale(.96)}
+.vocab-action-next{background:linear-gradient(#fff,#fff9f1);padding:6px 8px;min-height:51px}
+.vocab-action-next img{width:24px;height:24px}
+/* Same banner markup and image assets as the lessons page. Other screens get a banner above their original content. */
+.internal-page{display:grid;gap:12px;min-width:0;padding-bottom:23px}
+.internal-page .lesson-banner{position:relative;isolation:isolate;overflow:hidden;background:#fff7e8;min-height:0;height:clamp(175px,25vw,300px);border-radius:24px;box-shadow:0 7px 19px #8c6e432d}
+.internal-page .lesson-banner-city{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;opacity:.9;filter:saturate(.83) contrast(.89);mask-image:none;-webkit-mask-image:none}
+.internal-page .lesson-banner-glass{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(255,251,232,.51),rgba(255,251,236,.48) 37%,rgba(255,251,243,.6) 60%,rgba(255,252,246,.83) 84%,rgba(255,254,249,.91))}
+.internal-page .lesson-banner-corner-flag{position:absolute;z-index:4;top:0;left:0;width:clamp(166px,52%,315px);height:auto;max-height:79%;object-fit:contain;object-position:top left;opacity:1;clip-path:none;border:0;border-radius:0;filter:drop-shadow(1px 6px 4px #46261542);animation:none;pointer-events:none}
+.internal-page .lesson-banner-girl{z-index:3;right:-1%;width:47%;height:116%;object-fit:contain;object-position:bottom right;animation:lessonMascotFloat 5s ease-in-out infinite}
+.internal-page .lesson-banner-copy{z-index:5;left:4%;bottom:15%;display:flex;align-items:center;gap:8px;max-width:61%;text-shadow:0 1px 2px white,0 2px 7px #fffaf5}
+.internal-page .lesson-banner-copy .lesson-heading-book{width:58px;height:58px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px #8660342f)}
+.internal-page .lesson-banner-copy h1{font-size:clamp(23px,3.2vw,37px);line-height:1.13}
+.internal-page .lesson-banner-copy p{font-size:clamp(11px,1.55vw,16px);margin-top:4px;line-height:1.25;font-weight:760}
+.internal-page .internal-content{margin-top:0;min-height:230px}
+@media(max-width:760px){
+ .vocab-flashcard{height:193px}
+ .internal-page .lesson-banner{height:175px}
+ .internal-page .lesson-banner-copy .lesson-heading-book{width:44px;height:44px}
+ .internal-page .lesson-banner-copy h1{font-size:clamp(21px,4vw,29px)}
+ .internal-page .lesson-banner-copy p{font-size:12px}
+}
+@media(max-width:460px){
+ .vocab-flashcard{height:187px;border-radius:21px;border-width:2px}
+ .vocab-card-top{min-height:32px;padding:2px 6px 0}
+ .vocab-counter{font-size:9px;padding:3px 6px}
+ .vocab-speaker{width:32px;height:32px}
+ .vocab-favorite{width:30px;height:30px}
+ .vocab-word-display{gap:3px;padding:3px 1px}
+ .vocab-word-title{font-size:clamp(19px,5.5vw,24px)}
+ .vocab-word-title.vocab-word-ka{font-size:clamp(19px,5.3vw,23px)}
+ .vocab-pronunciation{font-size:clamp(9px,2.6vw,11px)}
+ .vocab-foreign-example{font-size:clamp(10px,2.8vw,12px)}
+ .vocab-example-phonetic{font-size:clamp(8px,2.15vw,9px)}
+ .vocab-card-foot{height:28px;min-height:28px;padding:0 6px 3px}
+ .vocab-card-meta{font-size:10px}
+ .vocab-translation-hint{font-size:9px}
+ .vocab-actions{gap:4px}
+ .vocab-action{min-height:44px;font-size:clamp(8.4px,2.35vw,11px);gap:2px;padding:4px 3px}
+ .vocab-action img{width:17px;height:18px}
+ .vocab-action-next{min-height:44px}
+ .vocab-action-next img{width:16px;height:16px}
+ .internal-page{gap:9px}
+ .internal-page .lesson-banner{height:166px;border-radius:20px}
+ .internal-page .lesson-banner-corner-flag{width:clamp(142px,55%,228px);max-height:82%}
+ .internal-page .lesson-banner-girl{right:-1%;height:112%;width:47%}
+ .internal-page .lesson-banner-copy{left:4%;bottom:17%;gap:3px;max-width:64%}
+ .internal-page .lesson-banner-copy .lesson-heading-book{width:29px;height:35px}
+ .internal-page .lesson-banner-copy h1{font-size:clamp(17px,5.2vw,22px)}
+ .internal-page .lesson-banner-copy p{font-size:clamp(9px,2.6vw,11px);margin-top:3px}
+ .internal-page .internal-content{min-height:180px}
+}
+@media(max-width:350px){
+ .vocab-flashcard{height:183px}
+ .vocab-word-title{font-size:19px}
+ .vocab-actions{gap:3px}
+ .vocab-action{font-size:8px}
+ .internal-page .lesson-banner{height:150px}
+ .internal-page .lesson-banner-corner-flag{width:140px}
+}
+@media(prefers-reduced-motion:reduce){.vocab-page *, .internal-banner *{animation:none!important;transition:none!important}}

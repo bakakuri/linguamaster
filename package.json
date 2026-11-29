@@ -1,0 +1,15 @@
+{
+  "name": "linguaos",
+  "version": "19.1.0",
+  "private": true,
+  "description": "LinguaOS — Georgian-language PWA for learning foreign languages (Vanilla JS + Supabase)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/run-all.mjs",
+    "test:list": "node tests/run-all.mjs --list",
+    "serve": "python3 -m http.server 8080"
+  }
+}

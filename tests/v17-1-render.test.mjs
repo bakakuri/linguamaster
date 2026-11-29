@@ -12,7 +12,13 @@ const snapshots={language:'de',learned:40,favorites:8,lessons:{A1:5},exercises:1
 const admin=await load('../js/pages/admin-v171.js',{
  '../core/data.js':{escapeHTML:html},
  '../core/admin-api-v171.js':{isAdmin:()=>true,isOwner:()=>true,adminRoleName:()=> 'owner',readOverrides:async()=>[],writeOverride:async()=>{},deleteOverride:async()=>{},getProfiles:async()=>[],updateProfile:async()=>{}},
- '../data/german-course.js':{ensureGermanLevel:async()=>{},germanCurriculum:()=>({label:'A1'}),germanLesson:()=>({title:'hello'}),germanVocabulary:()=>[],refreshGermanOverrides:async()=>{}}
+ '../data/german-course.js':{ensureGermanLevel:async()=>{},germanCurriculum:()=>({label:'A1'}),germanLesson:()=>({title:'hello'}),germanVocabulary:()=>[],refreshGermanOverrides:async()=>{}},
+ // V19.1: dependencies added by V17.5–V19.0 admin tooling.
+ '../core/owner-console-v175.js':{ownerMetrics:async()=>({}),ownerUsers:async()=>[],ownerSetRole:async()=>{},ownerAudit:async()=>[],ownerEdits:async()=>[],ownerSystemHealth:async()=>({})},
+ '../core/site-control-v175.js':{siteConfig:()=>({brand_name:'LinguaOS',tagline:'',announcement:'',accent:'#ffcc27',motion:'full',features:{}}),saveSiteConfig:async()=>{},featureKeys:['lessons','words']},
+ '../core/supabase.js':{remoteUser:()=>({id:'owner'})},
+ '../core/studio-service-v188.js':{updateAccountBan:async()=>{}},
+ './admin-studio-v188.js':{renderStudioPane:()=>'<div class="v188-studio"></div>',studioInit:async()=>{},studioAction:async()=>{}}
 });
 assert.match(admin.renderAdmin(),/admin-kind/);
 assert.match(admin.renderAdmin(),/admin-users/);
@@ -27,7 +33,8 @@ const achievements=await load('../js/pages/achievements.js',{
 const content=achievements.renderAchievements();assert.match(content,/v171-level-panel/);assert.match(content,/v171-mission-panel/);assert.match(content,/daily/);
 const progress=await load('../js/pages/progress.js',{
  './achievements.js':{achievementSnapshot:()=>({earned:1})},
- '../core/progress-sync.js':{progressSnapshot:()=>snapshots,overallProgress:()=>12,levelProgress:()=>10,progressStreak:()=>2},
+ '../core/progress-sync.js':{progressSnapshot:()=>snapshots,overallProgress:()=>12,levelProgress:()=>10,progressStreak:()=>2,
+  localDay:()=>new Date().toISOString().slice(0,10),shiftDay:(d,n)=>{const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}},
  '../data/curriculum-totals.js':{totalLessonCount:467},
  '../core/learning-mistakes.js':{attemptHistory:()=>[{level:'A1',is_correct:false,item_kind:'grammar',item_key:'<test>',occurred_at:'2026-11-29T11:10:00Z'}]},
  '../core/store.js':{selectedLanguage:()=> 'de'},

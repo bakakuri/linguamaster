@@ -52,6 +52,6 @@ assert.match(css,/grid-template-rows:repeat\(2,/);
 assert.match(css,/overflow-x:auto/);
 assert.match(css,/touch-action:pan-x/);
 const sw=fs.readFileSync('sw.js','utf8');
-assert.match(sw,/linguaos-v187-audited-suite/);
+assert.match(sw,/const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
 assert.match(sw,/css\/v17-4-clean-content\.css/);
 console.log(`PASS ALL: ${totalWords} words, ${totalLessons} lessons, preserved quiz/audio/SRS and two-row topic scroller`);

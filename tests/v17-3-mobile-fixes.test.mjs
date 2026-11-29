@@ -38,7 +38,7 @@ for(const [lv] of Object.entries(expected)){
 }
 const base=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('css/v17-3-mobile-fixes.css','utf8'),sw=fs.readFileSync('sw.js','utf8');
 assert.ok(base.includes('css/v17-3-mobile-fixes.css'));
-assert.ok(sw.includes('linguaos-v175-owner-motion'));
+assert.ok(sw.includes('linguaos-v188-studio-pro'));
 assert.ok(sw.includes('./css/v17-3-mobile-fixes.css'));
 assert.ok(css.includes('var(--v173-card-height'));
 assert.ok(fs.readFileSync('js/app.js','utf8').includes('fitVocabularyCard(app)'));

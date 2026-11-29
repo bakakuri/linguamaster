@@ -4,7 +4,7 @@
 import {enqueue,pending,flush,conflicts,commitConflictDecision,writeSnapshot,readSnapshot,refreshOutboxStatus} from './offline-outbox.js';
 import {scheduleSrs} from './srs.js';
 export const SUPABASE_URL='https://ezqyjcfngcpfeikzdqcu.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_gzugaeifjx3KWqJbtccWhw_MOyicjhV';
+export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_2ey5iQiT-bSGJyyvVt6n4w_-qzUblBb';
 const DB='linguamaster-auth-v14';
 let session=null;
 let user=null;
@@ -97,7 +97,9 @@ export async function flushOutbox(){
   // Do not replay a previous user's outbox with the current user's credentials.
   if(user?.id!==owner||op.owner!==owner)throw Error('Wrong account for queued operation');
   const migrated=await safeLegacyMutations(op,owner);
+  if(user?.id!==owner)throw Error('Account changed during sync');
   for(const item of migrated??[op]){
+   if(user?.id!==owner)throw Error('Account changed during sync');
    if(item.table==='rpc/lm_set_word_favorite'){
     const lang=item.body?.p_language,id=item.body?.p_word_id;
     const rows=await query('lm_word_progress',{filter:
@@ -105,8 +107,10 @@ export async function flushOutbox(){
     throw conflictError('ძველი ვერსიის რჩეულის ცვლილებას დადასტურება სჭირდება',
      {favorite:!!rows?.[0]?.favorite,revision:Number(rows?.[0]?.favorite_revision)||0});
    }
+   if(user?.id!==owner)throw Error('Account changed before sync request');
    const answer=await query(item.table,
     {method:item.method,filter:item.filter,body:item.body,prefer:item.prefer});
+   if(user?.id!==owner)throw Error('Account changed after sync response');
    if(item.table==='rpc/lm_set_word_favorite_v2'){
     const lang=item.body.p_language,id=item.body.p_word_id;
     if(answer?.status==='conflict'){
@@ -117,6 +121,7 @@ export async function flushOutbox(){
     favoriteRevisions.set(favoriteKey(lang,id),Number(answer.revision)||0);
    }
   }
+  if(user?.id!==owner)throw Error('Account changed after sync request');
   const lang=op.body?.p_language||op.body?.language;
   if(lang)touched.add(lang);
  }));
@@ -275,19 +280,29 @@ async function refreshSession(){
  });
  try{return await refreshPromise}finally{refreshPromise=null}
 }
-async function accessToken(){
+export async function accessToken(){
  if(!session?.access_token)throw Error('ანგარიშში შესვლა აუცილებელია');
  if((session.expires_at||0)*1000<Date.now()+30000)await refreshSession();
  return session.access_token;
 }
 async function query(table,{method='GET',filter='',body,prefer}={}){
+ const account=user?.id||null;
  const token=await accessToken();
+ if(account!==user?.id)throw Error('Account changed before REST request');
  const headers=prefer?{Prefer:prefer}:{};
- try{return await request('/rest/v1/'+table+filter,{method,body,token,headers})}
- catch(e){
-  // JWT has expired unexpectedly. Refresh and retry once.
+ try{
+  const result=await request('/rest/v1/'+table+filter,{method,body,token,headers});
+  if(account!==user?.id)throw Error('Account changed after REST response');
+  return result;
+ }catch(e){
+  // Retry expired JWT at most once, and NEVER with a different account's JWT.
+  if(account!==user?.id)throw Error('Account changed during REST request');
   if(/JWT expired|invalid jwt|token is expired/i.test(e.message)){
-   await refreshSession();return request('/rest/v1/'+table+filter,{method,body,token:session.access_token,headers});
+   await refreshSession();
+   if(account!==user?.id)throw Error('Account changed before REST retry');
+   const result=await request('/rest/v1/'+table+filter,{method,body,token:session.access_token,headers});
+   if(account!==user?.id)throw Error('Account changed after REST retry');
+   return result;
   }
   throw e;
  }
@@ -330,6 +345,7 @@ export async function initializeSupabase(){
  if(user){updateOutboxStatus();flushOutbox().catch(()=>{})}
  return {user,profile};
 }
+export function currentAccessToken(){return session?.access_token||null}
 export function remoteUser(){return user}
 export function remoteProfile(){return profile}
 export function isRecoveryMode(){return sessionStorage.getItem('linguamaster-password-recovery')==='1'&&!!user}
@@ -372,16 +388,20 @@ export async function logoutSupabase(){
 }
 export async function loadProfile(){
  if(!user)return null;
+ const expectedOwner=user.id;
  const rows=await query('lm_profiles',{filter:'?select=*&user_id=eq.'+encodeURIComponent(user.id)});
- if(rows?.length){profile=rows[0];await writeSnapshot(user.id,'profile',profile).catch(()=>{});return profile}
+ if(user?.id!==expectedOwner)return null;
+ if(rows?.length){profile=rows[0];await writeSnapshot(expectedOwner,'profile',profile).catch(()=>{});return profile}
  const initial={user_id:user.id,display_name:String(user.user_metadata?.display_name||user.email?.split('@')[0]||'მოსწავლე').slice(0,120),target_language:'de',current_level:'A1',daily_goal:15};
  const added=await query('lm_profiles',{method:'POST',body:initial,prefer:'return=representation'});
+ if(user?.id!==expectedOwner)return null;
  profile=added?.[0]||initial;
- await writeSnapshot(user.id,'profile',profile).catch(()=>{});
+ await writeSnapshot(expectedOwner,'profile',profile).catch(()=>{});
  return profile;
 }
 export async function saveProfile(changes){
  if(!user)return;
+ const expectedOwner=user.id;
  const allowed={};
  if(validLanguages.has(changes.target_language))allowed.target_language=changes.target_language;
  if(['A1','A2','B1','B2','C1','C2'].includes(changes.current_level))allowed.current_level=changes.current_level;
@@ -389,7 +409,9 @@ export async function saveProfile(changes){
  if(!Object.keys(allowed).length)return;
  const updated={...profile,...allowed,user_id:user.id,updated_at:new Date().toISOString()};
  await writeSnapshot(user.id,'profile',updated);
- await queueWrites([{table:'lm_profiles',method:'PATCH',filter:'?user_id=eq.'+encodeURIComponent(user.id),body:{...allowed,updated_at:updated.updated_at}}]);
+ if(user?.id!==expectedOwner)throw Error('Account changed before profile save');
+ await queueWrites([{table:'lm_profiles',method:'PATCH',filter:'?user_id=eq.'+encodeURIComponent(expectedOwner),body:{...allowed,updated_at:updated.updated_at}}]);
+ if(user?.id!==expectedOwner)throw Error('Account changed after profile save');
  profile=updated;return profile;
 }
 export async function fetchWordProgress(language){
@@ -405,6 +427,7 @@ export async function fetchWordProgress(language){
   if(!connectionFailure(e))throw e;
   all=await readSnapshot(owner,'words:'+language)||[];
  }
+ if(user?.id!==owner)throw Error('Account changed during word progress fetch');
  const map=new Map(all.map(row=>[row.word_id,{...row}]));
  for(const row of all)favoriteRevisions.set(favoriteKey(language,row.word_id),Number(row.favorite_revision)||0);
  for(const item of await pending(owner)){
@@ -424,6 +447,7 @@ export async function fetchWordProgress(language){
    map.set(id,{...previous,...scheduleSrs(previous,Number(body.grade),Number.isFinite(at)?at:Date.now())});
   }
  }
+ if(user?.id!==owner)throw Error('Account changed after pending word progress merge');
  return [...map.values()];
 }
 export async function saveWordProgress(language,wordId,{learned,favorite}={}){
@@ -458,6 +482,7 @@ export async function fetchLessonProgress(language='de',level='A1'){
   rows=await query('lm_lesson_progress',{filter:`?select=level,lesson_id,progress_percent,completed_at&user_id=eq.${encodeURIComponent(owner)}&language=eq.${language}${level==='*'?'':'&level=eq.'+encodeURIComponent(level)}`})||[];
   await writeSnapshot(owner,'lessons:'+language+':'+level,rows).catch(()=>{});
  }catch(e){if(!connectionFailure(e))throw e;rows=await readSnapshot(owner,'lessons:'+language+':'+level)||[]}
+ if(user?.id!==owner)throw Error('Account changed during lesson progress fetch');
  const map=new Map(rows.map(row=>[row.level+':'+row.lesson_id,{...row}]));
  for(const op of await pending(owner)){
   if(!['lm_lesson_progress','rpc/lm_complete_lesson_once'].includes(op.table))continue;
@@ -468,6 +493,7 @@ export async function fetchLessonProgress(language='de',level='A1'){
   const row={...body,level:lv,lesson_id:id,progress_percent:100,completed_at:body.completed_at||op.created_at};
   map.set(lv+':'+id,{...map.get(lv+':'+id),...row});
  }
+ if(user?.id!==owner)throw Error('Account changed after lesson progress merge');
  return [...map.values()];
 }
 export async function completeLessonRemote(language,level,lessonNumber){
@@ -501,11 +527,13 @@ export async function fetchLessonAttempts(language='de'){
   if(!connectionFailure(error))throw error;
   all=await readSnapshot(owner,'attempts:'+language)||[];
  }
+ if(user?.id!==owner)throw Error('Account changed during attempt history fetch');
  const map=new Map(all.map(row=>[row.id,row]));
  for(const op of await pending(owner)){
   if(op.table!=='lm_lesson_attempts'||op.body?.language!==language)continue;
   map.set(op.body.id,op.body);
  }
+ if(user?.id!==owner)throw Error('Account changed after attempt history merge');
  return [...map.values()].sort((a,b)=>String(b.occurred_at).localeCompare(String(a.occurred_at)));
 }
 export async function saveLessonAttempt(row){
@@ -580,4 +608,18 @@ export async function fetchDailyGame(language='de') {
   if(e.httpStatus===404||e.errorCode==='PGRST202'||e.errorCode==='42P01')return null;
   throw e;
  }
+}
+
+// V18.8 Storage HTTP; uses the same refreshed JWT as the PostgREST client.
+export async function storageRequest(path,{method='GET',file,json,headers={}}={}){
+ const account=user?.id;const token=await accessToken();
+ if(account!==user?.id)throw Error('სესია შეიცვალა');
+ const target=SUPABASE_URL+'/storage/v1'+path;
+ const opts={method,headers:{apikey:SUPABASE_PUBLISHABLE_KEY,Authorization:'Bearer '+token,...headers}};
+ if(file)opts.body=file;
+ else if(json!==undefined){opts.headers['Content-Type']='application/json';opts.body=JSON.stringify(json)}
+ const reply=await fetch(target,opts);let data=null;try{data=await reply.json()}catch{}
+ if(account!==user?.id)throw Error('სესია შეიცვალა; ფაილის ოპერაცია ვერ დადასტურდა');
+ if(!reply.ok){const err=Error(String(data?.message||data?.error||'Media Storage request failed').slice(0,220));err.httpStatus=reply.status;throw err;}
+ return data;
 }

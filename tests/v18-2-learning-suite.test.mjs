@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict';
+import {webcrypto} from 'node:crypto';
+import fs from 'node:fs/promises';
+import {buildAdaptivePlan,buildPlacementExam,placementResult,weightWord,learningReadiness,dateUTC} from '../js/core/adaptive-learning-v176.js';
+import {summarizeAudio,acousticFeedback} from '../js/core/speech-acoustics-v179.js';
+import {encryptBackup,decryptBackup} from '../js/core/secure-backup-v181.js';
+
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
+const now=Date.UTC(2026,10,29);
+const words=Array.from({length:60},(_,i)=>({id:`de-${i}`,term:`Wort-${i}`,translation:`ქართული-${i}`}));
+const previous=[{word_id:'de-0',review_count:3,lapses:2,due_at:new Date(now-86400000).toISOString(),last_grade:0},
+ {word_id:'de-2',review_count:2,due_at:new Date(now+86400000).toISOString(),last_grade:3}];
+const mistakes=[{item_kind:'vocabulary',item_key:'de-1',is_correct:false,occurred_at:'2026-11-25T12:00:00Z'},
+ {item_kind:'vocabulary',item_key:'de-1',is_correct:false,occurred_at:'2026-11-26T12:00:00Z'},
+ {item_kind:'vocabulary',item_key:'de-1',is_correct:true,occurred_at:'2026-11-27T12:00:00Z'}];
+const plan=buildAdaptivePlan({words,progress:previous,attempts:mistakes,now,level:'A1',dailyGoal:15,lessonDone:4});
+assert.equal(plan.lessonSuggested,5);assert.equal(plan.level,'A1');assert(plan.review.some(x=>x.id==='de-0'));
+assert(plan.review.some(x=>x.id==='de-1'),'recent learner errors should be prioritised');
+assert(!plan.review.some(x=>x.id==='de-2'),'non-due reviews should not preempt due reviews');
+assert(plan.newWords.length>0&&plan.newWords.length<=12);assert.equal(new Set([...plan.review,...plan.newWords].map(x=>x.id)).size,plan.review.length+plan.newWords.length);
+assert.equal(dateUTC(now),'2026-11-29');assert(weightWord(words[0],previous[0],{},now)>weightWord(words[2],previous[1],{},now));
+const decks=Object.fromEntries(['A1','A2','B1','B2','C1','C2'].map(level=>[level,words]));
+const exam=buildPlacementExam(decks,3);assert.equal(exam.length,18);
+const allCorrect=Object.fromEntries(exam.map(x=>[x.id,x.answer]));
+const result=placementResult(exam,allCorrect);assert(result.complete);assert.equal(result.suggested,'C2');assert.equal(result.percent,100);
+const allBad=Object.fromEntries(exam.map(x=>[x.id,'incorrect value']));
+assert.equal(placementResult(exam,allBad).suggested,'A1');
+const partial=placementResult(exam,Object.fromEntries(exam.slice(0,3).map(q=>[q.id,q.answer])));assert(!partial.complete);
+assert(learningReadiness({vocab:{total:5,correct:4},grammar:{total:2,correct:2}}).passed);
+assert(!learningReadiness({vocab:{total:5,correct:3},grammar:{total:2,correct:2}}).passed);
+console.log('PASS adaptive selection, SRS priority, no duplicates, placement exam, lesson readiness');
+const zero=summarizeAudio(new Float32Array(8000),16000);assert.equal(zero.duration,.5);assert.equal(zero.voicedRatio,0);
+const sine=Float32Array.from({length:16000},(_,i)=>.25*Math.sin(i/16000*2*Math.PI*200));
+const analyzed=summarizeAudio(sine,16000);assert(analyzed.voicedRatio>90);assert(analyzed.duration===1);assert(analyzed.clipping===0);
+assert(acousticFeedback(zero).includes('სუსტად'));
+console.log('PASS local audio RMS, pauses, no fabricated phoneme score');
+const backup={schema:'linguaos-learning-snapshot-v182',owner:'11111111-1111-4111-8111-111111111111',language:'de',plan,attempts:mistakes};
+const encrypted=await encryptBackup(backup,'a-good-passphrase-15');assert.equal(encrypted.cipher,'AES-256-GCM');
+assert.deepEqual(await decryptBackup(encrypted,'a-good-passphrase-15'),backup);
+await assert.rejects(()=>decryptBackup(encrypted,'wrong-password'),/პაროლი/);
+await assert.rejects(()=>encryptBackup(backup,'weak'),/12/);
+assert(!JSON.stringify(encrypted).includes('Wort-'));
+console.log('PASS AES-GCM encrypted export/import, wrong-password resistance, no plaintext records');
+const root=new URL('../',import.meta.url);const app=await fs.readFile(new URL('js/app.js',root),'utf8');
+const sw=await fs.readFile(new URL('sw.js',root),'utf8');const index=await fs.readFile(new URL('index.html',root),'utf8');
+for(const s of ['learningCoachAction','learningCoachUpload','initLearningCoach'])assert(app.includes(s));
+assert(index.includes('v18-2-learning-hub.css'));
+for(const s of ['adaptive-learning-v176.js','offline-learning-v180.js','speech-acoustics-v179.js','secure-backup-v181.js','learning-coach-v182.js'])assert(sw.includes(s));
+assert(!sw.includes('supabase.co'));assert(sw.includes("if(request.method!=='GET')return"));
+console.log('PASS app event routing, offline worker assets, no API-response caching');

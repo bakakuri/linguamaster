@@ -1,0 +1,6 @@
+.mock-exam {padding:clamp(16px,3vw,28px);overflow-wrap:anywhere;}
+.mock-exam blockquote{border-inline-start:4px solid #e8b900;padding:14px;line-height:1.65;margin:14px 0;color:#32251b;background:#fffbea;border-radius:12px;}
+.mock-exam textarea{display:block;box-sizing:border-box;width:100%;font:inherit;line-height:1.55;border:1px solid #c9b86b;border-radius:14px;padding:14px;min-height:125px;resize:vertical;}
+.mock-exam .coach-options button[aria-pressed="true"]{outline:3px solid #be8f00;background:#fff1ad;}
+.mock-exam button{min-height:44px;}
+@media(prefers-reduced-motion:reduce){.mock-exam *{animation:none!important;transition:none!important}}

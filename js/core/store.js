@@ -45,10 +45,12 @@ export function levelUnlocked(level){
  return index===0||index>0&&levelCompletedCount(levels[index-1])>=lessonCount(levels[index-1]);
 }
 export async function reloadProgress(){
- if(!currentUser()){lessonProgress=0;completedByLevel=new Map();return 0}
+ const account=currentUser()?.id;
+ if(!account){lessonProgress=0;completedByLevel=new Map();return 0}
  const lang=targetLanguage;
  const rows=await fetchLessonProgress(lang,'*');
- if(lang!==targetLanguage)return lessonProgress;
+ // Ignore delayed progress replies when user or language changes mid-request.
+ if(lang!==targetLanguage||currentUser()?.id!==account)return lessonProgress;
  const levels=new Map();
  for(const row of rows.filter(x=>x.progress_percent===100)){
   if(!levels.has(row.level))levels.set(row.level,new Set());

@@ -1,0 +1,61 @@
+=== tests/v18-8-admin-studio.test.mjs ===
+PASS V18.8 lesson/exercise validation, matching, media MIME and imports, theme bounds, RLS schema and app integration
+=== tests/v17-5-owner-motion.test.mjs ===
+(node:52684) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS owner/editor/unauthorized navigation and 7 admin sections
+PASS site controls, animated UI, offline assets and non-destructive owner migration
+=== tests/v17-practice.test.mjs ===
+PASS SRS daily plan, 4-choice selection, sentence order and curated grammar banks
+(node:52695) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS B2 listening and speaking deck use source sentences and translations
+PASS speech recognition does not grade responses after account switch
+PASS 12-word daily SRS queue advances and preserves stable word identifiers
+PASS cloze, mistake correction and sentence-order gameplay with exact answer checking
+PASS hidden-reference listening quiz evaluates level-specific original sentence
+PASS vocabulary quiz uses real level-specific items and no fixed A1 label
+ALL V17.0 PRACTICE REGRESSIONS PASSED
+=== tests/v16-9-functional.test.mjs ===
+(node:52706) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS lesson completion language race: pinned server mutation and isolated new-language progress
+PASS empty vocabulary: category action does not dereference a missing word
+PASS account isolation: delayed prior-user vocabulary response ignored
+PASS request ordering: latest vocabulary snapshot wins
+PASS optimistic vocabulary write: stale refresh cannot erase an in-flight favorite
+PASS speech callback: stale recognition cannot score a later question
+PASS exercise language switch: mode and scores reset for the new language
+ALL V16.9 FUNCTIONAL REGRESSIONS PASSED
+=== tests/v18-2-learning-suite.test.mjs ===
+PASS adaptive selection, SRS priority, no duplicates, placement exam, lesson readiness
+PASS local audio RMS, pauses, no fabricated phoneme score
+PASS AES-GCM encrypted export/import, wrong-password resistance, no plaintext records
+PASS app event routing, offline worker assets, no API-response caching
+=== tests/v18-7-integrated.test.mjs ===
+PASS six CEFR mock exams, reading/listening autograde, writing/speaking manual
+PASS validated 16kHz PCM WAV, normalized provider phoneme response, no invented score
+PASS PWA cache version, account-scoped exam snapshots, cross-account sync guards
+=== tests/sync-v14-6.mjs ===
+PASS sign-in and profile, IndexedDB session
+PASS independent favorite/SRS, atomic review
+PASS offline persistence, transient failure, retry and atomic lesson
+PASS out-of-order device reviews, duplicate replay
+PASS server-version favorite CAS, idempotency, no SRS overwrite
+PASS concurrent lesson retries do not duplicate XP
+PASS 2-device conflict quarantined, other outbox records can continue
+PASS explicit human conflict resolution on server revision
+PASS legacy favorite is quarantined, review event preserved
+PASS progress fetch and sign-out
+ALL V14.6 INTEGRATION TESTS PASSED. RPC calls: 25
+=== tests/v18-9-session-race.test.mjs ===
+(node:52750) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS late response from account A cannot mutate account B state
+PASS late language response cannot mutate selected language progress
+PASS protected REST replay and account-scoped read guards present
+PASS byte-identical source datasets, images and Supabase source files: 230
+PASS German lexical records {'A1': 2133, 'A2': 691, 'B1': 1037, 'B2': 1087, 'C1': 1296, 'C2': 694}
+PASS source preservation; note runtime lessons also require curriculum validation tests
+PASS 135 SW assets HTTP 200, no Supabase API cache paths
+PASS JavaScript syntax on 114 JS/MJS modules

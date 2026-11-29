@@ -1,6 +1,7 @@
 export const A='assets/';
 export const features=[
  {id:'lessons',label:'გაკვეთილები',icon:'lessons'},
+ {id:'coach',label:'ჩემი გეგმა',icon:'lessons'},
  {id:'words',label:'ლექსიკა',icon:'words'},
  {id:'games',label:'ვარჯიშები',icon:'games'},
  {id:'trophy',label:'მიღწევები',icon:'trophy'},

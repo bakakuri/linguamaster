@@ -9,10 +9,16 @@ import {speakingAction} from './pages/study-speaking.js';
 import {quizAction} from './pages/study-quiz.js';
 import {grammarAction} from './pages/study-grammar.js';
 import {settingsAction,settingsLevelChange,settingsDailyGoalChange} from './pages/study-settings.js';
+import {initLearningCoach,learningCoachAction,learningCoachUpload} from './pages/learning-coach-v182.js';
+import {cancelAcousticCapture} from './core/speech-acoustics-v179.js';
 import {exerciseAction} from './pages/exercises.js';
 import {achievementAction} from './pages/achievements.js';
 import {initProgressDashboard,changeProgressRange} from './pages/progress.js';
 import {adminAction,adminControlChange} from './pages/admin-v171.js';
+import {studioAction} from './pages/admin-studio-v188.js';
+import {loadPublishedStudio,initStudioLearning,gradeStudioLearning,completeStudioLearning,dictateStudioQuestion} from './pages/studio-learning-v188.js';
+import {refreshSupport,sendSupport} from './pages/support-v188.js';
+import {loadTheme,applyTheme} from './core/studio-service-v188.js';
 import {loadSiteConfig,applySiteConfig,isFeatureEnabled} from './core/site-control-v175.js';
 import {startSiteMotion} from './core/motion-v175.js';
 import {isAdmin} from './core/admin-api-v171.js';
@@ -75,10 +81,10 @@ function toast(message){
  toastTimeout=setTimeout(()=>toastEl.classList.remove('show'),3000);
 }
 function actualSection(section){
- return (features.some(f=>f.id===section)&&isFeatureEnabled(section))||section==='home'||section==='lesson-detail'||(section==='admin'&&isAdmin())?section:'home';
+ return (features.some(f=>f.id===section)&&isFeatureEnabled(section))||section==='home'||section==='lesson-detail'||section==='studio-course'||section==='support'||(section==='admin'&&isAdmin())?section:'home';
 }
 function highlightNavigation(section){
- const selected=section==='lesson-detail'?'lessons':section;
+ const selected=['lesson-detail','studio-course'].includes(section)?'lessons':section;
  for(const button of app.querySelectorAll('.sidebar .nav-item')){
   const active=button.dataset.section===selected;
   const newlySelected=active&&!button.classList.contains('active');
@@ -91,6 +97,7 @@ function swapDashboardContent(section){
  const container=app.querySelector('#dashboard-content');
  if(!container)return;
  const previous=activeSection;
+ if(previous==='coach'&&section!=='coach')cancelAcousticCapture().catch(()=>{});
  activeSection=section;
  flip=false;quizAnswer='';
  // Replace only the view. The header, navigation, language menu and sidebar
@@ -104,6 +111,10 @@ function swapDashboardContent(section){
  applySiteConfig(app);
  if(section==='admin')adminAction('admin-dashboard',{},app).catch(e=>console.warn('Admin dashboard:',e.message));
  if(section==='progress')initProgressDashboard(container);
+ if(section==='lessons')loadPublishedStudio(container).catch(()=>{});
+ if(section==='studio-course')initStudioLearning(container).catch(()=>{});
+ if(section==='support')refreshSupport(container).catch(()=>{});
+ if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
  if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
  if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
  if(previous!==section)closeLanguageMenu();
@@ -126,6 +137,10 @@ function renderRoute(){
    applySiteConfig(app);
    if(section==='admin')adminAction('admin-dashboard',{},app).catch(e=>console.warn('Admin dashboard:',e.message));
    if(section==='progress')initProgressDashboard(app);
+   if(section==='lessons')loadPublishedStudio(app).catch(()=>{});
+   if(section==='studio-course')initStudioLearning(app).catch(()=>{});
+   if(section==='support')refreshSupport(app).catch(()=>{});
+   if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
    if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
    if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
   }else if(activeSection!==section){
@@ -203,6 +218,7 @@ function updateHomeLanguage(){
  animateSubsection(city);
 }
 function changeLanguage(code,{closeMenu=true}={}){
+ if(activeSection==='coach')cancelAcousticCapture().catch(()=>{});
  const next=languages.find(l=>l.code===code);
  if(!next||selectedLanguage()===code){if(closeMenu)closeLanguageMenu();return;}
  // Invalidate requests started for the previous language.
@@ -225,6 +241,7 @@ function changeLanguage(code,{closeMenu=true}={}){
    if(activeSection==='words')requestAnimationFrame(()=>fitVocabularyCard(app));
    animateSubsection(content.firstElementChild);
    if(activeSection==='progress')initProgressDashboard(content);
+   if(activeSection==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
   }
  }
  if(closeMenu)closeLanguageMenu();
@@ -312,6 +329,7 @@ app.addEventListener('click',async event=>{
   const content=app.querySelector('#dashboard-content');
   if(content&&activeSection==='lessons'){
    content.innerHTML=renderModule('lessons',false,'',moduleOptions());
+   loadPublishedStudio(content).catch(()=>{});
    animateSubsection(content.firstElementChild);
   }
   return;
@@ -325,6 +343,7 @@ app.addEventListener('click',async event=>{
  if(d.action?.startsWith('study-quiz-')){quizAction(d.action,d,app);return;}
  if(d.action?.startsWith('study-grammar-')){grammarAction(d.action,d,app);return;}
  if(d.action?.startsWith('study-settings-')){settingsAction(d.action,d,app);return;}
+ if(d.action?.startsWith('coach-')){await learningCoachAction(d.action,d,app);return;}
  if(d.action==='vocab-retry-load'){
   const account=currentUser()?.id,requested=germanLevel();button.disabled=true;
   try{await ensureGermanLevel(requested);
@@ -341,6 +360,15 @@ app.addEventListener('click',async event=>{
  if(d.action?.startsWith('exercise-')){const res=exerciseAction(d.action,d,app);if(res.message)toast(res.message);return;}
  if(d.action?.startsWith('achievement-')){achievementAction(d.action,d.award,app);return;}
  if(d.action?.startsWith('admin-')){await adminAction(d.action,d,app);return;}
+ if(d.action==='support-send'){await sendSupport(app);return;}
+ if(d.action?.startsWith('studio-')){
+   if(d.action==='studio-course-open'){nav('dashboard/studio-course/'+d.id);return;}
+   if(d.action==='studio-course-grade'){await gradeStudioLearning(app);return;}
+   if(d.action==='studio-course-complete'){await completeStudioLearning(app);return;}
+   if(d.action==='studio-course-dictate'){dictateStudioQuestion(Number(d.index));return;}
+   if(d.action==='studio-return-lessons'){nav('dashboard/lessons');return;}
+   await studioAction(d.action,d,app);return;
+ }
  if(d.answer){selectQuizAnswer(button);return;}
  if(d.reveal){
   const input=app.querySelector(`[name="${d.reveal}"]`);
@@ -415,13 +443,16 @@ app.addEventListener('click',async event=>{
    break;
   }
   case 'logout':await logout();
-  await loadSiteConfig();lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
+  await loadSiteConfig();await loadTheme().then(applyTheme).catch(()=>{});lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
    lessonLevel='A1';lessonNumber=1;nav('welcome');break;
   default:if(d.action?.startsWith('lesson-'))openSection('lesson-detail');
  }
 });
 
 app.addEventListener('change',async event=>{
+ if(event.target?.id==='coach-backup-upload'){
+  const file=event.target.files?.[0];if(file){try{await learningCoachUpload(file,app)}catch(e){toast('Backup ვერ აღდგა: '+e.message)}}return;
+ }
  if(adminControlChange(event.target,app))return;
  if(event.target?.id==='vocab-level-select'){
   const select=event.target,level=select.value,request=++vocabularyLoadSequence,account=currentUser()?.id;select.disabled=true;
@@ -505,7 +536,7 @@ app.addEventListener('submit',async event=>{
    nav('login');
   }else{
    await loginUser(v.email,v.password);
-   await loadSiteConfig();
+   await loadSiteConfig();await loadTheme().then(applyTheme).catch(()=>{});
    lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
    const preferredLevel=remoteProfile()?.current_level||'A1';
    lessonLevel=levelUnlocked(preferredLevel)?preferredLevel:'A1';
@@ -595,6 +626,7 @@ document.addEventListener('linguamaster-resume-refresh',()=>{
    content.innerHTML=renderModule('lessons',false,'',moduleOptions());
    const list=content.querySelector('.lesson-list');if(list)list.scrollTop=oldScroll;
    const modal=content.querySelector('#lessons-syllabus');if(modal&&showSyllabus)modal.hidden=false;
+   loadPublishedStudio(content).catch(()=>{});
   }).catch(e=>console.warn('Lesson refresh:',e.message));
  }
  if(['progress','trophy','goal','home'].includes(activeSection))
@@ -624,7 +656,7 @@ document.addEventListener('linguamaster-external-session-changed',()=>{
 });
 initStore().then(async user=>{
  if(user){
-  await loadSiteConfig();
+  await loadSiteConfig();await loadTheme().then(applyTheme).catch(()=>{});
   const preferredLevel=remoteProfile()?.current_level||'A1';
   lessonLevel=levelUnlocked(preferredLevel)?preferredLevel:'A1';
   if(selectedLanguage()==='de')await ensureGermanLevel(germanLevel()).catch(e=>console.warn('German content:',e.message));
@@ -636,3 +668,6 @@ initStore().then(async user=>{
 if('serviceWorker' in navigator && (window.isSecureContext||location.hostname==='localhost'||location.hostname==='127.0.0.1')){
  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Offline worker:',e.message)));
 }
+
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAcousticCapture().catch(()=>{})});
+window.addEventListener('pagehide',()=>cancelAcousticCapture().catch(()=>{}));

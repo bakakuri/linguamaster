@@ -9,7 +9,7 @@ const sameOwner=async job=>{
  return result;
 };
 export const ownerMetrics=()=>sameOwner(()=>adminQuery('rpc/lm_admin_metrics_v175',{method:'POST',body:{}}));
-export const ownerUsers=(offset=0)=>sameOwner(()=>adminQuery('rpc/lm_admin_users_v175',{method:'POST',body:{p_offset:Math.max(0,Math.floor(Number(offset)||0))}}));
+export const ownerUsers=(offset=0)=>sameOwner(()=>adminQuery('rpc/lm_admin_users_v190',{method:'POST',body:{p_offset:Math.max(0,Math.floor(Number(offset)||0))}}));
 export const ownerSetRole=(id,role)=>sameOwner(()=>{
  if(!/^[0-9a-f-]{36}$/i.test(id)||!['owner','editor','none'].includes(role))throw Error('როლი ან UUID არასწორია');
  return adminQuery('rpc/lm_admin_set_role_v175',{method:'POST',body:{p_user_id:id,p_role:role}});

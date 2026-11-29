@@ -4,6 +4,8 @@ import {isAdmin,isOwner,adminRoleName,readOverrides,writeOverride,deleteOverride
 import {ownerMetrics,ownerUsers,ownerSetRole,ownerAudit,ownerEdits,ownerSystemHealth} from '../core/owner-console-v175.js';
 import {siteConfig,saveSiteConfig,featureKeys} from '../core/site-control-v175.js';
 import {remoteUser} from '../core/supabase.js';
+import {updateAccountBan} from '../core/studio-service-v188.js';
+import {renderStudioPane,studioInit,studioAction} from './admin-studio-v188.js';
 import {ensureGermanLevel,germanCurriculum,germanLesson,germanVocabulary,refreshGermanOverrides} from '../data/german-course.js';
 const levels=['A1','A2','B1','B2','C1','C2'];
 const fields={
@@ -17,7 +19,7 @@ const status=(root,message,failed=false)=>{
  const node=workspace(root)?.querySelector('#admin-status');
  if(node){node.textContent=message;node.classList.toggle('is-error',failed)}
 };
-const tabLabels=[['overview','📊 მიმოხილვა'],['content','📚 სასწავლო მასალა'],['edits','📝 რედაქციები'],['users','👥 მომხმარებლები'],['settings','🎨 საიტი'],['audit','🕒 ისტორია'],['system','🛡️ სისტემა']];
+const tabLabels=[['overview','📊 მიმოხილვა'],['content','📚 სასწავლო მასალა'],['edits','📝 რედაქციები'],['users','👥 მომხმარებლები'],['settings','🎨 საიტი'],['audit','🕒 ისტორია'],['system','🛡️ სისტემა'],['studio','🧰 Studio Pro']];
 const featuresGe={lessons:'გაკვეთილები',words:'ლექსიკა',games:'სავარჯიშოები',listen:'მოსმენა',speak:'საუბარი',grammar:'გრამატიკა',quiz:'ქვიზი',trophy:'მიღწევები'};
 export function renderAdmin(){
  if(!isAdmin())return '<section class="v171-admin"><h2>წვდომა შეზღუდულია</h2><p>ადმინისტრატორის უფლებები საჭიროა.</p></section>';
@@ -26,7 +28,7 @@ export function renderAdmin(){
  <header class="v175-admin-hero"><span class="v175-eyebrow">LINGUAOS CONTROL CENTER · ${owner?'OWNER':'EDITOR'}</span>
  <h2>🛠️ მართვის ცენტრი</h2><p>კურსები, გაკვეთილები, სიტყვები, მომხმარებლები, ვიზუალური პარამეტრები, სტატისტიკა და ცვლილებების ისტორია — ერთ ადგილას.</p></header>
  <div class="v175-admin-tabs" role="tablist" aria-label="ადმინისტრაციის განყოფილებები">
- ${tabLabels.filter(([id])=>owner||['content','edits'].includes(id)).map(([id,title])=>`<button type="button" role="tab" data-action="admin-tab" data-tab="${id}" aria-selected="${id===(owner?'overview':'content')}">${title}</button>`).join('')}</div>
+ ${tabLabels.filter(([id])=>owner||['content','edits','studio'].includes(id)).map(([id,title])=>`<button type="button" role="tab" data-action="admin-tab" data-tab="${id}" aria-selected="${id===(owner?'overview':'content')}">${title}</button>`).join('')}</div>
  <p id="admin-status" role="status" aria-live="polite">${owner?'მიმოხილვის ჩატვირთვა შეგიძლიათ ↻ ღილაკით.':'სასწავლო მასალის მართვა ხელმისაწვდომია.'}</p>
  <div class="v175-panel" data-admin-pane="overview" ${owner?'':'hidden'}>
   <div class="v175-panel-head"><h3>📊 მიმდინარე მდგომარეობა</h3><button type="button" class="text-button" data-action="admin-refresh">↻ განახლება</button></div>
@@ -51,6 +53,7 @@ export function renderAdmin(){
  <div id="admin-settings-form"></div></div>
  <div class="v175-panel" data-admin-pane="audit" hidden><div class="v175-panel-head"><h3>🕒 ადმინისტრაციული ცვლილებების ისტორია</h3><button class="text-button" type="button" data-action="admin-audit-refresh">↻ განახლება</button></div><div id="admin-audit-list" class="v175-audit-list"></div></div>
  <div class="v175-panel" data-admin-pane="system" hidden><div class="v175-panel-head"><h3>🛡️ სისტემის მდგომარეობა</h3><button class="text-button" type="button" data-action="admin-system-refresh">↻ შემოწმება</button></div><div id="admin-health-list"></div><p class="v175-admin-fineprint">ეს პანელი არ ცვლის სერვერის გარემოს ცვლადებს, DNS-ს, Vercel-ის განთავსებას ან მომხმარებლის პაროლს. მათი შეცვლა შესაბამისი სერვისის უსაფრთხო ადმინისტრაციულ გარემოში ხდება.</p></div>
+ <div class="v175-panel" data-admin-pane="studio" hidden>${renderStudioPane()}</div>
  <p class="v175-admin-fineprint">🔒 ავტორიზაცია და წვდომა კონტროლდება Supabase-ის RLS-ით. ადმინისტრატორის ბრძანებებს სჭირდება მოქმედი სესია და შესაბამისი როლი.</p></section>`;
 }
 function selected(root){
@@ -117,7 +120,7 @@ async function searchWords(root){
 }
 function displayPane(root,key){
  const w=workspace(root);if(!w)return;
- if(!isOwner()&&!['content','edits'].includes(key))throw Error('ეს განყოფილება მხოლოდ owner როლს აქვს');
+ if(!isOwner()&&!['content','edits','studio'].includes(key))throw Error('ეს განყოფილება მხოლოდ owner როლს აქვს');
  for(const pane of w.querySelectorAll('[data-admin-pane]'))pane.hidden=pane.dataset.adminPane!==key;
  for(const btn of w.querySelectorAll('.v175-admin-tabs [data-tab]'))btn.setAttribute('aria-selected',String(btn.dataset.tab===key));
 }
@@ -139,6 +142,8 @@ async function loadUsers(root){
    <div class="v175-profile-fields"><label>სახელი<input name="display_name" value="${esc(user.display_name||'')}" maxlength="120" ${user.display_name===null?'disabled':''}></label>
    <label>დღიური მიზანი<input name="daily_goal" type="number" min="1" max="100" value="${Number(user.daily_goal)||15}" ${user.display_name===null?'disabled':''}></label>
    <label>დონე<select name="current_level" ${user.display_name===null?'disabled':''}>${levels.map(l=>`<option ${l===user.current_level?'selected':''}>${l}</option>`).join('')}</select></label></div>
+   <p class="v190-user-status">Auth ანგარიში: ${user.banned_until&&new Date(user.banned_until)>new Date()?`⛔ დაბლოკილია ${esc(user.banned_until)}`:'✅ აქტიური'}</p>
+   <div class="v190-user-actions">${!own&&user.role!=='owner'?`<button type="button" class="text-button" data-action="${user.banned_until&&new Date(user.banned_until)>new Date()?'admin-user-unban':'admin-user-ban'}" data-user="${esc(user.user_id)}">${user.banned_until&&new Date(user.banned_until)>new Date()?'🔓 განბლოკვა':'⛔ ანგარიშის დაბლოკვა'}</button>`:''}</div>
    <div class="v175-actions"><button type="button" class="gold-button" data-action="admin-user-save" data-user="${esc(user.user_id)}" ${user.display_name===null?'disabled':''}>💾 პროფილის შენახვა</button></div>
    <div class="v175-role-box"><label for="role-${esc(user.user_id)}">გუნდის როლი</label><select id="role-${esc(user.user_id)}" name="admin_role" ${own?'disabled':''}><option value="none" ${user.role==='none'?'selected':''}>მოსწავლე</option><option value="editor" ${user.role==='editor'?'selected':''}>რედაქტორი</option><option value="owner" ${user.role==='owner'?'selected':''}>დამაარსებელი</option></select><button type="button" class="text-button" data-action="admin-role-save" data-user="${esc(user.user_id)}" ${own?'disabled':''}>როლის შეცვლა</button></div>
   </article>`;
@@ -187,6 +192,7 @@ async function goTab(root,key){
  else if(key==='settings')showSettings(root);
  else if(key==='audit')await loadAudit(root);
  else if(key==='system')await loadHealth(root);
+ else if(key==='studio')await studioInit(root);
 }
 export async function adminAction(action,data={},root=document){
  const w=workspace(root);if(!w||!isAdmin())return false;
@@ -219,6 +225,15 @@ export async function adminAction(action,data={},root=document){
     const role=row.querySelector('[name="admin_role"]').value;
     if(!window.confirm('ნამდვილად შევცვალოთ ამ ანგარიშის როლი?'))break;
     await ownerSetRole(data.user,role);status(root,'როლი სერვერზე განახლდა ✓');await loadUsers(root);break;
+   }
+   case 'admin-user-ban':
+   case 'admin-user-unban':{
+    const row=[...w.querySelectorAll('[data-admin-user]')].find(x=>x.dataset.adminUser===data.user);if(!row)throw Error('მომხმარებელი ვერ მოიძებნა');
+    const email=row.querySelector('strong')?.textContent?.trim()||'';const blocked=action==='admin-user-ban';
+    const input=window.prompt(`საკონტროლოდ ჩაწერე ზუსტად ელფოსტა: ${email}`);
+    if(input!==email){status(root,'მოქმედება გაუქმდა: ელფოსტა არ დაემთხვა');break;}
+    await updateAccountBan(data.user,blocked,blocked?'owner confirmed account suspension':'owner confirmed account activation');
+    status(root,blocked?'Auth ანგარიში დაიბლოკა':'Auth ანგარიში განიბლოკა');await loadUsers(root);break;
    }
    case 'admin-user-save':{
     const row=[...w.querySelectorAll('[data-admin-user]')].find(x=>x.dataset.adminUser===data.user);

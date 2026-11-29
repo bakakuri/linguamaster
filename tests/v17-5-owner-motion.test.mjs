@@ -12,6 +12,8 @@ const mocks={
  '../core/owner-console-v175.js':make({ownerMetrics:async()=>({users:3,events:48,last7days:[]}),ownerUsers:async()=>[],ownerSetRole:async()=>{},ownerAudit:async()=>[],ownerEdits:async()=>[],ownerSystemHealth:async()=>({})}),
  '../core/site-control-v175.js':make({siteConfig:()=>({brand_name:'LinguaOS',tagline:'ტესტი',announcement:'',accent:'#ffcc27',motion:'full',features:{}}),saveSiteConfig:async()=>{},featureKeys:['words']}),
  '../core/supabase.js':make({remoteUser:()=>({id:currentUser})}),
+ '../core/studio-service-v188.js':make({updateAccountBan:async()=>({ok:true})}),
+ './admin-studio-v188.js':make({renderStudioPane:()=>'<section class="v188-studio">Studio Pro</section>',studioInit:async()=>{},studioAction:async()=>{}}),
  '../data/german-course.js':make({ensureGermanLevel:async()=>{},germanCurriculum:()=>({}),germanLesson:()=>({}),germanVocabulary:()=>[],refreshGermanOverrides:async()=>{}})
 };
 const src=await fs.readFile(new URL('../js/pages/admin-v171.js',import.meta.url),'utf8');
@@ -35,7 +37,7 @@ for(const x of ['brand_name','tagline','announcement','accent','motion','feature
 const css=await fs.readFile(new URL('../css/v17-5-motion.css',import.meta.url),'utf8');
 for(const key of ['prefers-reduced-motion','motion-pending','motion-visible','motion-tap','v175Float','v175Rise','v175Glow'])assert(css.includes(key));
 const sw=await fs.readFile(new URL('../sw.js',import.meta.url),'utf8');
-for(const key of ['linguaos-v175-owner-motion','./css/v17-5-admin.css','./css/v17-5-motion.css','./js/core/site-control-v175.js'])assert(sw.includes(key));
+for(const key of ['linguaos-v190-admin-operations','./css/v17-5-admin.css','./css/v17-5-motion.css','./js/core/site-control-v175.js'])assert(sw.includes(key));
 const sql=await fs.readFile(new URL('../supabase/006_v17_5_owner_console.sql',import.meta.url),'utf8');
 for(const key of ['ENABLE ROW LEVEL SECURITY','lm_admin_set_role_v175','lm_admin_metrics_v175','lm_admin_users_v175','lm_admin_audit','private.lm_audit_v175','Cannot change your own owner role','lm_site_settings'])assert(sql.includes(key));
 assert(!sql.includes('DROP TABLE public.lm_profiles'));

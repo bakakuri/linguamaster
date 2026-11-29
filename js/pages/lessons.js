@@ -54,7 +54,7 @@ export function renderLessons({level='A1'}={}){
   return `${module?`<div class="lm-v16-syllabus-module">${escapeHTML(module.title)}</div>`:''}<button type="button" class="syllabus-row" data-action="open-lesson" data-lesson="${i+1}" data-locked="${locked}" aria-label="გაკვეთილი ${i+1}: ${escapeHTML(title)}${locked?' — დაბლოკილია':''}">
   <span>${i+1}</span><b>${escapeHTML(title)}</b>${locked?'🔒':'›'}</button>`;
  }).join('');
- return `<div class="lessons-page">
+ return `<div class="lessons-page" data-studio-level="${escapeHTML(level)}">
   <section class="lesson-banner" aria-label="გაკვეთილების გვერდი">
     ${img(cityBackdrop,`${current.label} ენის ქალაქის ილუსტრაცია`,'lesson-banner-city')}
     ${img('lesson-banner-flag-'+current.code+'.png',current.label+' დროშა','lesson-banner-corner-flag')}
@@ -88,6 +88,7 @@ export function renderLessons({level='A1'}={}){
     ${tool('lessons-target.png','ქვიზები','ცოდნის შემოწმება','quiz')}
    </div>
   </section>
+  <section class="v188-published-catalog" id="v188-published-catalog"><p>დამატებითი მასალის ჩატვირთვა…</p></section>
   <p class="lesson-data-note">${current.code==='de'?`${total} გაკვეთილი ${level} დონეზე · თითო გაკვეთილში 13–15 სიტყვა და 5 შეკითხვა. ყველა ${level} სიტყვა განაწილებულია გაკვეთილებში; პირველი 20 გაკვეთილის ID უცვლელია. CEFR კლასიფიკაცია ოფიციალურად არ არის დადასტურებული; სილაბუსის მიზნები სარედაქციოა.`:'ამ ენისთვის გაკვეთილების სრული ბაზა ჯერ არ არის დამატებული.'}</p>
   <div class="syllabus-modal" id="lessons-syllabus" hidden>
    <div class="syllabus-backdrop" data-action="close-syllabus"></div>

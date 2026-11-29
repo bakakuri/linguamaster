@@ -2,7 +2,7 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.57.0';
 const PROJECT_URL=Deno.env.get('SUPABASE_URL')||'';
 const SERVICE_ROLE=Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')||'';
-const ALLOWED=new Set((Deno.env.get('LINGUAOS_ADMIN_ORIGINS')||'https://linguamaster-rx16.vercel.app,https://linguamaster.site,http://127.0.0.1:8080,http://localhost:8080').split(',').map(s=>s.trim()));
+const ALLOWED=new Set((Deno.env.get('LINGUAOS_ADMIN_ORIGINS')||'https://linguamaster-rx16.vercel.app,https://linguamaster.site,https://www.linguamaster.site,http://127.0.0.1:8080,http://localhost:8080').split(',').map(s=>s.trim()));
 function respond(status:number,value:Record<string,unknown>,origin:string){return new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json','Vary':'Origin',...(ALLOWED.has(origin)?{'Access-Control-Allow-Origin':origin}:{})}})}
 Deno.serve(async(req)=>{
  const origin=req.headers.get('origin')||'';
@@ -29,7 +29,16 @@ Deno.serve(async(req)=>{
   if(findError||!found?.user)return respond(404,{error:'Account not found'},origin);
   const {error:updateError}=await admin.auth.admin.updateUserById(id,{ban_duration:blocked?'876000h':'none'});
   if(updateError)return respond(502,{error:'Auth provider rejected the operation'},origin);
-  const {error:auditError}=await admin.from('lm_admin_audit').insert({actor_id:actor.id,action:blocked?'ban':'unban',entity_type:'auth_user',entity_key:id,details:{reason,via:'owner-edge-v190'}});
+  // V19.1: a ban blocks new sign-ins and token refresh, but an already issued JWT stays valid
+  // until it expires. Staff rights are checked per request in RLS, so removing the editor role
+  // takes effect immediately. The previous role is kept in the audit log for a manual restore.
+  let revokedRole='';
+  if(blocked&&targetRole?.role){
+   const {error:roleDeleteError}=await admin.from('lm_admin_roles').delete().eq('user_id',id);
+   if(roleDeleteError)return respond(502,{error:'Account suspended, but the staff role could not be removed'},origin);
+   revokedRole=targetRole.role;
+  }
+  const {error:auditError}=await admin.from('lm_admin_audit').insert({actor_id:actor.id,action:blocked?'ban':'unban',entity_type:'auth_user',entity_key:id,details:{reason,via:'owner-edge-v191',...(revokedRole?{revoked_role:revokedRole}:{})}});
   if(auditError)return respond(207,{ok:true,warning:'Auth changed but audit insert failed; confirm in Supabase Dashboard'},origin);
   return respond(200,{ok:true,user_id:id,blocked,recorded:true},origin);
  }catch{return respond(400,{error:'Invalid request or service unavailable'},origin)}

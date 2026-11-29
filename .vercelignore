@@ -1,0 +1,14 @@
+# V19.1: only the web app is deployed. Operator scripts, SQL, tests and version
+# history stay in GitHub and are not served publicly from the website.
+/docs
+/tests
+/tools
+/ops
+/supabase
+/sql
+/editorial
+/previews
+/.github
+/package.json
+/README.md
+/.vercelignore

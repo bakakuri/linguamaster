@@ -26,7 +26,8 @@ assert.equal(normalized.accuracy,71);assert.equal(normalized.words[0].phonemes[0
 assert.throws(()=>normalizePhonemeResult({NBest:[{PronunciationAssessment:{AccuracyScore:'N/A'}}]}),/valid/);
 console.log('PASS validated 16kHz PCM WAV, normalized provider phoneme response, no invented score');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-for(const s of ['linguaos-v190-admin-operations','mock-exams-v187.js','phoneme-assessment-v186.js','v18-7-exams.css'])assert(sw.includes(s));
+assert.match(sw,/const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
+for(const s of ['mock-exams-v187.js','phoneme-assessment-v186.js','v18-7-exams.css'])assert(sw.includes(s));
 assert(!sw.includes('sb_secret_'));
 const offline=fs.readFileSync(new URL('../js/core/offline-learning-v180.js',import.meta.url),'utf8');
 assert(offline.includes('exam-[ABC][12]'));assert(offline.includes('validOwner'));

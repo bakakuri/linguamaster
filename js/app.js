@@ -31,8 +31,8 @@ import {dashboardShell,homeDashboard} from './pages/dashboard.js';
 import {renderModule} from './pages/modules.js';
 import {features,languages} from './core/data.js';
 import {registerUser,loginUser,initStore,currentUser,logout,selectedLanguage,setLanguage,progress,markLessonComplete,completedLesson,levelUnlocked} from './core/store.js';
-import {sendRecoveryEmail,finishPasswordRecovery,isRecoveryMode,remoteUser} from './core/supabase.js';
-import {syncProgress,progressSnapshot} from './core/progress-sync.js';
+import {sendRecoveryEmail,finishPasswordRecovery,isRecoveryMode,remoteUser,takeCallbackAccount} from './core/supabase.js';
+import {syncProgress,progressSnapshot,localDay} from './core/progress-sync.js';
 import {remoteProfile,saveProfile} from './core/supabase.js';
 
 const app=document.querySelector('#app');
@@ -61,9 +61,11 @@ function page(){
  let decoded;
  try{decoded=decodeURIComponent(location.hash.slice(1)||'welcome')}
  catch{return ['welcome','home']}
- const [route,section='home']=decoded.split('/');
- return [route,section];
+ const [route,section='home',detail='']=decoded.split('/');
+ return [route,section,detail];
 }
+// V19.1: the Studio course page is keyed by its document id (#dashboard/studio-course/<id>).
+let activeStudioId='';
 function nav(target,{scroll=true}={}){
  const hash='#'+target;
  if(location.hash!==hash){location.hash=hash;}
@@ -120,7 +122,7 @@ function swapDashboardContent(section){
  if(previous!==section)closeLanguageMenu();
 }
 function renderRoute(){
- const [route,rawSection]=page();
+ const [route,rawSection,detail]=page();
  if(route==='dashboard'&&!currentUser()){
   if(location.hash!=='#login')nav('login',{scroll:false});
   return;
@@ -143,9 +145,11 @@ function renderRoute(){
    if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
    if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
    if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
-  }else if(activeSection!==section){
+  }else if(activeSection!==section||(section==='studio-course'&&detail!==activeStudioId)){
+   // Back/forward between two Studio courses keeps the same section but must repaint.
    swapDashboardContent(section);
   }
+  activeStudioId=section==='studio-course'?detail:'';
   activeRoute='dashboard';
  }else if(['welcome','login','register','reset'].includes(route)){
   if(activeRoute!==route){
@@ -318,7 +322,9 @@ app.addEventListener('click',async event=>{
  if(d.go){nav(d.go);return;}
  if(d.section){openSection(d.section);return;}
  if(d.lang){changeLanguage(d.lang);return;}
- if(d.level){
+ // V19.1: buttons that carry their own data-action (e.g. admin "edit" rows with a
+ // data-level) must reach their action handler, not the CEFR level switcher.
+ if(d.level&&!d.action){
   const request=++levelSelectionSequence,owner=currentUser()?.id;
   if(!levelUnlocked(d.level)){toast('დონე ჯერ ჩაკეტილია — ჯერ დაასრულე წინა დონე');return;}
   if(d.level===lessonLevel)return;
@@ -600,14 +606,15 @@ document.addEventListener('linguamaster-sync-conflict',()=>{
 });
 document.addEventListener('linguamaster-outbox-status',e=>{
  const box=app.querySelector('[data-lm-sync-state]');if(!box)return;
- const count=e.detail.pending||0,conflicts=e.detail.conflicts||0;
+ const count=e.detail.pending||0,conflicts=e.detail.conflicts||0,failed=e.detail.failed||0;
  box.textContent=conflicts?`⚠ ${conflicts} სინქრონიზაციის კონფლიქტი — გადაწყვიტე პარამეტრებში`:
+  failed?`⚠ ${failed} ჩანაწერი სერვერმა უარყო — იხილე პარამეტრები`:
   navigator.onLine===false
   ?`ოფლაინ რეჟიმი · ${count} ჩანაწერი გასაგზავნია`
   :count?`⏳ ${count} სასწავლო ჩანაწერი სინქრონიზაციის მოლოდინშია`
    :'✓ ყველა ცვლილება სინქრონიზებულია';
  if(e.detail.error&&count)box.title='შენახული ცვლილებები გასაგზავნია: '+e.detail.error;else box.removeAttribute('title');
- box.classList.toggle('has-pending',count>0||conflicts>0);
+ box.classList.toggle('has-pending',count>0||conflicts>0||failed>0);
 });
 // Pull server-authoritative state whenever a mobile tab returns to the foreground.
 // Existing shell DOM is never replaced; pending offline writes are overlaid locally.
@@ -636,9 +643,9 @@ document.addEventListener('linguamaster-progress-updated',e=>{
  if(!currentUser()||e.detail.language!==selectedLanguage())return;
  if(activeSection==='home'){
   const daily=app.querySelector('.daily-card');const label=app.querySelector('.section-heading small');
-  const n=progressSnapshot().days.find(x=>x.date===new Date().toISOString().slice(0,10))?.count||0;
+  const n=progressSnapshot().days.find(x=>x.date===localDay())?.count||0;
   const goal=remoteProfile()?.daily_goal||15,p=Math.min(100,Math.round(n/goal*100));
-  if(label)label.textContent=`${n} / ${goal} აქტივობა დღეს (UTC)`;
+  if(label)label.textContent=`${n} / ${goal} აქტივობა დღეს`;
   const game=app.querySelector('.v171-home-game');if(game){const g=gameSnapshot(currentUser()?.id,selectedLanguage());game.innerHTML=`<strong>⭐ დონე ${g.rank.level} · ${g.rank.xp} XP</strong><span>🔥 ${g.streak} დღე · 🎯 ${g.earned}/${g.missions.length} დღიური მისია</span><span>მიღწევების ნახვა →</span>`;}
   const ring=daily?.querySelector('.ring');if(ring){ring.style.setProperty('--progress',p);ring.querySelector('span').textContent=p+'%';}
   return;
@@ -655,6 +662,9 @@ document.addEventListener('linguamaster-external-session-changed',()=>{
  location.reload();
 });
 initStore().then(async user=>{
+ // V19.1: after an e-mail link, always show WHICH account is now signed in.
+ const linkedAccount=takeCallbackAccount();
+ if(user&&linkedAccount)setTimeout(()=>toast('შესული ხარ ანგარიშით: '+linkedAccount),300);
  if(user){
   await loadSiteConfig();await loadTheme().then(applyTheme).catch(()=>{});
   const preferredLevel=remoteProfile()?.current_level||'A1';

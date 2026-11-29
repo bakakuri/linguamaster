@@ -1,6 +1,6 @@
 import {features,languages,img,logo} from '../core/data.js';
 import {selectedLanguage} from '../core/store.js';
-import {progressSnapshot} from '../core/progress-sync.js';
+import {progressSnapshot,localDay} from '../core/progress-sync.js';
 import {remoteProfile,remoteUser} from '../core/supabase.js';
 import {gameSnapshot} from '../core/gamification-v171.js';
 import {isAdmin} from '../core/admin-api-v171.js';
@@ -14,7 +14,7 @@ export function dashboardShell(section='home',hidden=false){
  </header><div class="dash-grid ${hidden?'nav-hidden':''}"><nav class="sidebar" aria-label="ძირითადი მენიუ">${menu.map((f,i)=>item(f,section,i)).join('')}</nav>
  <div class="dashboard-content" id="dashboard-content">${section==='home'?homeDashboard():''}</div></div></div></main>`;
 }
-export function homeDashboard(){const g=gameSnapshot(remoteUser()?.id,selectedLanguage());const lang=languages.find(x=>x.code===selectedLanguage())||languages[0],day=new Date().toISOString().slice(0,10),today=progressSnapshot().days.find(x=>x.date===day)?.count||0,goal=remoteProfile()?.daily_goal||15,p=Math.min(100,Math.round(today/goal*100));return `
+export function homeDashboard(){const g=gameSnapshot(remoteUser()?.id,selectedLanguage());const lang=languages.find(x=>x.code===selectedLanguage())||languages[0],day=localDay(),today=progressSnapshot().days.find(x=>x.date===day)?.count||0,goal=remoteProfile()?.daily_goal||15,p=Math.min(100,Math.round(today/goal*100));return `
  <section class="dash-hero" data-hero-lang="${lang.code}">${img(`hero-city-${lang.code}.jpg`,`${lang.label} — ქალაქის ფონი`,'hero-city-photo')}${img('girl.png','LinguaOS პერსონაჟი ყვითელი ყურსასმენებით','girl-art')}
  <div class="hero-copy"><h1>ისწავლე <span>უცხო ენები</span></h1><p>ინტერაქტიული, სახალისო და ეფექტური გზა!</p></div>${img(lang.code+'.png','','float-flag')}</section>
  <div class="searchbox"><i class="search-lens" aria-hidden="true"></i><input id="home-search" aria-label="ძებნა" type="search" placeholder="ძებნა: გაკვეთილი, სიტყვა..."><button class="mic-button" data-section="speak" aria-label="საუბრის გახსნა">${img('mic-gold.png','')}</button></div><div id="search-results" hidden></div>
@@ -23,7 +23,7 @@ export function homeDashboard(){const g=gameSnapshot(remoteUser()?.id,selectedLa
  <button class="carousel-arrow prev" data-slide="-1" aria-label="წინა ენა">‹</button><div class="carousel-inner"><h2>${lang.label} ენა</h2><p>A1 – C2 · სრული კურსის სტრუქტურა</p><button class="gold-button course-start" data-section="lessons">დაწყება <span aria-hidden="true">➜</span></button></div>
  <button class="carousel-arrow next" data-slide="1" aria-label="შემდეგი ენა">›</button><div class="course-dots">${languages.map(x=>`<button class="dot ${x.code===lang.code?'active':''}" data-lang="${x.code}" aria-label="${x.label}"></button>`).join('')}</div></section>
  <button class="v171-home-game" type="button" data-section="trophy"><strong>⭐ დონე ${g.rank.level} · ${g.rank.xp} XP</strong><span>🔥 ${g.streak} დღე · 🎯 ${g.earned}/${g.missions.length} დღიური მისია</span><span>მიღწევების ნახვა →</span></button>
- <div class="section-heading"><h2>${img('calendar.png','','heading-icon')} შენი დღიური გეგმა</h2><small>${today} / ${goal} აქტივობა დღეს (UTC)</small></div>
+ <div class="section-heading"><h2>${img('calendar.png','','heading-icon')} შენი დღიური გეგმა</h2><small>${today} / ${goal} აქტივობა დღეს</small></div>
  <section class="daily-card"><div class="ring" style="--progress:${p}"><span>${p}%</span></div><div class="daily-copy"><h3>დღის სასწავლო მიზანი</h3><p>დააგროვე აქტივობები გაკვეთილებითა და სავარჯიშოებით</p></div><button class="gold-button play-lesson" data-section="lessons" aria-label="გაკვეთილის დაწყება">▶</button></section>
 
  ${img('world-landmarks.jpg','','wide-ribbon')}<p class="small-note">გერმანულის A1–C2 სიტყვები და პირველი სასწავლო გაკვეთილები უკვე დაკავშირებულია. სხვა ენების კონტენტი ჯერ დემოა.</p>`}

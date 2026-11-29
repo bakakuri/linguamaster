@@ -4,6 +4,7 @@ import {fetchProgressSummary,remoteUser} from './supabase.js';
 import {lessonCount,totalLessonCount} from '../data/curriculum-totals.js';
 import {setDailyMetrics,clearDailyMetrics} from './gamification-v171.js';
 import {fetchDailyGame} from './supabase.js';
+import {learnerTimeZone,localDay,shiftDay} from './learner-time.js';
 
 const empty = () => ({language:'de',learned:0,favorites:0,lessons:{},exercises:0,quizzes:0,modes:{},days:[],ready:false});
 let snapshot=empty();
@@ -12,13 +13,13 @@ let pending=null;
 
 export function progressSnapshot(){return snapshot}
 export function clearProgressSnapshot(){snapshot=empty();ownerKey='';pending=null;clearDailyMetrics()}
-export function progressStreak(days=snapshot.days){
+export {learnerTimeZone,localDay,shiftDay};
+export function progressStreak(days=snapshot.days,today=localDay()){
  const set=new Set(days.filter(x=>x.count>0).map(x=>x.date));
- const day=new Date();day.setUTCHours(0,0,0,0);
- const date=()=>day.toISOString().slice(0,10);
- if(!set.has(date()))day.setUTCDate(day.getUTCDate()-1);
+ let day=today;
+ if(!set.has(day))day=shiftDay(day,-1);
  let count=0;
- while(set.has(date())){count++;day.setUTCDate(day.getUTCDate()-1)}
+ while(set.has(day)){count++;day=shiftDay(day,-1)}
  return count;
 }
 export function progressXP(s=snapshot){

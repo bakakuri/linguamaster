@@ -1,5 +1,5 @@
 // V17.1: Derived, non-competitive XP. No client-side award writes.
-import {progressXP,progressSnapshot,progressStreak} from './progress-sync.js';
+import {progressXP,progressSnapshot,progressStreak,localDay} from './progress-sync.js';
 import {remoteProfile} from './supabase.js';
 export function xpRank(xp){
  const score=Math.max(0,Math.floor(Number(xp)||0));
@@ -11,7 +11,7 @@ let daily=null,owner='',language='de';
 export function setDailyMetrics(account,lang,data){owner=account||'';language=lang;daily=data&&typeof data==='object'?data:null;}
 export function clearDailyMetrics(){daily=null;owner='';language='de';}
 export function gameSnapshot(userId,lang='de',snapshot=progressSnapshot()){
- const key=new Date().toISOString().slice(0,10);
+ const key=localDay();
  const active=daily&&owner===userId&&language===lang&&daily.date===key;
  const count=active?Number(daily.total)||0:Number(snapshot.days.find(x=>x.date===key)?.count)||0;
  const goal=Math.max(1,Math.min(100,Number(remoteProfile()?.daily_goal)||15));

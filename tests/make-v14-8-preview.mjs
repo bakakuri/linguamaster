@@ -15,5 +15,5 @@ const realHead=readFileSync(path.join(root,'index.html'),'utf8').match(/<head>[\
 const shell=dashboardShell('lesson-detail');
 const html=shell.replace('<div class="dashboard-content" id="dashboard-content"></div>',`<div class="dashboard-content" id="dashboard-content">${renderLessonPlayer({level:'A2',lessonNumber:1})}</div>`);
 const output=`<!doctype html><html lang="ka">${realHead}<body><div id="app">${html}</div><div id="toast"></div></body></html>`;
-writeFileSync(path.join(root,'PREVIEW_V14_8_A2.html'),output);
+writeFileSync(path.join(root,'docs','history','PREVIEW_V14_8_A2.html'),output);
 console.log('preview generated');

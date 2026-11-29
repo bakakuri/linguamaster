@@ -35,5 +35,5 @@ const sql=await fs.readFile(new URL('../supabase/005_v17_2_owner_access_and_time
 assert(sql.includes("a.role='owner'"));
 assert(sql.includes('lm_content_updated_at_v172'));
 assert(!/INSERT INTO public\.lm_admin_roles\s*\(/i.test(sql));
-assert.match(await fs.readFile(new URL('../sw.js',import.meta.url),'utf8'),  /const CACHE='linguaos-v(?:17|18)[^']*'/);
+assert.match(await fs.readFile(new URL('../sw.js',import.meta.url),'utf8'),  /const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
 console.log('PASS V17.2 additive schema hardening and PWA version');

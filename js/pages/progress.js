@@ -1,6 +1,6 @@
 // V14.1: Supabase-driven progress dashboard. No generated or random sample history.
 import {achievementSnapshot} from './achievements.js';
-import {progressSnapshot,overallProgress,levelProgress,progressStreak} from '../core/progress-sync.js';
+import {progressSnapshot,overallProgress,levelProgress,progressStreak,localDay,shiftDay} from '../core/progress-sync.js';
 import {totalLessonCount} from '../data/curriculum-totals.js';
 import {attemptHistory} from '../core/learning-mistakes.js';
 import {selectedLanguage} from '../core/store.js';
@@ -15,7 +15,7 @@ const week=['ორშ','სამ','ოთხ','ხუთ','პარ','შა�
 let lastRange='30';
 const dayKey=date=>date.toISOString().slice(0,10);
 function dataByDay(){return new Map(progressSnapshot().days.map(x=>[x.date,Number(x.count)||0]))}
-function trailingDates(n){const now=new Date();now.setUTCHours(0,0,0,0);return Array.from({length:n},(_,i)=>{const date=new Date(now);date.setUTCDate(date.getUTCDate()-(n-1-i));return dayKey(date)})}
+function trailingDates(n){const today=localDay();return Array.from({length:n},(_,i)=>shiftDay(today,-(n-1-i)))}
 function periodCounts(n){const map=dataByDay();return trailingDates(n).map(date=>({date,count:map.get(date)||0}))}
 function summary(){
  const remote=progressSnapshot(),s=achievementSnapshot();

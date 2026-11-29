@@ -16,7 +16,7 @@ import {internalBanner} from './internal-banner.js';
 import {renderLessons} from './lessons.js';
 import {features,languages,img,escapeHTML} from '../core/data.js';
 import {selectedLanguage,progress} from '../core/store.js';
-import {progressSnapshot,progressStreak} from '../core/progress-sync.js';
+import {progressSnapshot,progressStreak,localDay} from '../core/progress-sync.js';
 import {remoteProfile} from '../core/supabase.js';
 const lang=()=>languages.find(x=>x.code===selectedLanguage())||languages[0];
 export function renderModule(id,flip=false,quizAnswer='',opts={}){
@@ -43,7 +43,7 @@ export function renderModule(id,flip=false,quizAnswer='',opts={}){
  else if(id==='progress')content=`<h3>შენი სასწავლო პროგრესი: ${progress()}%</h3><div class="bar-track"><i style="width:${progress()}%"></i></div><p>ეს ადგილობრივი სადემონსტრაციო პროგრესია და არა რეალური კურსის სტატისტიკა.</p>`;
  else if(id==='trophy')content='<h3>🏆 პირველი ნაბიჯები</h3><p>დაასრულე დემო გაკვეთილი და გაზარდე პროგრესი.</p>';
  else if(id==='goal'){
- const remote=progressSnapshot(),today=new Date().toISOString().slice(0,10),done=remote.days.find(x=>x.date===today)?.count||0,
+ const remote=progressSnapshot(),today=localDay(),done=remote.days.find(x=>x.date===today)?.count||0,
   target=remoteProfile()?.daily_goal||15,pct=Math.min(100,Math.round(done/target*100));
  content=`<h3>დღიური მიზანი</h3><p>დღეს შესრულებული სასწავლო მოქმედებები: <strong>${done} / ${target}</strong></p><div class="bar-track"><i style="width:${pct}%"></i></div><p>${pct}% შესრულებულია · სწავლის სერია: ${progressStreak(remote.days)} დღე (UTC)</p><div class="module-actions"><button class="gold-button" data-section="lessons">გაკვეთილები ➜</button><button class="text-button" data-section="words">სიტყვების სწავლა ➜</button></div>`;
  }

@@ -58,7 +58,15 @@ async function ownedRows(storeName,owner){
  });
 }
 export const pending=owner=>ownedRows('operations',owner);
-export const conflicts=owner=>ownedRows('conflicts',owner);
+// V19.1: permanently rejected writes are parked in the existing 'conflicts' store
+// with kind:'failed'. This needs no IndexedDB version upgrade (no blocked tabs).
+export const conflicts=owner=>ownedRows('conflicts',owner).then(rows=>rows.filter(x=>x.kind!=='failed'));
+export const failedOperations=owner=>ownedRows('conflicts',owner).then(rows=>rows.filter(x=>x.kind==='failed'));
+// A 4xx answer (except auth/timeout/rate limits) will never succeed by resending it.
+export function isPermanentFailure(error){
+ const status=Number(error?.httpStatus);
+ return status>=400&&status<500&&![401,408,425,429].includes(status);
+}
 // V15.6: Commit a conflict decision in ONE IndexedDB transaction.
 // If the tab closes during commit, both stores roll back together.
 export async function commitConflictDecision(owner,seq,mutation=null){
@@ -72,7 +80,7 @@ export async function commitConflictDecision(owner,seq,mutation=null){
   const issues=tx.objectStore('conflicts');
   const req=issues.get(Number(seq));
   req.onsuccess=()=>{
-   if(!req.result||req.result.owner!==owner){tx.abort();return}
+   if(!req.result||req.result.owner!==owner||req.result.kind==='failed'){tx.abort();return}
    if(mutation)operations.add({owner,method:mutation.method,table:mutation.table,
     filter:mutation.filter||'',body:mutation.body,prefer:mutation.prefer||'',
     created_at:new Date().toISOString()});
@@ -102,6 +110,60 @@ async function parkConflict(owner,item,error){
   {detail:{owner,wordId:item.body?.p_word_id||'',language:item.body?.p_language||''}}));
 }
 
+async function parkFailed(owner,item,error){
+ await transact(['operations','conflicts'],'readwrite',store=>{
+  const tx=store.transaction;
+  tx.objectStore('conflicts').put({...item,kind:'failed',reason:String(error?.message||'Rejected by server').slice(0,300),
+   http_status:Number(error?.httpStatus)||0,failed_at:new Date().toISOString()});
+  tx.objectStore('operations').delete(item.seq);
+ });
+ document.dispatchEvent(new CustomEvent('linguamaster-sync-failed',{detail:{owner,table:item.table||''}}));
+}
+// Move a parked write back to the END of the queue (new seq), atomically.
+export async function retryFailed(owner,seq){
+ const database=await db();
+ await new Promise((resolve,reject)=>{
+  const tx=database.transaction(['operations','conflicts'],'readwrite');
+  const issues=tx.objectStore('conflicts'),req=issues.get(Number(seq));
+  req.onsuccess=()=>{
+   const row=req.result;
+   if(!row||row.owner!==owner||row.kind!=='failed'){tx.abort();return}
+   tx.objectStore('operations').add({owner,method:row.method,table:row.table,filter:row.filter||'',
+    body:row.body,prefer:row.prefer||'',created_at:row.created_at||new Date().toISOString()});
+   issues.delete(Number(seq));
+  };
+  req.onerror=()=>tx.abort();
+  tx.oncomplete=()=>resolve();
+  tx.onerror=()=>reject(tx.error||Error('Retry transaction failed'));
+  tx.onabort=()=>reject(Error('ჩანაწერი ვერ მოიძებნა'));
+ });
+ announce(owner);return {queued:true};
+}
+export async function discardFailed(owner,seq){
+ const item=(await failedOperations(owner)).find(x=>x.seq===Number(seq));
+ if(!item)throw Error('ჩანაწერი ვერ მოიძებნა ამ ანგარიშისთვის');
+ await transact('conflicts','readwrite',store=>store.delete(item.seq));
+ announce(owner);return item;
+}
+// V19.1: remove cached read-only copies (profile, words, lessons) of one account.
+// Queued and parked writes are kept: deleting them would lose unsynced progress.
+export async function clearSnapshots(owner){
+ if(!owner)return 0;
+ const database=await db();
+ return new Promise((resolve,reject)=>{
+  const tx=database.transaction('snapshots','readwrite'),store=tx.objectStore('snapshots');
+  let removed=0;
+  const range=typeof IDBKeyRange!=='undefined'?IDBKeyRange.bound(owner+':',owner+':￿'):null;
+  const req=range&&typeof store.openCursor==='function'?store.openCursor(range):null;
+  if(!req){resolve(0);return}
+  req.onsuccess=()=>{const cursor=req.result;if(cursor){cursor.delete();removed++;cursor.continue()}};
+  req.onerror=()=>tx.abort();
+  tx.oncomplete=()=>resolve(removed);
+  tx.onerror=()=>reject(tx.error||Error('Snapshot cleanup failed'));
+  tx.onabort=()=>reject(tx.error||Error('Snapshot cleanup aborted'));
+ });
+}
+
 async function remove(seq){await transact('operations','readwrite',store=>store.delete(seq))}
 export async function writeSnapshot(owner,name,value){
  if(!owner||!name)return;
@@ -118,8 +180,11 @@ export async function readSnapshot(owner,name){
 }
 function announce(owner,error=''){
  if(!owner)return;
- Promise.all([pending(owner),conflicts(owner)]).then(([rows,issues])=>document.dispatchEvent(new CustomEvent('linguamaster-outbox-status',
-  {detail:{pending:rows.length,conflicts:issues.length,error}}))).catch(()=>{});
+ Promise.all([pending(owner),ownedRows('conflicts',owner)]).then(([rows,parked])=>{
+  const failed=parked.filter(x=>x.kind==='failed').length;
+  document.dispatchEvent(new CustomEvent('linguamaster-outbox-status',
+   {detail:{pending:rows.length,conflicts:parked.length-failed,failed,error}}));
+ }).catch(()=>{});
 }
 export async function flush(owner,sender){
  if(!owner||typeof sender!=='function')return 0;
@@ -134,6 +199,11 @@ export async function flush(owner,sender){
     catch(error){
      if(error?.code==='LM_CONFLICT'){
       await parkConflict(owner,item,error);announce(owner,'რჩეულების კონფლიქტი — პარამეტრებში გადაწყვიტე');
+      continue;
+     }
+     // V19.1: one rejected write must never block every later write forever.
+     if(isPermanentFailure(error)){
+      await parkFailed(owner,item,error);announce(owner,'სერვერმა ჩანაწერი უარყო — იხილე პარამეტრები');
       continue;
      }
      announce(owner,error?.message||'Offline sync failed');return completed;

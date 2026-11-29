@@ -33,7 +33,7 @@ try:
   browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--no-proxy-server'])
   page=browser.new_page(viewport={'width':390,'height':844})
   page.on('pageerror',lambda error:errors.append(str(error)))
-  page.route('https://ezqyjcfngcpfeikzdqcu.supabase.co/**',lambda route:route.fulfill(status=200,content_type='application/json',body=json.dumps(respond(route),ensure_ascii=False)))
+  page.route('https://olxszpilfdyezbxqgjio.supabase.co/**',lambda route:route.fulfill(status=200,content_type='application/json',body=json.dumps(respond(route),ensure_ascii=False)))
   page.goto(f'http://127.0.0.1:{srv.server_port}/#login',wait_until='domcontentloaded',timeout=12000)
   page.locator('input[name="email"]').fill('tester@example.invalid')
   page.locator('input[name="password"]').fill('test-password-123')

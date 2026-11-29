@@ -13,7 +13,7 @@ async function load(file,dependencies,extra={}){
 }
 let profile={daily_goal:6};let owner='account-a';
 const game=await load('../js/core/gamification-v171.js',{
- './progress-sync.js':{progressXP:()=>450,progressSnapshot:()=>({days:[]}),progressStreak:()=>2},
+ './progress-sync.js':{progressXP:()=>450,progressSnapshot:()=>({days:[]}),progressStreak:()=>2,localDay:()=>new Date().toISOString().slice(0,10)},
  './supabase.js':{remoteProfile:()=>profile}
 });
 assert.equal(game.xpRank(0).level,1);

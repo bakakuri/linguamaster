@@ -15,7 +15,7 @@ def route(handle):
   if file.is_file() and ROOT.resolve() in file.parents:
    handle.fulfill(status=200,body=file.read_bytes(),content_type=mimetypes.guess_type(str(file))[0] or 'application/octet-stream');return
   handle.fulfill(status=404,body='missing '+u.path);return
- if u.hostname=='ezqyjcfngcpfeikzdqcu.supabase.co':
+ if u.hostname=='olxszpilfdyezbxqgjio.supabase.co':
   path=u.path
   requests.append((r.method,path))
   if path=='/auth/v1/token':

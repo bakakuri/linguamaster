@@ -84,7 +84,7 @@ console.log('PASS #11 confirmed link switches account and announces its e-mail')
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const csp=JSON.parse(read('vercel.json')).headers[0].headers.find(h=>h.key==='Content-Security-Policy').value;
 for(const directive of ['img-src','media-src'])
- assert.match(csp,new RegExp(directive+"[^;]*https://ezqyjcfngcpfeikzdqcu\\.supabase\\.co"),directive+' must allow Supabase Storage (#2)');
+ assert.match(csp,new RegExp(directive+"[^;]*https://olxszpilfdyezbxqgjio\\.supabase\\.co"),directive+' must allow Supabase Storage (#2)');
 console.log('PASS #2 CSP allows signed Studio media');
 assert.match(read('js/app.js'),/if\(d\.level&&!d\.action\)/,'#4 level switcher must not swallow action buttons');
 console.log('PASS #4 admin edit buttons reach their handler');
@@ -92,7 +92,7 @@ const keyFiles=[];(function walk(dir){for(const e of fs.readdirSync(new URL('../
  const p=dir+'/'+e.name;if(e.isDirectory())walk(p);else if(/\.(m?js|html|json)$/.test(e.name)&&read(p).includes('sb_publishable_'))keyFiles.push(p)}})('js');
 assert.deepEqual(keyFiles,['js/config.js'],'#6 the publishable key must live only in js/config.js');
 assert.ok(!/sb_secret_\w{6,}|service_role["']?\s*[:=]/.test(read('js/config.js')),'never a secret key in the browser');
-assert.ok(!read('js/config.js').includes('2ey5iQiT'),'#6 the old (replaced) key must not come back');
+for(const old of ['2ey5iQiT','gzugaeifjx3K','ezqyjcfngcpfeikzdqcu'])assert.ok(!read('js/config.js').includes(old),'#6 an old project key/URL must not come back');
 console.log('PASS #6 one configuration file, no old or secret key');
 const sw=read('sw.js');
 assert.match(sw,/NAVIGATION_TIMEOUT=\d+/);assert.match(sw,/ASSET_TIMEOUT=\d+/);assert.match(sw,/withTimeout\(network,ASSET_TIMEOUT\)/);

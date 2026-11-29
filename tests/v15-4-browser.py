@@ -13,7 +13,7 @@ def route(handle):
   if p.is_file() and ROOT.resolve() in p.parents:
    handle.fulfill(status=200,body=p.read_bytes(),content_type=mimetypes.guess_type(str(p))[0] or 'application/octet-stream');return
   handle.fulfill(status=404,body='missing '+u.path);return
- if u.hostname=='ezqyjcfngcpfeikzdqcu.supabase.co':
+ if u.hostname=='olxszpilfdyezbxqgjio.supabase.co':
   path=u.path
   if path=='/auth/v1/token':data={'access_token':'mock-jwt','refresh_token':'mock-refresh','expires_in':3600,'user':USER}
   elif path=='/auth/v1/user':data=USER

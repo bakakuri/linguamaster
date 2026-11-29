@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
 headers = {h['key']: h['value'] for h in json.loads((root / 'vercel.json').read_text())['headers'][0]['headers']}
-SUPA = 'https://ezqyjcfngcpfeikzdqcu.supabase.co'
+SUPA = 'https://olxszpilfdyezbxqgjio.supabase.co'
 PNG = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=')
 OWNER = {'id': '00000000-0000-4000-8000-0000000000aa', 'email': 'owner@example.ge', 'user_metadata': {'display_name': 'Owner'}}
 

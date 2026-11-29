@@ -148,7 +148,7 @@ console.log('PASS offline persistence, transient failure, retry and atomic lesso
 const old='2026-09-01T08:00:00Z',newer='2026-09-02T08:00:00Z';
 const rnew={p_operation_id:randomUUID(),p_language:'de',p_word_id:'devices',p_grade:0,p_reviewed_at:newer};
 const rold={p_operation_id:randomUUID(),p_language:'de',p_word_id:'devices',p_grade:2,p_reviewed_at:old};
-const rpc=async(name,body)=>{const r=await fetch('https://ezqyjcfngcpfeikzdqcu.supabase.co/rest/v1/rpc/'+name,{method:'POST',body:JSON.stringify(body)});return r.json()};
+const rpc=async(name,body)=>{const r=await fetch('https://olxszpilfdyezbxqgjio.supabase.co/rest/v1/rpc/'+name,{method:'POST',body:JSON.stringify(body)});return r.json()};
 await rpc('lm_apply_word_review',rnew);await rpc('lm_apply_word_review',rold);
 assert.equal(state.words.get('de:devices').review_count,2);
 assert.equal(state.words.get('de:devices').learned,false);

@@ -4,7 +4,7 @@
 
 - **მიმდინარე ვერსია:** V19.1 (აუდიტის 18 შესწორება)
 - **საიტი:** https://linguamaster-rx16.vercel.app (მოგვიანებით `linguamaster.site`)
-- **Supabase პროექტი:** `linguamaster` (`ezqyjcfngcpfeikzdqcu`)
+- **Supabase პროექტი:** `linguamaster` (`olxszpilfdyezbxqgjio`; ძველი `ezqyjcfngcpfeikzdqcu` აღარ გამოიყენება)
 - **ცვლილებები:** [V19.1](docs/history/CHANGELOG_V19_1.md) · [ძველი ვერსიების ისტორია](docs/history/README_HISTORY.md)
 
 ## სტრუქტურა

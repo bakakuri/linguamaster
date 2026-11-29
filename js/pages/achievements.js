@@ -51,7 +51,7 @@ export function renderAchievements(){
  </div>
  <section class="v171-level-panel" aria-label="XP დონე"><div><strong>⭐ მოთამაშის დონე ${game.rank.level}</strong><span>${game.rank.xp.toLocaleString('en-US')} XP · შემდეგ დონემდე ${game.rank.to-game.rank.xp} XP</span></div>
  <div class="v171-track" role="progressbar" aria-valuenow="${game.rank.percent}" aria-valuemin="0" aria-valuemax="100"><i style="width:${game.rank.percent}%"></i></div></section>
- <section class="v171-mission-panel" aria-label="დღიური მისიები"><div class="v171-section-title"><h3>🎯 დღიური მისიები</h3><span>${game.earned} / ${game.missions.length} შესრულებულია (UTC)</span></div>
+ <section class="v171-mission-panel" aria-label="დღიური მისიები"><div class="v171-section-title"><h3>🎯 დღიური მისიები</h3><span>${game.earned} / ${game.missions.length} შესრულებულია</span></div>
  <div class="v171-mission-grid">${game.missions.map(m=>`<article class="v171-mission ${m.completed?'done':''}"><b>${escapeHTML(m.name)} ${m.completed?'✓':''}</b><small>${escapeHTML(m.description)}</small><div class="v171-track"><i style="width:${m.percent}%"></i></div><span>${m.known?`${Math.min(m.current,m.target)} / ${m.target}`:'სერვერის მონაცემი ჯერ არ არის ხელმისაწვდომი'}</span></article>`).join('')}</div>
  <p class="v171-note">მისიები და XP ითვლება შენახული მოქმედებებიდან. მისიის შესრულება დამატებით XP-ს ავტომატურად არ გასცემს; ქულები არ არის ანტი-ჩით რეიტინგი.</p></section>
  <div class="award-level-strip">

@@ -45,7 +45,7 @@ export function renderModule(id,flip=false,quizAnswer='',opts={}){
  else if(id==='goal'){
  const remote=progressSnapshot(),today=localDay(),done=remote.days.find(x=>x.date===today)?.count||0,
   target=remoteProfile()?.daily_goal||15,pct=Math.min(100,Math.round(done/target*100));
- content=`<h3>დღიური მიზანი</h3><p>დღეს შესრულებული სასწავლო მოქმედებები: <strong>${done} / ${target}</strong></p><div class="bar-track"><i style="width:${pct}%"></i></div><p>${pct}% შესრულებულია · სწავლის სერია: ${progressStreak(remote.days)} დღე (UTC)</p><div class="module-actions"><button class="gold-button" data-section="lessons">გაკვეთილები ➜</button><button class="text-button" data-section="words">სიტყვების სწავლა ➜</button></div>`;
+ content=`<h3>დღიური მიზანი</h3><p>დღეს შესრულებული სასწავლო მოქმედებები: <strong>${done} / ${target}</strong></p><div class="bar-track"><i style="width:${pct}%"></i></div><p>${pct}% შესრულებულია · სწავლის სერია: ${progressStreak(remote.days)} დღე</p><div class="module-actions"><button class="gold-button" data-section="lessons">გაკვეთილები ➜</button><button class="text-button" data-section="words">სიტყვების სწავლა ➜</button></div>`;
  }
  else if(id==='settings')content='<h3>პროფილი და პარამეტრები</h3><p>მონაცემები ინახება ამ მოწყობილობაზე დემო რეჟიმში.</p><div class="module-actions"><button class="text-button" data-action="logout">ანგარიშიდან გასვლა</button></div>';
  return `<div class="internal-page">${internalBanner(id,opts)}<section class="module-panel internal-content">${content}</section></div>`;

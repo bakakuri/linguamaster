@@ -1,0 +1,31 @@
+/* V17.5: motion system across the dashboard, lessons, vocabulary, tests and admin. */
+:root{--site-accent:#ffcc27;--motion-time:1;--motion-distance:16px}
+:root[data-motion="calm"]{--motion-time:1.55;--motion-distance:8px}
+:root[data-motion="off"]{--motion-time:0;--motion-distance:0px}
+@keyframes v175Rise{from{opacity:.1;transform:translate3d(0,var(--motion-distance),0)}to{opacity:1;transform:translateZ(0)}}
+@keyframes v175Pulse{0%,100%{box-shadow:0 7px 18px #b48c2920}50%{box-shadow:0 11px 26px #e0af3650}}
+@keyframes v175Float{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes v175Glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.07)}}
+@keyframes v175Tap{0%{scale:1}45%{scale:.965}100%{scale:1}}
+@keyframes v175Progress{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+@keyframes v175Fade{from{opacity:.3}to{opacity:1}}
+[data-motion="full"] .motion-pending,[data-motion="calm"] .motion-pending{opacity:0}
+[data-motion="full"] .motion-pending.motion-visible,[data-motion="calm"] .motion-pending.motion-visible{animation:v175Rise calc(.42s * var(--motion-time)) both;opacity:1}
+.motion-tap{animation:v175Tap .2s ease!important}
+:where(.feature-card,.nav-item,.vocab-category,.lesson-card,.v171-mission,.daily-card,.v175-panel,.v175-stat,.flashcard,.v171-user-row,.v171-admin button,.vocab-card,.quiz-option,.practice-card){transition:box-shadow .25s ease,border-color .25s ease,background-color .25s ease,filter .25s ease}
+@media(hover:hover){:where(.feature-card,.vocab-category,.lesson-card,.v171-mission,.v175-panel,.v175-stat,.quiz-option,.practice-card):hover{box-shadow:0 12px 30px #59341124;filter:brightness(1.02)}:where(.nav-item,.gold-button,.text-button):hover{filter:brightness(1.09)}}
+:where(button,input,textarea,select):focus-visible{outline:3px solid var(--site-accent);outline-offset:3px}
+:root[data-motion="full"] :where(.avatar,.dash-hero .girl-art,.floating-illustration,.hero-city-photo){animation:v175Float 5.2s ease-in-out infinite}
+:root[data-motion="full"] :where(.course-start,.v175-primary,.gold-button){animation:v175Glow 5s ease-in-out infinite}
+:root[data-motion="full"] .v171-track i,:root[data-motion="full"] .ring{transform-origin:left center;animation:v175Progress .75s ease both}
+:root[data-motion="full"] :where(.vocab-category img,.feature-card img,.nav-item img){transition:filter .25s ease,rotate .3s ease,scale .3s ease}
+@media(hover:hover){:root[data-motion="full"] :where(.vocab-category,.feature-card,.nav-item):hover img{scale:1.11;rotate:-3deg}}
+.site-notice{padding:10px 16px;margin:7px auto 10px;max-width:1060px;border:1px solid #e3ad32;border-radius:15px;background:#fff3c4;color:#3d2f16;line-height:1.5;font-weight:700;text-align:center;box-shadow:0 5px 15px #d2a72c21;animation:v175Fade .35s ease both}
+.v171-admin .gold-button,.site-notice{--site-warm:var(--site-accent)}
+:root[data-motion="off"] *, :root[data-motion="off"] *::before,:root[data-motion="off"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion-pending{opacity:1!important}}
+
+/* Theme accent is owner-controlled; soft highlight keeps legibility. */
+:root .gold-button, :root .v175-primary{background-image:linear-gradient(135deg,#fff9d7,var(--site-accent))}
+:root .v175-admin-tabs button[aria-selected="true"]{background-image:linear-gradient(125deg,#fff7cf,var(--site-accent))}
+:root .v171-track i{background:linear-gradient(90deg,#fff0a8,var(--site-accent))}

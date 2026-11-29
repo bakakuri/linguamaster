@@ -2206,5 +2206,6 @@ export const vocabularyByLanguage={
   ]
 };
 export const vocabularyThemes=[...originalThemes,...extraThemes,{id:'general',label:'სხვა სიტყვები',icon:'books',foreign:{de:'Allgemeiner Wortschatz',en:'Other words',es:'Otras palabras',fr:'Autres mots',it:'Altre parole'}}];
-export const vocabularyFor=(lang)=>lang==='de'&&hasGermanLevel(germanLevel()) ? germanVocabulary(germanLevel())
- :[...(vocabularyByLanguage[lang]||vocabularyByLanguage.de),...(extraWords[lang]||[])];
+export const vocabularyFor=(lang)=>lang==='de'
+ ? (hasGermanLevel(germanLevel()) ? germanVocabulary(germanLevel()) : [])
+ : [...(vocabularyByLanguage[lang]||vocabularyByLanguage.de),...(extraWords[lang]||[])];

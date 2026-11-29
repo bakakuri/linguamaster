@@ -20,7 +20,6 @@ export function advancedTopicMarkup(level,number){
  <div class="lm-topic-feedback" role="status">${choice!==undefined?`<p>${correct?'✓ სწორია — გაგება დადასტურდა.':'✗ კიდევ ერთხელ გადაიკითხე ტექსტი.'} <b>სწორი პასუხი:</b> ${safe(topic.options[topic.answer])}</p>`:''}</div></div>
  <p class="lm-topic-prompt"><b>✍ წერა:</b> ${safe(topic.writingPrompt)}</p>
  <p class="lm-topic-prompt"><b>🎙 საუბარი:</b> ${safe(topic.speakingPrompt)}</p>
- <p class="lm-topic-note">ამ ტექსტისა და ტესტის წყარო LinguaOS-ის სარედაქციო მასალაა; ეს არ არის ოფიციალური CEFR გამოცდა. კითხვაზე პასუხი სასწავლო პრაქტიკაა და არ ცვლის გაკვეთილის დასრულების მოთხოვნებს.</p>
  </section>`;
 }
 export function advancedTopicAction(d,root,level,number){

@@ -13,9 +13,11 @@ import {exerciseAction} from './pages/exercises.js';
 import {achievementAction} from './pages/achievements.js';
 import {initProgressDashboard,changeProgressRange} from './pages/progress.js';
 import {adminAction,adminControlChange} from './pages/admin-v171.js';
+import {loadSiteConfig,applySiteConfig,isFeatureEnabled} from './core/site-control-v175.js';
+import {startSiteMotion} from './core/motion-v175.js';
 import {isAdmin} from './core/admin-api-v171.js';
 import {gameSnapshot} from './core/gamification-v171.js';
-import {vocabAction,filterVocabularyThemes,syncVocabularyRemote,restoreVocabularySnapshot} from './pages/vocabulary.js';
+import {vocabAction,filterVocabularyThemes,syncVocabularyRemote,restoreVocabularySnapshot,fitVocabularyCard} from './pages/vocabulary.js';
 import {speakPractice} from './core/pronunciation-v16-3.js';
 import {landing} from './pages/landing.js';
 import {authPage} from './pages/auth.js';
@@ -29,6 +31,7 @@ import {remoteProfile,saveProfile} from './core/supabase.js';
 
 const app=document.querySelector('#app');
 const toastEl=document.querySelector('#toast');
+startSiteMotion(app);
 const prefersReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 let sidebarHidden=false;
 let flip=false;
@@ -44,6 +47,8 @@ let lessonOpenSequence=0;
 let levelSelectionSequence=0;
 let vocabularyLoadSequence=0;
 const moduleOptions=()=>({level:lessonLevel,lessonNumber});
+let fitCardFrame=0;
+window.addEventListener('resize',()=>{cancelAnimationFrame(fitCardFrame);fitCardFrame=requestAnimationFrame(()=>fitVocabularyCard(app));});
 
 function page(){
  // A malformed URL fragment is untrusted input; never crash the entire app.
@@ -70,7 +75,7 @@ function toast(message){
  toastTimeout=setTimeout(()=>toastEl.classList.remove('show'),3000);
 }
 function actualSection(section){
- return features.some(f=>f.id===section)||section==='home'||section==='lesson-detail'||(section==='admin'&&isAdmin())?section:'home';
+ return (features.some(f=>f.id===section)&&isFeatureEnabled(section))||section==='home'||section==='lesson-detail'||(section==='admin'&&isAdmin())?section:'home';
 }
 function highlightNavigation(section){
  const selected=section==='lesson-detail'?'lessons':section;
@@ -96,8 +101,10 @@ function swapDashboardContent(section){
  container.classList.add('view-transition');
  container.dataset.section=section;
  highlightNavigation(section);
+ applySiteConfig(app);
+ if(section==='admin')adminAction('admin-dashboard',{},app).catch(e=>console.warn('Admin dashboard:',e.message));
  if(section==='progress')initProgressDashboard(container);
- if(section==='words'){updateOutboxStatus();restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
+ if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
  if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
  if(previous!==section)closeLanguageMenu();
 }
@@ -116,8 +123,10 @@ function renderRoute(){
    if(section!=='home')app.querySelector('#dashboard-content').innerHTML=renderModule(section,false,'',moduleOptions());
    app.querySelector('#dashboard-content').dataset.section=section;
    highlightNavigation(section);
+   applySiteConfig(app);
+   if(section==='admin')adminAction('admin-dashboard',{},app).catch(e=>console.warn('Admin dashboard:',e.message));
    if(section==='progress')initProgressDashboard(app);
-   if(section==='words'){updateOutboxStatus();restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
+   if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
    if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
   }else if(activeSection!==section){
    swapDashboardContent(section);
@@ -136,6 +145,7 @@ function renderRoute(){
  }else{
   nav('welcome',{scroll:false});return;
  }
+ applySiteConfig(app);
  document.title=`LinguaOS — ${route==='welcome'?'ისწავლე უცხო ენები':route==='login'?'შესვლა':route==='register'?'რეგისტრაცია':route==='reset'?'პაროლის აღდგენა':sectionTitle(activeSection)}`;
 }
 function sectionTitle(section){
@@ -202,7 +212,7 @@ function changeLanguage(code,{closeMenu=true}={}){
  lessonLevel='A1';lessonNumber=1;
  Promise.all([syncVocabularyRemote(next.code,app),next.code==='de'?ensureGermanLevel(germanLevel()):Promise.resolve()]).then(()=>{
   if(activeSection==='words'&&selectedLanguage()===next.code){const content=app.querySelector('#dashboard-content');
-   if(content)content.innerHTML=renderModule('words',false,'',moduleOptions());}
+   if(content){content.innerHTML=renderModule('words',false,'',moduleOptions());requestAnimationFrame(()=>fitVocabularyCard(app));}}
  }).catch(e=>toast('სასწავლო ბაზის ჩატვირთვა ვერ მოხერხდა: '+e.message));
  syncLanguageHeader();
  if(app.querySelector('.dashboard-screen')){
@@ -212,6 +222,7 @@ function changeLanguage(code,{closeMenu=true}={}){
    flip=false;quizAnswer='';
    const content=app.querySelector('#dashboard-content');
    content.innerHTML=renderModule(activeSection,false,'',moduleOptions());
+   if(activeSection==='words')requestAnimationFrame(()=>fitVocabularyCard(app));
    animateSubsection(content.firstElementChild);
    if(activeSection==='progress')initProgressDashboard(content);
   }
@@ -314,6 +325,17 @@ app.addEventListener('click',async event=>{
  if(d.action?.startsWith('study-quiz-')){quizAction(d.action,d,app);return;}
  if(d.action?.startsWith('study-grammar-')){grammarAction(d.action,d,app);return;}
  if(d.action?.startsWith('study-settings-')){settingsAction(d.action,d,app);return;}
+ if(d.action==='vocab-retry-load'){
+  const account=currentUser()?.id,requested=germanLevel();button.disabled=true;
+  try{await ensureGermanLevel(requested);
+   if(account===currentUser()?.id&&selectedLanguage()==='de'&&activeSection==='words'&&germanLevel()===requested){
+    app.querySelector('#dashboard-content').innerHTML=renderModule('words',false,'',moduleOptions());
+    requestAnimationFrame(()=>fitVocabularyCard(app));
+   }
+  }catch(e){toast('ლექსიკის ჩატვირთვა ვერ მოხერხდა: '+e.message)}
+  finally{if(button.isConnected)button.disabled=false;}
+  return;
+ }
  if(d.action?.startsWith('vocab-')){const res=vocabAction(d.action,d.category,app);if(res.message)toast(res.message);return;}
  if(['lesson-answer','lesson-retry','lesson-grammar-answer','lesson-grammar-retry','lesson-grammar-token','lesson-grammar-undo','lesson-grammar-check'].includes(d.action)){lessonPlayerAction(d.action,d,app,lessonLevel,lessonNumber);return;}
  if(d.action?.startsWith('exercise-')){const res=exerciseAction(d.action,d,app);if(res.message)toast(res.message);return;}
@@ -392,7 +414,8 @@ app.addEventListener('click',async event=>{
    catch(e){button.disabled=false;toast('გაკვეთილი ვერ შეინახა: '+e.message);}
    break;
   }
-  case 'logout':await logout();lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
+  case 'logout':await logout();
+  await loadSiteConfig();lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
    lessonLevel='A1';lessonNumber=1;nav('welcome');break;
   default:if(d.action?.startsWith('lesson-'))openSection('lesson-detail');
  }
@@ -408,6 +431,7 @@ app.addEventListener('change',async event=>{
    setGermanLevel(level);
    if(activeSection==='words'&&selectedLanguage()==='de'){
     const content=app.querySelector('#dashboard-content');content.innerHTML=renderModule('words',false,'',moduleOptions());
+    requestAnimationFrame(()=>fitVocabularyCard(app));
     await syncVocabularyRemote('de',app);
    }
   }catch(e){toast('დონის ჩატვირთვა ვერ მოხერხდა: '+e.message);select.value=germanLevel();}
@@ -481,6 +505,7 @@ app.addEventListener('submit',async event=>{
    nav('login');
   }else{
    await loginUser(v.email,v.password);
+   await loadSiteConfig();
    lessonOpenSequence++;levelSelectionSequence++;vocabularyLoadSequence++;
    const preferredLevel=remoteProfile()?.current_level||'A1';
    lessonLevel=levelUnlocked(preferredLevel)?preferredLevel:'A1';
@@ -599,6 +624,7 @@ document.addEventListener('linguamaster-external-session-changed',()=>{
 });
 initStore().then(async user=>{
  if(user){
+  await loadSiteConfig();
   const preferredLevel=remoteProfile()?.current_level||'A1';
   lessonLevel=levelUnlocked(preferredLevel)?preferredLevel:'A1';
   if(selectedLanguage()==='de')await ensureGermanLevel(germanLevel()).catch(e=>console.warn('German content:',e.message));

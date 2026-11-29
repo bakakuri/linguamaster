@@ -7,7 +7,6 @@ import {readSnapshot,writeSnapshot} from '../core/offline-outbox.js';
 import {germanLevel,cefrLevels} from '../data/german-course.js';
 import {speakPractice} from '../core/pronunciation-v16-3.js';
 import {exampleQuality} from '../core/example-quality-v16-4.js';
-import {pronunciationQuality} from '../core/pronunciation-quality-v16-7.js';
 import {vocabularyThemes,vocabularyFor} from '../data/vocabulary-catalog.js';
 
 const asset=name=>`<img src="assets/vocabulary/${name}.png" alt="" loading="lazy">`;
@@ -74,6 +73,35 @@ export async function restoreVocabularySnapshot(lang,root=document){
   if(root.querySelector('.vocab-page'))updateVocabulary(root,{animateWord:false});
  }catch(error){console.warn('Practice restoration:',error.message)}
 }
+/** Fit the 3D card to both visible and translated sides; never clip the headword. */
+export function fitVocabularyCard(root=document){
+ const card=root.querySelector?.('#vocab-flashcard');
+ if(!card)return;
+ const isNarrow=typeof window!=='undefined'&&window.matchMedia?.('(max-width:460px)').matches;
+ const minimum=isNarrow?330:300;
+ let height=minimum;
+ for(const face of card.querySelectorAll('.vocab-card-face')){
+  const body=face.querySelector('.vocab-card-body');
+  const display=face.querySelector('.vocab-word-display');
+  const top=face.querySelector('.vocab-card-top');
+  const foot=face.querySelector('.vocab-card-foot');
+  if(!body||!display)continue;
+  const styles=getComputedStyle(body);
+  const horizontal=parseFloat(styles.paddingLeft||0)+parseFloat(styles.paddingRight||0);
+  const width=Math.max(80,body.clientWidth-horizontal);
+  // Intrinsic measurement in an offscreen copy prevents flex-shrink from masking overflow.
+  const clone=display.cloneNode(true);
+  clone.setAttribute('aria-hidden','true');
+  clone.style.cssText=`position:absolute;left:0;top:0;width:${width}px;max-width:none;height:auto;min-height:0;overflow:visible;visibility:hidden;pointer-events:none;transform:none;transition:none;`;
+  face.appendChild(clone);
+  const required=clone.scrollHeight+(top?.offsetHeight||39)+(foot?.offsetHeight||30)
+    +parseFloat(styles.paddingTop||0)+parseFloat(styles.paddingBottom||0)+22;
+  clone.remove();
+  height=Math.max(height,Math.ceil(required));
+ }
+ card.style.setProperty('--v173-card-height',`${Math.min(1200,height)}px`);
+}
+
 const allWords=lang=>vocabularyFor(lang);
 function filteredWords(lang,state){
  const words=allWords(lang);
@@ -118,18 +146,15 @@ function wordMarkup(word,flipped){
  if(!word)return '<span class="vocab-word-title">სიტყვა ვერ მოიძებნა</span>';
  const size=adaptive(word,flipped);
  const exampleState=exampleQuality(word);
- const ipaState=pronunciationQuality(word);
- const foreignSentence=exampleState.usable?String(word.example||''):exampleState.message;
- const kaSentence=exampleState.usable?String(word.exampleKa||''):'მაგალითის თარგმანი ჯერ არ არის მზად';
- const phoneticType=/[ა-ჰ]/.test(String(word.examplePhonetic||''))?'ქართ. ფონეტიკა':'IPA';
+ const foreignSentence=exampleState.usable?String(word.example||''):'';
+ const kaSentence=exampleState.usable?String(word.exampleKa||''):'';
  if(flipped)return `<span class="vocab-word-title vocab-word-ka ${size}">${safe(word.translation)}</span>
-   <span class="vocab-foreign-example vocab-ka-example ${kaSentence.length>44?'is-long':''}">${safe(kaSentence)}</span>
+   ${kaSentence?`<span class="vocab-foreign-example vocab-ka-example ${kaSentence.length>44?'is-long':''}">${safe(kaSentence)}</span>`:''}
    <span class="vocab-translation-hint">შეეხე ბარათს უცხო ენაზე დასაბრუნებლად</span>`;
  return `<span class="vocab-word-title ${size}">${safe(word.term)}</span>
-   <span class="vocab-pronunciation" aria-label="სიტყვის ფონეტიკა">${safe(word.phonetic||'ფონეტიკა მიუწვდომელია')}${(word.v166IPAScope==='headword_only_no_article'||word.v168IPAScope==='headword_only_verified')?' · მხოლოდ სიტყვა, არტიკლის გარეშე':''}${word.phoneticKa?`<span class="v162-ka-reading"> · ქართ. მიახლოებით ${safe(word.phoneticKa)}</span>`:''}</span>
-   <span class="v167-pronunciation-status" aria-label="IPA-ის სანდოობის სტატუსი">${safe(ipaState.short)}</span>
-   <span class="vocab-foreign-example ${foreignSentence.length>38?'is-long':''}" aria-label="მაგალითი წინადადება">${safe(foreignSentence)}</span>
-   <span class="vocab-example-phonetic ${String(word.examplePhonetic||'').length>58?'is-long':''}" aria-label="წინადადების ფონეტიკა (${phoneticType})">${safe(!exampleState.usable?'':word.examplePhonetic||(word.v168ExampleStatus?'V16.8-ის მაგალითის ტექსტური ფონეტიკა არ დადასტურებულა — მოისმინე 🔊':word.v163ExampleStatus?'ახალი მაგალითის ტექსტური ფონეტიკა ჯერ არ დადასტურებულა — მოისმინე 🔊':word.v162ExampleStatus?'წინადადების ტექსტური ფონეტიკა ჯერ არ შემოწმებულა — მოისმინე 🔊':word.v161ExampleStatus?'ახალი მაგალითის გამოთქმა ჯერ გადასამოწმებელია':'წყაროში ფონეტიკა არ არის მითითებული'))}</span>`;
+   ${word.phonetic||word.phoneticKa?`<span class="vocab-pronunciation" aria-label="სიტყვის ფონეტიკა">${safe(word.phonetic||'')}${word.phoneticKa?`<span class="v162-ka-reading"> · ქართ. მიახლოებით ${safe(word.phoneticKa)}</span>`:''}</span>`:''}
+   ${foreignSentence?`<span class="vocab-foreign-example ${foreignSentence.length>38?'is-long':''}" aria-label="მაგალითი წინადადება">${safe(foreignSentence)}</span>`:''}
+   ${exampleState.usable&&word.examplePhonetic?`<span class="vocab-example-phonetic ${String(word.examplePhonetic).length>58?'is-long':''}" aria-label="წინადადების ფონეტიკა">${safe(word.examplePhonetic)}</span>`:''}`;
 }
 
 const flagUrl=lang=>`assets/flags/${lang}-waving.png`;
@@ -161,7 +186,7 @@ export function renderVocabulary(){
  const l=vocabLanguage(),lang=l.code,state=loadState(lang),words=allWords(lang);
  const current=currentWord(lang,state),currentList=filteredWords(lang,state);
  const learned=state.known.filter(id=>words.some(word=>word.id===id)).length;
- const streak=countStreak(state),daily=dailySrsPlan(words,state.srs,Date.now(),newGoalRemaining(state));
+ const streak=countStreak(state);
  const categories=vocabularyThemes.map(theme=>{
   const count=words.filter(x=>x.category===theme.id).length;
   const active=state.category===theme.id;
@@ -180,6 +205,7 @@ export function renderVocabulary(){
    ${img('lessons-mascot.png','მოსწავლე ყვითელი ყურსასმენებით და ლურჯი წიგნით','lesson-banner-girl')}
   </section>
   ${lang==='de'?`<div class="lm-vocab-level-picker"><label for="vocab-level-select">სასწავლო დონე</label><select id="vocab-level-select" aria-label="ლექსიკის CEFR დონე">${cefrLevels.map(lv=>`<option value="${lv}" ${germanLevel()===lv?'selected':''}>${lv}</option>`).join('')}</select><span>გერმანული კრებული · დონეები A1–C2</span></div>`:''}
+  ${lang==='de'&&!words.length?`<div class="v173-load-notice" role="status">${germanLevel()} დონის ლექსიკა ჯერ არ არის ჩატვირთული. <button type="button" data-action="vocab-retry-load">ხელახლა ჩატვირთვა</button></div>`:''}
   <div class="lm-sync-state" data-lm-sync-state role="status" aria-live="polite">სინქრონიზაციის სტატუსის შემოწმება…</div>
   <section class="vocab-stats" aria-label="ლექსიკის სტატისტიკა">
     <div class="vocab-stat">${asset('books')}<span><small>სასწავლო სიტყვები</small><strong data-vocab-stat="total">${words.length}</strong></span></div>
@@ -197,22 +223,6 @@ export function renderVocabulary(){
     </article>
     <button class="vocab-side-arrow vocab-next" type="button" data-action="vocab-next" aria-label="შემდეგი სიტყვა">${asset('next')}</button>
    </div>
-   ${lang==='de'?`<div class="v163-practice" role="group" aria-label="გერმანული გამოთქმის ვარჯიში">
-     <div class="v163-practice-buttons">
-      <button type="button" data-action="vocab-speak">${asset('audio')} სიტყვა</button>
-      <button type="button" data-action="vocab-speak-slow">${asset('audio')} სიტყვა 0.7×</button>
-      <button type="button" data-action="vocab-speak-sentence">${asset('audio')} წინადადება</button>
-      <button type="button" data-action="vocab-speak-sentence-slow">${asset('audio')} წინადადება 0.7×</button>
-     </div>
-     <p>🗣️ მოსმენა იყენებს მოწყობილობის გერმანულ TTS ხმას. IPA/ქართული ტრანსკრიფცია მხოლოდ ორიენტირია და პროფესიულად სრულად არ გადამოწმებულა.</p>
-     <p class="v164-quality-note" data-v164-quality-note role="status">${safe(exampleQuality(current).message)}</p>
-   </div>`:''}
-   <section class="v170-daily" aria-label="ყოველდღიური ფლეშბარათები">
-    <div><h2>📅 დღევანდელი გეგმა</h2><p>დღეში მაქსიმუმ 12 ახალი სიტყვა და თითო სესიაში მაქსიმუმ 20 დაგეგმილი გამეორება.</p></div>
-    <div class="v170-daily-numbers"><span><strong data-v170-due>${daily.dueTotal}</strong><small>გასამეორებელი</small></span><span><strong data-v170-new>${daily.newWords.length}</strong><small>ახალი სიტყვა</small></span><span><strong data-v170-done>${daily.completedToday}</strong><small>დღეს ნავარჯიშები</small></span></div>
-    <div class="v170-daily-actions"><button type="button" data-action="vocab-daily-review">🔁 დაიწყე გამეორება</button><button type="button" data-action="vocab-daily-new">✨ ისწავლე 12 ახალი</button><button type="button" data-action="vocab-daily-stop">ყველა სიტყვა</button></div>
-  </section>
-  <div class="lm-vocab-due" role="status" data-srs-due>დღეს გასამეორებელი: ${daily.dueTotal} სიტყვა</div>
    ${(state.reviewing||state.dailyNew)?'<p class="lm-vocab-review-mode">შეაფასე მეხსიერება: დამავიწყდა / რთულია / საშუალო / ადვილი.</p>':''}
    <div class="lm-vocab-ratings" ${(state.reviewing||state.dailyNew)?'':'hidden'} role="group" aria-label="გამეორების შეფასება">${SRS_RATINGS.map(r=>`<button type="button" data-action="vocab-rate" data-category="${r.grade}">${r.label}<small>${r.hint}</small></button>`).join('')}</div>
    <div class="vocab-actions">
@@ -228,7 +238,8 @@ export function renderVocabulary(){
     <label class="vocab-theme-filter" for="vocab-theme-search">
       ${asset('topics-stack')}<input id="vocab-theme-search" type="search" placeholder="მოძებნე სიტყვების თემა..." autocomplete="off" aria-label="სიტყვების თემების ძებნა">
     </label>
-    <div class="vocab-topics-grid">${categories}</div>
+    <p class="v174-topics-hint">გადაფურცლე გვერდით თემების სანახავად <span aria-hidden="true">↔</span></p>
+    <div class="vocab-topics-grid" role="region" tabindex="0" aria-label="სიტყვების თემები — ორი რიგი, ჰორიზონტალური სქროლი">${categories}</div>
   </section>
   <p class="vocab-demo-note">${lang==='de'?`გერმანული: ${words.length} ჩანაწერი ${germanLevel()} დონეზე. მასალა გადმოტანილია მოწოდებული JSON-დან; არაა ოფიციალურად სერტიფიცირებული სასწავლო სია.`:`${l.label} — ${words.length} სადემონსტრაციო სიტყვა; სრული მონაცემები ჯერ დაუკავშირებელია.`}</p>
  </div>`;
@@ -237,9 +248,6 @@ export function renderVocabulary(){
 export function updateVocabulary(root=document,{animateWord=true}={}){
  const page=root.querySelector('.vocab-page');if(!page)return;
  const lang=selectedLanguage(),state=loadState(lang),all=allWords(lang),words=filteredWords(lang,state),word=currentWord(lang,state);
- const exampleState=exampleQuality(word);
- const notice=page.querySelector('[data-v164-quality-note]');if(notice)notice.textContent=exampleState.message;
- for(const btn of page.querySelectorAll('[data-action^="vocab-speak-sentence"]')){btn.disabled=!exampleState.usable;btn.title=exampleState.usable?'':'მაგალითი ჯერ რედაქტირებას ელოდება';}
  const card=page.querySelector('#vocab-flashcard');
  if(!card)return;
  // Front and back always exist, so the browser rotates real 3D surfaces rather than swapping text.
@@ -258,11 +266,7 @@ export function updateVocabulary(root=document,{animateWord=true}={}){
  }
  card.classList.toggle('is-flipped',state.flipped);
  card.setAttribute('data-current-word',word?.id||'');
- const plan=dailySrsPlan(all,state.srs,Date.now(),newGoalRemaining(state));
- const due=page.querySelector('[data-srs-due]');if(due)due.textContent=`დღეს გასამეორებელი: ${plan.dueTotal} სიტყვა`;
- for(const [tag,value] of [['due',plan.dueTotal],['new',plan.newWords.length],['done',plan.completedToday]]){
-  const el=page.querySelector(`[data-v170-${tag}]`);if(el)el.textContent=value;
- }
+ fitVocabularyCard(root);
  const ratings=page.querySelector('.lm-vocab-ratings');if(ratings)ratings.hidden=!(state.reviewing||state.dailyNew);
  let reviewTip=page.querySelector('.lm-vocab-review-mode');if((state.reviewing||state.dailyNew)&&!reviewTip){reviewTip=document.createElement('p');reviewTip.className='lm-vocab-review-mode';reviewTip.textContent='🔁 გამეორების რეჟიმი — შეაფასე, რამდენად კარგად გახსოვს სიტყვა';ratings?.before(reviewTip)}else if(!(state.reviewing||state.dailyNew))reviewTip?.remove();
  const learn=page.querySelector('.vocab-action-learn');

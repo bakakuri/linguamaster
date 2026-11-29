@@ -1,5 +1,4 @@
 import {img,escapeHTML,languages} from '../core/data.js';
-import {renderMistakePractice} from './mistake-practice.js';
 import {selectedLanguage,completedLesson,levelCompletedCount,levelUnlocked} from '../core/store.js';
 import {demoLessonTitles,demoWordCount} from '../data/lesson-catalog.js';
 import {hasGermanLevel,germanLesson,germanLessonCount,germanCurriculum} from '../data/german-course.js';
@@ -35,8 +34,7 @@ export function renderLessons({level='A1'}={}){
   const lessonNumber=i+1;
   const bar=state==='done'?100:0;
   const details=current.code==='de'?germanLesson(level,lessonNumber)?.curriculum:null;
-  const module=courseModules.find(m=>m.fromLesson===lessonNumber);
-  return `${module?`<div class="lm-v16-module-heading"><strong>📚 ${escapeHTML(module.title)}</strong><small>${module.fromLesson}–${module.toLesson} გაკვეთილი · ${escapeHTML(module.stage)}</small></div>`:''}<div class="lesson-timeline-item ${state}">
+  return `<div class="lesson-timeline-item ${state}">
     <span class="timeline-dot" aria-hidden="true"></span>
     <button class="lesson-row ${state}" type="button" data-action="open-lesson" data-lesson="${lessonNumber}" data-locked="${clickable?'false':'true'}"
       aria-label="გაკვეთილი ${lessonNumber}: ${escapeHTML(title)}${clickable?'':' — დაბლოკილია'}">
@@ -68,12 +66,6 @@ export function renderLessons({level='A1'}={}){
     ${img('lessons-mascot.png','მოსწავლე ყვითელი ყურსასმენებით და ლურჯი წიგნით','lesson-banner-girl')}
   </section>
   <section class="cefr-grid" aria-label="სასწავლო დონეები">${levels}</section>
-  ${curriculum?`<section class="lm-v16-course-overview" aria-label="${level} დონის სასწავლო მიზნები">
-    <div class="lm-v16-course-heading"><span>🎯 ${level} · ${escapeHTML(curriculum.label)}</span><small>${courseModules.length} მოდული</small></div>
-    <p>${escapeHTML(curriculum.summary)}</p>
-    <details><summary>რის გაკეთებას შევძლებ ამ დონეზე?</summary><ul>${Object.entries(curriculum.canDo).map(([skill,description])=>`<li><strong>${escapeHTML(({listening:'მოსმენა',reading:'კითხვა',interaction:'ურთიერთობა',speaking:'მეტყველება',writing:'წერა',mediation:'ინფორმაციის გადაცემა'})[skill]||skill)}:</strong> ${escapeHTML(description)}</li>`).join('')}</ul>
-    <p class="lm-v16-disclaimer">ეს სილაბუსი CEFR-ის პრინციპებზეა ორიენტირებული, მაგრამ ოფიციალური აკრედიტაცია ან დონის დადასტურება არ არის.</p></details>
-  </section>`:''}
   <section class="lesson-progress-card" aria-label="${level} კურსის რეალური პროგრესი">
    <div class="lesson-progress-donut" style="--percent:${p}"><span>${p}%</span></div>
    <div class="lesson-progress-copy"><strong>${activeLevel} დონის პროგრესი</strong>
@@ -83,7 +75,6 @@ export function renderLessons({level='A1'}={}){
    <div class="lesson-trophy">${img('lessons-reward-trophy.png','','')}
      <span>${completeCount}/${total}</span></div>
   </section>
-  ${current.code==='de'?renderMistakePractice(level):''}
   <section class="lesson-list" role="region" tabindex="0" aria-label="გაკვეთილების სია — ${lessonTitles.length} გაკვეთილი, დამოუკიდებელი სქროლი">${lessonStates}</section>
   <div class="lesson-actions"><button class="gold-button lesson-first-button" type="button" data-action="open-lesson" data-lesson="1" data-locked="false">
      პირველი გაკვეთილი <span aria-hidden="true">➜</span></button>

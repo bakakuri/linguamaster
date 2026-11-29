@@ -8,7 +8,6 @@ import {productionMarkup} from './lesson-production.js';
 import {advancedTopicMarkup} from './lesson-topic-v15-1.js';
 import {recordLearningAttempt} from '../core/learning-mistakes.js';
 import {exampleQuality} from '../core/example-quality-v16-4.js';
-import {pronunciationQuality} from '../core/pronunciation-quality-v16-7.js';
 import {germanPronunciationGuide} from '../data/pronunciation-guide-v16-7.js';
 import {a1Dialogue} from '../data/lesson-dialogues.js';
 import {a1Grammar} from '../data/lesson-grammar-a1.js';
@@ -131,21 +130,12 @@ function grammarMarkup(level,num){
 }
 function wordList(words){return words.map((w,i)=>{
  const exampleState=exampleQuality(w);
- const ipaState=pronunciationQuality(w);
  return `<details class="lm-lesson-word" ${i===0?'open':''}>
  <summary><span class="lm-lesson-index">${String(i+1).padStart(2,'0')}</span><strong>${safe(w.term)}</strong><small>${safe(w.translation)}</small></summary>
- <div class="lm-word-inner"><p><b>IPA:</b> ${safe(w.phonetic||'სიტყვის IPA დამოწმებას ელოდება')} ${w.phoneticKa?`<span>· ქართული მიახლოება: ${safe(w.phoneticKa)}</span>`:''}</p>
- <small class="v167-pronunciation-status">🔎 ${safe(ipaState.short)}. ${safe(ipaState.message)}</small>
- ${exampleState.usable?`<p lang="de">${safe(w.example)}</p><p>${safe(w.exampleKa)}</p>`:`<p class="v164-template-warning" role="note">${safe(exampleState.message)}</p>`}
+ <div class="lm-word-inner">${w.phonetic||w.phoneticKa?`<p>${w.phonetic?`<b>IPA:</b> ${safe(w.phonetic)}`:''} ${w.phoneticKa?`<span>· ქართული მიახლოება: ${safe(w.phoneticKa)}</span>`:''}</p>`:''}
+ ${exampleState.usable?`<p lang="de">${safe(w.example)}</p><p>${safe(w.exampleKa)}</p>`:''}
  ${exampleState.usable&&w.examplePhonetic?`<small>${/[ა-ჰ]/.test(w.examplePhonetic)?'წინადადების ქართული ფონეტიკური მიახლოება':'წინადადების IPA (წყაროში მოცემული)'}: ${safe(w.examplePhonetic)}</small>`:''}
  ${w.grammarTip?`<small>📘 ${safe(w.grammarTip)}</small>`:''}
- ${(w.v168ExampleStatus||w.v167ExampleStatus||w.v166ExampleStatus||w.v165ExampleStatus||w.v164ExampleStatus)?`<small class="lm-source-note">✍️ ${safe(exampleState.message)}</small>`:''}
- ${w.v167HeadwordSource?`<small class="lm-source-note">📖 V16.7: არტიკლი ან სიტყვა ლექსიკონურ წყაროსთან გასწორდა; ძველი IPA და ქართული წაკითხვა გაუქმდა, რადგან ახალ ფორმას აღარ შეესაბამებოდა.</small>`:''}
- ${w.v166DictionarySource?`<small class="lm-source-note">📖 V16.6: სიტყვის ფორმა/მნიშვნელობა გადამოწმებულია ლექსიკონთან; ${w.v166IPAScope==='headword_only_no_article'?'IPA მხოლოდ მთავარ სიტყვას შეესაბამება, არტიკლის გარეშე.':'სრული IPA ჯერ გადასამოწმებელია.'}</small>`:''}
- ${w.v165NounArticleStatus?`<small class="lm-source-note">📖 არსებითი სახელის არტიკლი გადამოწმებულია Duden-ის მიხედვით. სრული გამოთქმა მხოლოდ შესაბამისი წყაროს არსებობისას განახლდა.</small>`:''}
- ${!w.v167ExampleStatus&&!w.v166ExampleStatus&&!w.v165ExampleStatus&&!w.v164ExampleStatus&&w.v163ExampleStatus?`<small class="lm-source-note">ℹ V16.3-ში განახლებული წინადადება ჯერ გადასამოწმებელია.</small>`:w.v162ExampleStatus?`<small class="lm-source-note">ℹ V16.2-ის მაგალითი დამოუკიდებლად არ შემოწმებულა.</small>`:w.v161ExampleStatus?`<small class="lm-source-note">ℹ V16.1-ის მაგალითი საჭიროებს დამატებით შემოწმებას.</small>`:''}
- ${w.v162WordTranscriptionSource?`<small class="v162-word-provenance">🔎 სიტყვების IPA და ქართული გამოთქმა საორიენტაციოა და არა დამოუკიდებლად დამოწმებული.</small>`:''}
- ${(w.qaFlags||[]).includes('foreign_ka_phonetic')?`<small class="lm-source-note">ℹ სიტყვის ქართული ფონეტიკა წყაროში არ არის.</small>`:''}
  <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="${safe(w.term)}" aria-label="${safe(w.term)} სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-rate="slow" data-term="${safe(w.term)}" aria-label="სიტყვის ნელა მოსმენა">🔊 0.7× სიტყვა</button>
  ${exampleState.usable?`<button type="button" data-action="lesson-speak" data-term="${safe(w.example)}" aria-label="მაგალითის მოსმენა">▶ წინადადება</button><button type="button" data-action="lesson-speak" data-rate="slow" data-term="${safe(w.example)}" aria-label="წინადადების ნელა მოსმენა">▶ 0.7× წინადადება</button>`:''}
  </div></div></details>`;
@@ -196,17 +186,10 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  const data=sourceLesson(level,lessonNumber);
  if(!data?.words.length)return `<div class="internal-page lm-lesson-page">${head}<section class="lm-lesson-block"><p>გაკვეთილის მასალა ვერ მოიძებნა.</p></section></div>`;
  const quiz=quizData(data.words);
- const goal=data.plan.curriculum;
  return `<div class="internal-page lm-lesson-page">${head}
  <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>${safe(title)}</h1><p>${level} · გაკვეთილი ${lessonNumber}/${germanLessonCount(level)} · ${data.words.length} ახალი სიტყვა</p></div></div>
- ${goal?`<section class="lm-lesson-block lm-v16-objectives" aria-label="გაკვეთილის სასწავლო მიზნები">
- <h2>🎯 ამ გაკვეთილის მიზანი</h2><p>${safe(goal.measurableObjective)}</p>
- <p class="lm-v16-practice"><strong>დამატებითი პრაქტიკა:</strong> ${safe(goal.practiceSuggestion)}</p>
- <small>ძირითადი შეფასება სრულდება არსებული ლექსიკისა და გრამატიკის ტესტებით. დამატებითი პრაქტიკის შესრულება ავტომატურად არ ფასდება.</small>
- </section>`:''}
  <section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words">${wordList(data.words)}</div></section>
  <details class="lm-lesson-block v167-pronunciation-guide"><summary>🔊 გერმანული გამოთქმის მოკლე სახელმძღვანელო — IPA და ქართული მიახლოება</summary>
- <p>ეს ზოგადი წესებია და არა ზემოთ მოცემული სიტყვების ინდივიდუალურად გადამოწმებული IPA. ქართული ტრანსკრიფცია მიახლოებითია; მოუსმინე ნამდვილ გერმანულ ხმას, როცა შესაძლებელია.</p>
  <div class="v167-guide-items">${germanPronunciationGuide.map(r=>`<div class="v167-guide-item"><strong>${safe(r.pattern)}</strong><span>${safe(r.sound)}</span><span lang="de">${safe(r.example)}</span><small>${safe(r.hint)}</small><button type="button" data-action="lesson-speak" data-term="${safe(r.example)}" aria-label="${safe(r.example)} სიტყვის მოსმენა">🔊</button></div>`).join('')}</div>
  </details>
  ${grammarMarkup(level,lessonNumber)}
@@ -215,7 +198,7 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  ${productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))}
  <section class="lm-lesson-block lm-lesson-quiz" id="lesson-knowledge-check">${quizMarkup(level,lessonNumber,quiz)}</section>
  <button type="button" class="lm-lesson-back" data-section="lessons">← გაკვეთილების ჩამონათვალი</button>
- <p class="lm-lesson-disclaimer">გრამატიკის მაგალითები სარედაქციო სასწავლო მასალაა და ლექსიკის წყაროს პირდაპირი ნაწყვეტი არ არის. სიტყვების მონაცემები მოწოდებული A1–C2 JSON კრებულიდანაა. CEFR კლასიფიკაცია და ფონეტიკა ოფიციალურად არ არის დამოწმებული. გაკვეთილი სრულდება მხოლოდ ტესტის ჩაბარების შემდეგ.</p></div>`;
+ </div>`;
 }
 export function lessonPlayerAction(action,d,root,level,num){
  if(!hasGermanLevel(level))return {handled:false};

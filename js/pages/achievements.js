@@ -17,7 +17,7 @@ export function achievementSnapshot(){
  const items=[
   {id:'first-lesson',awardIcon:'first-lesson',title:'პირველი გაკვეთილი',desc:'დაასრულე პირველი გაკვეთილი',current:lessonUnits,target:1},
   {id:'target',awardIcon:'practice-target',title:'10 ვარჯიში',desc:'შეასრულე ათი სავარჯიშო',current:done,target:10},
-  {id:'streak',awardIcon:'daily-calendar',title:'7 დღის სერია',desc:'ისწავლე შვიდი დღე ზედიზედ (UTC)',current:streak,target:7},
+  {id:'streak',awardIcon:'daily-calendar',title:'7 დღის სერია',desc:'ისწავლე შვიდი დღე ზედიზედ',current:streak,target:7},
   {id:'reader',awardIcon:'lesson-master',title:'ლექსიკის ოსტატი',desc:'შეისწავლე 20 სიტყვა',current:learned,target:20},
   {id:'fitness',awardIcon:'gym-badge',title:'ვარჯიშების განძი',desc:'დაასრულე 5 ვარჯიში',current:done,target:5},
   {id:'listen',awardIcon:'listening-badge',title:'მოსმენის ჩემპიონი',desc:'შეასრულე 5 მოსმენის ვარჯიში',current:Number(modes.listening)||0,target:5},

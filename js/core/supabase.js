@@ -1,10 +1,14 @@
 // LinguaMaster V14 — first-party REST integration with Supabase Auth / PostgREST.
 // No frameworks, build step or localStorage; the public publishable key is safe
 // to ship. RLS policies are the actual server-side authorization boundary.
-import {enqueue,pending,flush,conflicts,commitConflictDecision,writeSnapshot,readSnapshot,refreshOutboxStatus} from './offline-outbox.js';
+import {enqueue,pending,flush,conflicts,commitConflictDecision,writeSnapshot,readSnapshot,refreshOutboxStatus,
+ failedOperations as parkedFailures,retryFailed,discardFailed,clearSnapshots} from './offline-outbox.js';
 import {scheduleSrs} from './srs.js';
-export const SUPABASE_URL='https://ezqyjcfngcpfeikzdqcu.supabase.co';
-export const SUPABASE_PUBLISHABLE_KEY='sb_publishable_gzugaeifjx3KWqJbtccWhw_MOyicjhV';
+import {learnerTimeZone} from './learner-time.js';
+// V19.1: project URL and publishable key live ONLY in js/config.js.
+// Keep that file when a new release ZIP is copied over the repository.
+import {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY} from '../config.js';
+export {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY};
 const DB='linguamaster-auth-v14';
 let session=null;
 let user=null;
@@ -118,7 +122,9 @@ export async function flushOutbox(){
      throw conflictError('სიტყვა სხვა მოწყობილობაზე შეიცვალა',answer);
     }
     if(!['applied','already_applied'].includes(answer?.status))throw Error('რჩეულების სინქრონიზაციის გაურკვეველი პასუხი');
-    favoriteRevisions.set(favoriteKey(lang,id),Number(answer.revision)||0);
+    // Never lower the local counter: later taps may already be queued with higher revisions.
+    const k=favoriteKey(lang,id);
+    favoriteRevisions.set(k,Math.max(favoriteRevisions.get(k)||0,Number(answer.revision)||0));
    }
   }
   if(user?.id!==owner)throw Error('Account changed after sync request');
@@ -134,6 +140,18 @@ export async function flushOutbox(){
 export function updateOutboxStatus(){refreshOutboxStatus(user?.id)}
 export async function pendingOperations(){return user?.id?pending(user.id):[]}
 export async function favoriteConflicts(){return user?.id?conflicts(user.id):[]}
+// V19.1: writes the server rejected permanently (4xx). They no longer block the queue.
+export async function failedOperations(){return user?.id?parkedFailures(user.id):[]}
+export async function retryFailedOperation(seq){
+ if(!user?.id)throw Error('ანგარიშში შესვლა აუცილებელია');
+ await retryFailed(user.id,seq);
+ if(navigator.onLine!==false)await flushOutbox().catch(()=>{});
+ return {queued:true};
+}
+export async function discardFailedOperation(seq){
+ if(!user?.id)throw Error('ანგარიშში შესვლა აუცილებელია');
+ return discardFailed(user.id,seq);
+}
 export async function resolveFavoriteConflict(seq,useLocal){
  if(!user?.id)throw Error('ანგარიშში შესვლა აუცილებელია');
  const owner=user.id;
@@ -150,6 +168,7 @@ export async function resolveFavoriteConflict(seq,useLocal){
   const value=body.p_favorite??body.favorite;
   if(typeof value!=='boolean')throw Error('რჩეულის მდგომარეობა უცნობია');
   selectedMutation=favoriteMutation(language,wordId,value,revision);
+  favoriteRevisions.set(favoriteKey(language,wordId),revision+1);
  }
  // V15.6: enqueue the chosen replacement AND retire the conflict atomically.
  // Interrupted browser transactions never lose the user's decision.
@@ -321,16 +340,44 @@ function callbackTokens(){
  if(!p.get('access_token')||!p.get('refresh_token'))return null;
  return {tokens:{access_token:p.get('access_token'),refresh_token:p.get('refresh_token'),expires_in:Number(p.get('expires_in')||3600)},type:p.get('type')};
 }
+// V19.1: an e-mail link carries tokens in the URL hash. Anyone can craft such a link
+// with THEIR OWN tokens, so the incoming account is verified first and never silently
+// replaces a different signed-in account. The e-mail is shown to the user afterwards.
+let callbackAccount=null;
+export function takeCallbackAccount(){const value=callbackAccount;callbackAccount=null;return value}
+async function acceptCallback(callback){
+ const route=callback.type==='recovery'?'reset':'dashboard/home';
+ // Remove tokens from the address bar before anything else can read or log them.
+ history.replaceState(null,'',location.pathname+location.search+'#'+route);
+ const incoming=await request('/auth/v1/user',{token:callback.tokens.access_token});
+ if(!incoming?.id)throw Error('ბმულის ანგარიში ვერ დადასტურდა');
+ const cached=normalizeSession(await authCache());
+ if(cached?.user?.id&&cached.user.id!==incoming.id){
+  const accepted=typeof confirm==='function'&&confirm(
+   `ეს ბმული სხვა ანგარიშში შეგიყვანს: ${incoming.email||'უცნობი ელფოსტა'}.\n`+
+   `ახლა შესული ხარ როგორც ${cached.user.email||'სხვა ანგარიში'}. გავაგრძელოთ?`);
+  if(!accepted){
+   history.replaceState(null,'',location.pathname+location.search+'#dashboard/home');
+   session=cached;return false;
+  }
+ }
+ await persistSession({...callback.tokens,user:incoming});
+ if(callback.type==='recovery')sessionStorage.setItem('linguamaster-password-recovery','1');
+ callbackAccount=incoming.email||'';
+ return true;
+}
 export async function initializeSupabase(){
  if(authInit)return {user,profile};
  authInit=true;
  try{
   const callback=callbackTokens();
   if(callback){
-   await persistSession(callback.tokens);
-   const route=callback.type==='recovery'?'reset':'dashboard/home';
-   history.replaceState(null,'',location.pathname+location.search+'#'+route);
-   if(callback.type==='recovery')sessionStorage.setItem('linguamaster-password-recovery','1');
+   try{await acceptCallback(callback)}
+   catch(error){
+    // A broken or foreign link must not sign out the account already on this device.
+    console.warn('Auth link rejected:',error?.message);
+    if(!session){const cached=await authCache();if(cached)session=normalizeSession(cached)}
+   }
   }else{
    const cached=await authCache();if(cached)session=normalizeSession(cached);
   }
@@ -382,8 +429,12 @@ export async function finishPasswordRecovery(password){
  await logoutSupabase();
 }
 export async function logoutSupabase(){
+ const owner=user?.id||session?.user?.id||null;
  if(session?.access_token)try{await request('/auth/v1/logout',{method:'POST',token:await accessToken()})}catch(e){console.warn('Remote sign-out:',e.message)}
  await persistSession(null);user=null;profile=null;favoriteRevisions.clear();
+ // V19.1: cached copies of this learner's profile/words/lessons are not left on a shared device.
+ // Unsent writes stay queued under the same account so no progress is lost.
+ if(owner)await clearSnapshots(owner).catch(e=>console.warn('Local snapshot cleanup:',e?.message));
  signalSession('SIGNED_OUT');
 }
 export async function loadProfile(){
@@ -437,7 +488,14 @@ export async function fetchWordProgress(language){
   const id=body.p_word_id||body.word_id;
   if(!id)continue;
   const previous={learned:false,favorite:false,review_count:0,...(map.get(id)||{})};
-  if(['rpc/lm_set_word_favorite','rpc/lm_set_word_favorite_v2'].includes(item.table))map.set(id,{...previous,favorite:!!body.p_favorite});
+  if(['rpc/lm_set_word_favorite','rpc/lm_set_word_favorite_v2'].includes(item.table)){
+   map.set(id,{...previous,favorite:!!body.p_favorite});
+   // Queued favorites will raise the server revision; keep the local counter ahead of them.
+   if(item.table==='rpc/lm_set_word_favorite_v2'){
+    const k=favoriteKey(language,id);
+    favoriteRevisions.set(k,Math.max(favoriteRevisions.get(k)||0,(Number(body.p_expected_revision)||0)+1));
+   }
+  }
   else if(item.table==='rpc/lm_apply_word_review'){
    const at=Date.parse(body.p_reviewed_at);
    map.set(id,{...previous,...scheduleSrs(previous,Number(body.p_grade),Number.isFinite(at)?at:Date.now())});
@@ -454,9 +512,18 @@ export async function saveWordProgress(language,wordId,{learned,favorite}={}){
  if(!user||!validLanguages.has(language)||!wordId)throw Error('სიტყვის შენახვას ავტორიზაცია სჭირდება');
  const ops=[];
  if(learned!==undefined)ops.push(reviewMutation(language,wordId,learned?2:0));
- if(favorite!==undefined)ops.push(favoriteMutation(language,wordId,favorite,favoriteRevisions.get(favoriteKey(language,wordId))||0));
+ // V19.1: each applied v2 favorite raises the server revision by exactly one. The local
+ // counter is raised synchronously, so a second tap before the first reply is queued
+ // with the NEXT revision instead of a stale one (which used to create a false conflict).
+ const k=favoriteKey(language,wordId),expected=favoriteRevisions.get(k)||0;
+ if(favorite!==undefined){ops.push(favoriteMutation(language,wordId,favorite,expected));favoriteRevisions.set(k,expected+1)}
  if(!ops.length)return {queued:false};
- return queueWrites(ops);
+ try{return await queueWrites(ops)}
+ catch(error){
+  // Nothing was stored locally: undo the optimistic revision step.
+  if(favorite!==undefined&&favoriteRevisions.get(k)===expected+1)favoriteRevisions.set(k,expected);
+  throw error;
+ }
 }
 export async function saveSrsReview(language,wordId,metrics){
  if(!user||!validLanguages.has(language)||!wordId)throw Error('SRS-ს ავტორიზაცია სჭირდება');
@@ -466,10 +533,18 @@ export async function saveSrsReview(language,wordId,metrics){
  await queueWrites([op]);
  return metrics;
 }
+// V19.1: send the learner's time zone; fall back to the old signature until migration 010 runs.
+async function rpcWithTimeZone(name,body){
+ try{return await query('rpc/'+name,{method:'POST',body:{...body,p_tz:learnerTimeZone()}})}
+ catch(e){
+  if(e.httpStatus===404||e.errorCode==='PGRST202')return query('rpc/'+name,{method:'POST',body});
+  throw e;
+ }
+}
 export async function fetchProgressSummary(language='de'){
  if(!user||!validLanguages.has(language))return null;
  try{
-  const data=await query('rpc/lm_progress_summary',{method:'POST',body:{p_language:language}});
+  const data=await rpcWithTimeZone('lm_progress_summary',{p_language:language});
   await writeSnapshot(user.id,'summary:'+language,data).catch(()=>{});
   return data;
  }catch(e){if(connectionFailure(e))return await readSnapshot(user.id,'summary:'+language)||null;throw e}
@@ -602,7 +677,7 @@ export async function checkWritingService(){
 export async function adminQuery(table,opts={}){return query(table,opts)}
 export async function fetchDailyGame(language='de') {
  if(!user||!validLanguages.has(language))return null;
- try{return await query('rpc/lm_daily_game_v171',{method:'POST',body:{p_language:language}})}
+ try{return await rpcWithTimeZone('lm_daily_game_v171',{p_language:language})}
  catch(e){
   // Before the additive migration runs, show only known aggregate counts.
   if(e.httpStatus===404||e.errorCode==='PGRST202'||e.errorCode==='42P01')return null;

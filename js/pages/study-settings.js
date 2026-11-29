@@ -1,4 +1,5 @@
-import {saveProfile,remoteProfile,favoriteConflicts,resolveFavoriteConflict,flushOutbox,pendingOperations} from '../core/supabase.js';
+import {saveProfile,remoteProfile,favoriteConflicts,resolveFavoriteConflict,flushOutbox,pendingOperations,
+ failedOperations,retryFailedOperation,discardFailedOperation} from '../core/supabase.js';
 import {runDeviceChecks,reportText} from '../core/device-diagnostics.js';
 import {h,icon,heading,card,read,save,studyLang,motionClass} from './study-shared.js';
 let latestDiagnostics=null;
@@ -25,7 +26,47 @@ function workspace(){const s=get();return `${heading('პარამეტრ�
  <p class="study-note">თუ მეორე მოწყობილობამ იგივე სიტყვა შეცვალა, ოფლაინ ცვლილება ჩუმად აღარ გადაფარავს მას. თვითონ აირჩიე, რომელი ვერსია შენარჩუნდეს.</p>
  <button type="button" class="settings-pill" data-action="study-settings-conflicts-refresh">კონფლიქტების შემოწმება</button>
  <p class="lm-conflict-status" role="status">ჯერ არ შემოწმებულა.</p>
- <div class="lm-conflict-list"></div>`,'settings-section')}`;
+ <div class="lm-conflict-list"></div>`,'settings-section')}
+ ${card(`<h3>⚠ სერვერის მიერ უარყოფილი ჩანაწერები</h3>
+ <p class="study-note">თუ სერვერმა ცვლილება ვერ მიიღო (მაგ. ტელეფონის არასწორი საათის ან ბაზის ცვლილების გამო), ის აქ გადადის და დანარჩენი ცვლილებები ჩვეულებრივ იგზავნება. შეგიძლია ხელახლა სცადო ან წაშალო.</p>
+ <button type="button" class="settings-pill" data-action="study-settings-failed-refresh">უარყოფილი ჩანაწერების შემოწმება</button>
+ <p class="lm-failed-status" role="status">ჯერ არ შემოწმებულა.</p>
+ <div class="lm-failed-list"></div>`,'settings-section')}`;
+}
+function describeOperation(row){
+ const b=row.body||{};
+ if(row.table==='rpc/lm_apply_word_review')return 'სიტყვის გამეორება · '+(b.p_word_id||'');
+ if(row.table==='rpc/lm_complete_lesson_once')return `გაკვეთილი · ${b.p_level||''} · ${b.p_lesson_id||''}`;
+ if(row.table==='rpc/lm_set_word_favorite_v2'||row.table==='rpc/lm_set_word_favorite')return 'რჩეული · '+(b.p_word_id||'');
+ if(row.table==='lm_study_events')return 'აქტივობა · '+(b.event_type||'');
+ if(row.table==='lm_lesson_attempts')return `გაკვეთილის პასუხი · ${b.level||''} · ${b.lesson_id||''}`;
+ if(row.table==='lm_profiles')return 'პროფილის პარამეტრები';
+ return String(row.table||'ჩანაწერი');
+}
+async function refreshFailed(pane){
+ const list=pane.querySelector('.lm-failed-list'),status=pane.querySelector('.lm-failed-status');
+ if(!list)return;
+ try{
+  const rows=await failedOperations();
+  if(status)status.textContent=rows.length?`${rows.length} ჩანაწერი სერვერმა უარყო`:'უარყოფილი ჩანაწერი არ არის ✓';
+  list.innerHTML=rows.map(row=>`<article class="lm-conflict-item"><b>${h(describeOperation(row))}</b>
+   <small>${h(String(row.created_at||'').slice(0,16).replace('T',' '))} · ${h(String(row.http_status||''))} ${h(row.reason||'')}</small>
+   <div class="lm-conflict-actions"><button type="button" class="settings-pill" data-action="study-settings-failed-retry" data-seq="${Number(row.seq)}">ხელახლა ცდა</button>
+   <button type="button" class="settings-pill danger" data-action="study-settings-failed-discard" data-seq="${Number(row.seq)}">წაშლა</button></div></article>`).join('');
+ }catch(error){if(status)status.textContent='შემოწმება ვერ მოხერხდა: '+String(error?.message||error)}
+}
+async function applyFailedDecision(action,seq,pane){
+ const status=pane.querySelector('.lm-failed-status');
+ if(action==='study-settings-failed-discard'&&typeof confirm==='function'&&!confirm('ეს ცვლილება სამუდამოდ წაიშლება და სერვერზე აღარ გაიგზავნება. გავაგრძელოთ?'))return;
+ const buttons=[...pane.querySelectorAll('.lm-failed-list button')];
+ buttons.forEach(b=>b.disabled=true);
+ if(status)status.textContent='მიმდინარეობს…';
+ try{
+  if(action==='study-settings-failed-retry')await retryFailedOperation(seq);
+  else await discardFailedOperation(seq);
+  await refreshFailed(pane);
+ }catch(error){if(status)status.textContent='ვერ შესრულდა: '+String(error?.message||error)}
+ finally{buttons.forEach(b=>{if(b.isConnected)b.disabled=false})}
 }
 async function performDiagnostics(pane){
  const status=pane.querySelector('.lm-diag-status'),results=pane.querySelector('.lm-diag-results');
@@ -63,8 +104,8 @@ async function syncNow(pane){
   const before=(await pendingOperations()).length;
   const completed=await flushOutbox();
   const after=(await pendingOperations()).length;
-  const issues=(await favoriteConflicts()).length;
-  if(status)status.textContent=`გაიგზავნა ${completed} ცვლილება (მანამდე ${before}); დარჩა ${after} რიგში, ${issues} კონფლიქტი.${after||issues?' ბრაუზერის მონაცემები არ წაშალო.':' ✓'}`;
+  const issues=(await favoriteConflicts()).length,rejected=(await failedOperations()).length;
+  if(status)status.textContent=`გაიგზავნა ${completed} ცვლილება (მანამდე ${before}); დარჩა ${after} რიგში, ${issues} კონფლიქტი, ${rejected} უარყოფილი.${after||issues||rejected?' ბრაუზერის მონაცემები არ წაშალო.':' ✓'}`;
  }catch(error){if(status)status.textContent='სინქრონიზაცია ვერ დასრულდა: '+String(error?.message||error)}
  finally{if(button)button.disabled=false}
 }
@@ -100,6 +141,8 @@ export function renderSettingsCenter(){return `<div class="study-pane study-sett
 export function settingsAction(action,d,root){const pane=root.querySelector('.study-settings');if(!pane)return false;const s=get();
  if(action==='study-settings-conflicts-refresh'){refreshConflicts(pane);return true;}
  if(action==='study-settings-conflicts-use-server'||action==='study-settings-conflicts-use-local'){applyConflictDecision(action,d.seq,pane);return true;}
+ if(action==='study-settings-failed-refresh'){refreshFailed(pane);return true;}
+ if(action==='study-settings-failed-retry'||action==='study-settings-failed-discard'){applyFailedDecision(action,d.seq,pane);return true;}
  if(action==='study-settings-diagnostics'){performDiagnostics(pane);return true;}
  if(action==='study-settings-sync-now'){syncNow(pane);return true;}
  if(action==='study-settings-diagnostics-copy'){copyDiagnostics(pane);return true;}

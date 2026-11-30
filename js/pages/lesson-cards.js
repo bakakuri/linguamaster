@@ -1,6 +1,6 @@
 // V19.2: lesson words as a deck of cards, one at a time.
 // ვისწავლე = learned (SRS grade 2), რთული = hard (SRS grade 0, comes back at the end of the deck),
-// გამეორება = show again at the end without saving anything; the mic in the corner plays the word.
+// გამეორება = to review (SRS grade 1), shown again at the end; the mic in the corner plays the word.
 import {escapeHTML} from '../core/data.js';
 import {selectedLanguage,currentUser} from '../core/store.js';
 import {exampleQuality} from '../core/example-quality-v16-4.js';
@@ -122,7 +122,10 @@ export function lessonCardAction(root,level,num,words,action,d,onError){
   case 'lesson-card-next':if(st.pos<st.queue.length)advance();break;
   case 'lesson-card-again':
    if(!w)break;
-   st.queue.push(current);advance();message='ეს სიტყვა ბოლოში კიდევ ერთხელ გამოჩნდება';
+   // V19.2: saved as "to review" (SRS grade 1) so it appears in the profile list.
+   gradeLessonWord(selectedLanguage(),w.id,1,onError);
+   st.hard.delete(current);st.learned.delete(current);
+   st.queue.push(current);advance();message='დაემატა გასამეორებლებში · ბოლოში კიდევ ერთხელ გამოჩნდება';
    break;
   case 'lesson-card-grade':{
    if(!w)break;

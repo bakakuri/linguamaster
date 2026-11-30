@@ -6,7 +6,7 @@ import {setDailyMetrics,clearDailyMetrics} from './gamification-v171.js';
 import {fetchDailyGame} from './supabase.js';
 import {learnerTimeZone,localDay,shiftDay} from './learner-time.js';
 
-const empty = () => ({language:'de',learned:0,favorites:0,lessons:{},exercises:0,quizzes:0,modes:{},days:[],ready:false});
+const empty = () => ({language:'de',learned:0,mastered:0,repeat:0,hard:0,favorites:0,lessons:{},exercises:0,exercisesRight:0,exercisesWrong:0,answersRight:0,answersWrong:0,quizzes:0,modes:{},modesRight:{},days:[],ready:false});
 let snapshot=empty();
 let ownerKey='';
 let pending=null;
@@ -45,7 +45,10 @@ export async function syncProgress(language='de',{force=false}={}){
   if(remoteUser()?.id!==user.id)return snapshot;
   const result={language,learned:Number(data?.learned)||0,favorites:Number(data?.favorites)||0,
    lessons:data?.lessons||{},exercises:Number(data?.exercises)||0,quizzes:Number(data?.quizzes)||0,
-   modes:data?.modes||{},days:Array.isArray(data?.days)?data.days:[],ready:true};
+   modes:data?.modes||{},days:Array.isArray(data?.days)?data.days:[],ready:true,
+   mastered:Number(data?.mastered)||0,repeat:Number(data?.repeat)||0,hard:Number(data?.hard)||0,
+   exercisesRight:Number(data?.exercises_right)||0,exercisesWrong:Number(data?.exercises_wrong)||0,
+   answersRight:Number(data?.answers_right)||0,answersWrong:Number(data?.answers_wrong)||0,modesRight:data?.modes_right||{}};
   if(ownerKey!==key && pending?.key!==key)return snapshot;
   snapshot=result;ownerKey=key;setDailyMetrics(user.id,language,daily);
   document.dispatchEvent(new CustomEvent('linguamaster-progress-updated',{detail:{language}}));

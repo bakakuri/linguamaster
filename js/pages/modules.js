@@ -7,6 +7,8 @@ import {renderGrammarCenter} from './study-grammar.js';
 import {renderSettingsCenter} from './study-settings.js';
 import {renderExercises} from './exercises.js';
 import {renderDictionary} from './dictionary.js';
+import {renderProfile} from './profile.js';
+import {renderChat} from './chat.js';
 import {renderAchievements} from './achievements.js';
 import {renderProgress} from './progress.js';
 import {renderAdmin} from './admin-v171.js';
@@ -24,6 +26,8 @@ export function renderModule(id,flip=false,quizAnswer='',opts={}){
  if(id==='coach')return renderLearningCoach();
  if(id==='lesson-detail')return renderLessonPlayer(opts);
  if(id==='words')return renderDictionary();
+ if(id==='profile')return renderProfile();
+ if(id==='chat')return renderChat();
  if(id==='games')return `<div class="internal-page exercise-page">${internalBanner('games',opts)}${renderExercises()}</div>`;
  if(id==='trophy')return `<div class="internal-page achievements-page">${internalBanner('trophy',opts)}${renderAchievements()}</div>`;
  if(id==='progress')return `<div class="internal-page progress-page">${internalBanner('progress',opts)}${renderProgress()}</div>`;

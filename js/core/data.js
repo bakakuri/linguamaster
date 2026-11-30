@@ -5,6 +5,8 @@ export const features=[
  {id:'words',label:'ლექსიკა',icon:'words'},
  {id:'games',label:'ვარჯიშები',icon:'games'},
  {id:'trophy',label:'მიღწევები',icon:'trophy'},
+ {id:'profile',label:'პროფილი',icon:'user'},
+ {id:'chat',label:'ჩათი',icon:'chat'},
  {id:'progress',label:'პროგრესი',icon:'progress'},
  {id:'listen',label:'მოსმენა',icon:'listen'},
  {id:'speak',label:'საუბარი',icon:'speak'},

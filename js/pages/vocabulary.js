@@ -395,6 +395,11 @@ export function vocabAction(action,category=null,root=document){
 
 // V19.2: word cards inside a lesson share the vocabulary state, so a word marked
 // "learned" or "hard" in a lesson shows up the same way on the vocabulary page.
+export function localWordGrades(lang){
+ const state=loadState(lang),out=new Map();
+ for(const [id,m] of Object.entries(state.srs||{}))if(m&&Number.isInteger(m.last_grade))out.set(id,{grade:m.last_grade,at:m.last_reviewed_at||''});
+ return out;
+}
 export function lessonWordFlags(lang,wordId){
  const state=loadState(lang);
  return {learned:state.known.includes(wordId),favorite:state.favorites.includes(wordId)};

@@ -457,6 +457,11 @@ export async function saveProfile(changes){
  if(validLanguages.has(changes.target_language))allowed.target_language=changes.target_language;
  if(['A1','A2','B1','B2','C1','C2'].includes(changes.current_level))allowed.current_level=changes.current_level;
  if(Number.isInteger(changes.daily_goal)&&changes.daily_goal>=1&&changes.daily_goal<=100)allowed.daily_goal=changes.daily_goal;
+ // V19.2: public profile fields
+ if(typeof changes.display_name==='string'){const v=changes.display_name.trim().slice(0,40);if(v)allowed.display_name=v;}
+ if(typeof changes.bio==='string')allowed.bio=changes.bio.trim().slice(0,300)||null;
+ if(changes.avatar_path===null||(typeof changes.avatar_path==='string'&&changes.avatar_path.startsWith(user.id+'/')))allowed.avatar_path=changes.avatar_path;
+ if(typeof changes.show_on_leaderboard==='boolean')allowed.show_on_leaderboard=changes.show_on_leaderboard;
  if(!Object.keys(allowed).length)return;
  const updated={...profile,...allowed,user_id:user.id,updated_at:new Date().toISOString()};
  await writeSnapshot(user.id,'profile',updated);
@@ -697,4 +702,56 @@ export async function storageRequest(path,{method='GET',file,json,headers={}}={}
  if(account!==user?.id)throw Error('სესია შეიცვალა; ფაილის ოპერაცია ვერ დადასტურდა');
  if(!reply.ok){const err=Error(String(data?.message||data?.error||'Media Storage request failed').slice(0,220));err.httpStatus=reply.status;throw err;}
  return data;
+}
+
+// ---------- V19.2: profile photo, public cards, leaderboard, chat ----------
+export function avatarUrl(path){return path?SUPABASE_URL+'/storage/v1/object/public/avatars/'+String(path).split('/').map(encodeURIComponent).join('/'):'';}
+// The photo is shrunk to 256x256 WebP in the browser before upload (under 50 KB).
+export async function uploadAvatar(file){
+ if(!user)throw Error('ფოტოს ასატვირთად შედი ანგარიშზე');
+ if(!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file?.type||''))throw Error('აირჩიე JPG, PNG ან WebP სურათი');
+ if(file.size>15*1024*1024)throw Error('სურათი ძალიან დიდია (მაქს. 15 MB)');
+ const bitmap=await createImageBitmap(file);
+ const side=Math.min(bitmap.width,bitmap.height),size=256;
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=size;
+ canvas.getContext('2d').drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,size,size);
+ bitmap.close?.();
+ const blob=await new Promise((ok,fail)=>canvas.toBlob(b=>b?ok(b):fail(Error('სურათის დამუშავება ვერ მოხერხდა')),'image/webp',0.85));
+ const owner=user.id,name=`${owner}/avatar-${Date.now()}.webp`;
+ await storageRequest('/object/avatars/'+name,{method:'POST',file:blob,headers:{'Content-Type':'image/webp','x-upsert':'true','cache-control':'31536000'}});
+ const previous=profile?.avatar_path;
+ await saveProfile({avatar_path:name});
+ if(previous&&previous!==name)storageRequest('/object/avatars',{method:'DELETE',json:{prefixes:[previous]}}).catch(()=>{});
+ return name;
+}
+export async function fetchPublicProfiles(ids){
+ const list=[...new Set(ids)].filter(Boolean).slice(0,200);
+ if(!user||!list.length)return [];
+ return await query('rpc/lm_public_profiles_v192',{method:'POST',body:{p_ids:list}})||[];
+}
+export async function fetchLeaderboard(language='de',limit=10){
+ if(!user)return [];
+ return await query('rpc/lm_leaderboard_v192',{method:'POST',body:{p_language:language,p_limit:limit}})||[];
+}
+export async function fetchChatMessages({after=0,before=0,limit=40}={}){
+ if(!user)return [];
+ let filter='?select=id,user_id,body,created_at&order=id.desc&limit='+Math.min(100,Math.max(1,limit));
+ if(after)filter+='&id=gt.'+Number(after);
+ if(before)filter+='&id=lt.'+Number(before);
+ return (await query('lm_chat_messages',{filter})||[]).reverse();
+}
+export async function sendChatMessage(body){
+ if(!user)throw Error('ჩატში წერისთვის შედი ანგარიშზე');
+ const text=String(body||'').trim();
+ if(!text)throw Error('შეტყობინება ცარიელია');
+ if(text.length>1000)throw Error('შეტყობინება 1000 სიმბოლოზე გრძელია');
+ const rows=await query('lm_chat_messages',{method:'POST',body:{body:text},prefer:'return=representation'});
+ return rows?.[0]||null;
+}
+export async function hideChatMessage(id){return query('rpc/lm_chat_hide_v192',{method:'POST',body:{p_id:Number(id)}});}
+export async function chatUnreadCount(){if(!user)return 0;return Number(await query('rpc/lm_chat_unread_v192',{method:'POST',body:{}}))||0;}
+export async function markChatRead(lastId){if(!user||!lastId)return;await query('rpc/lm_chat_mark_read_v192',{method:'POST',body:{p_last_id:Number(lastId)}});}
+export async function isStaff(){
+ if(!user)return false;
+ try{const rows=await query('lm_admin_roles',{filter:'?select=role&user_id=eq.'+encodeURIComponent(user.id)});return rows?.some(r=>['owner','editor'].includes(r.role))||false;}catch{return false}
 }

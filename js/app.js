@@ -3,6 +3,10 @@ import {ensureGermanLevel,setGermanLevel,germanLevel} from './data/german-course
 import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft,showLessonStep,lessonWords} from './pages/lesson-player.js';
 import {lessonCardAction} from './pages/lesson-cards.js';
 import {mountDictionary,dictionaryAction} from './pages/dictionary.js';
+import {mountProfile,profileAction,profileSubmit,profilePhoto} from './pages/profile.js';
+import {mountChat,chatAction,chatSubmit,startUnreadWatch,refreshUnread} from './pages/chat.js';
+import {mountLeaderboard} from './pages/leaderboard.js';
+import {avatarMarkup} from './core/people.js';
 import {mistakePracticeAction} from './pages/mistake-practice.js';
 import {productionAction,productionDraft,productionRubric} from './pages/lesson-production.js';
 import {advancedTopicAction} from './pages/lesson-topic-v15-1.js';
@@ -125,6 +129,13 @@ function highlightNavigation(section){
   button.setAttribute('aria-current',active?'page':'false');
  }
 }
+// V19.2: pages that load their data after the markup is in place.
+function afterMount(section){
+ if(section==='home')mountLeaderboard(app).catch(()=>{});
+ if(section==='profile')mountProfile(app,{toast}).catch(e=>console.warn('Profile:',e.message));
+ if(section==='chat')mountChat(app).catch(e=>console.warn('Chat:',e.message));
+ else refreshUnread();
+}
 function swapDashboardContent(section){
  const container=app.querySelector('#dashboard-content');
  if(!container)return;
@@ -149,6 +160,7 @@ function swapDashboardContent(section){
  if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
  if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
  if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
+ afterMount(section);
  if(previous!==section)closeLanguageMenu();
 }
 function renderRoute(){
@@ -175,6 +187,7 @@ function renderRoute(){
    if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
    if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
    if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
+ afterMount(section);
   }else if(activeSection!==section||(section==='studio-course'&&detail!==activeStudioId)){
    // Back/forward between two Studio courses keeps the same section but must repaint.
    swapDashboardContent(section);
@@ -392,6 +405,8 @@ app.addEventListener('click',async event=>{
   return;
  }
  if(d.action?.startsWith('dict-')){dictionaryAction(app,d.action,d);return;}
+ if(d.action?.startsWith('profile-')){profileAction(app,d.action,d,{toast});return;}
+ if(d.action?.startsWith('chat-')){chatAction(app,d.action,d,{toast});return;}
  if(d.action?.startsWith('vocab-')){const res=vocabAction(d.action,d.category,app);if(res.message)toast(res.message);return;}
  if(d.action?.startsWith('lesson-card-')){const m=lessonCardAction(app,lessonLevel,lessonNumber,lessonWords(lessonLevel,lessonNumber),d.action,d,e=>toast(e.message||'სინქრონიზაცია ვერ მოხერხდა'));if(m)toast(m);return;}
  if(d.action==='lesson-step'){showLessonStep(app,lessonLevel,lessonNumber,d.step);return;}
@@ -493,6 +508,7 @@ app.addEventListener('click',async event=>{
 });
 
 app.addEventListener('change',async event=>{
+ if(event.target?.id==='profile-photo-input'){profilePhoto(event.target,app,{toast});return;}
  if(event.target?.id==='coach-backup-upload'){
   const file=event.target.files?.[0];if(file){try{await learningCoachUpload(file,app)}catch(e){toast('Backup ვერ აღდგა: '+e.message)}}return;
  }
@@ -545,6 +561,8 @@ app.addEventListener('input',event=>{
   :'<p class="small-note">შედეგი ვერ მოიძებნა</p>';
 });
 app.addEventListener('submit',async event=>{
+ if(event.target.matches?.('[data-profile-form]')){event.preventDefault();profileSubmit(event.target,app,{toast});return;}
+ if(event.target.matches?.('[data-chat-form]')){event.preventDefault();chatSubmit(event.target,app,{toast});return;}
  if(event.target.id!=='auth-form')return;
  event.preventDefault();
  const form=event.target,mode=form.dataset.mode,v=Object.fromEntries(new FormData(form));
@@ -708,6 +726,7 @@ initStore().then(async user=>{
   lessonLevel=levelUnlocked(preferredLevel)?preferredLevel:'A1';
   if(selectedLanguage()==='de')await ensureGermanLevel(germanLevel()).catch(e=>console.warn('German content:',e.message));
   await syncVocabularyRemote(selectedLanguage(),app).catch(e=>console.warn('Word sync:',e.message));
+  startUnreadWatch();
   if(['welcome','login'].includes(page()[0]))location.hash='#dashboard/home';}
  renderRoute();
 }).catch(e=>{console.warn('Supabase init:',e.message);renderRoute();});
@@ -724,4 +743,7 @@ if('serviceWorker' in navigator && (window.isSecureContext||location.hostname===
 }
 
 document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAcousticCapture().catch(()=>{})});
+document.addEventListener('linguamaster-toast',e=>toast(String(e.detail||'')));
+// A new profile photo shows up in the header straight away.
+document.addEventListener('linguamaster-avatar-changed',()=>{const b=app.querySelector('.dash-head-tools .avatar');const id=currentUser()?.id;if(b&&id)b.innerHTML=avatarMarkup(id,44,'head-ava');});
 window.addEventListener('pagehide',()=>cancelAcousticCapture().catch(()=>{}));

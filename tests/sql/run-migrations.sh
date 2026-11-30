@@ -19,6 +19,8 @@ for f in supabase/001_linguamaster_stage1.sql supabase/002_event_trigger_securit
  supabase/004_v17_1_gamification_analytics_admin.sql supabase/005_v17_2_owner_access_and_timestamps.sql \
  supabase/006_v17_5_owner_console.sql supabase/007_v18_6_pronunciation_quota_OPTIONAL.sql \
  supabase/008_v18_8_admin_studio.sql supabase/009_v19_0_admin_operations.sql \
- supabase/010_v19_1_audit_fixes.sql supabase/010_v19_1_audit_fixes.sql; do run "$f"; done
+ supabase/010_v19_1_audit_fixes.sql supabase/010_v19_1_audit_fixes.sql \
+ supabase/012_v19_2_profile_social.sql supabase/012_v19_2_profile_social.sql; do run "$f"; done
 psql -v ON_ERROR_STOP=1 -q -d "$DB" -f tests/sql/checks-v19-1.sql
+psql -v ON_ERROR_STOP=1 -q -d "$DB" -f tests/sql/checks-v19-2.sql
 echo "ALL SQL MIGRATION CHECKS PASSED"

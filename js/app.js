@@ -86,6 +86,13 @@ function toast(message){
 function actualSection(section){
  return (features.some(f=>f.id===section)&&isFeatureEnabled(section))||section==='home'||section==='lesson-detail'||section==='studio-course'||section==='support'||(section==='admin'&&isAdmin())?section:'home';
 }
+// Entrance animations run when the learner changes page, not on every re-render (sync, language switch).
+let pageEnterTimer=0;
+function markPageEnter(){
+ document.documentElement.classList.add('page-enter');
+ clearTimeout(pageEnterTimer);pageEnterTimer=setTimeout(()=>document.documentElement.classList.remove('page-enter'),900);
+}
+addEventListener('hashchange',markPageEnter);markPageEnter();
 const compactNavQuery=matchMedia('(max-width:760px)');
 function isCompactNav(){return compactNavQuery.matches;}
 // On phones the sidebar is a drawer opened from the header or the bottom bar's "more" button.

@@ -195,7 +195,7 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
   return `<div class="lm-step-panel" id="lm-step-${x.id}" role="tabpanel" data-step-panel="${x.id}"${i===active?'':' hidden'}>${x.body}${nav}</div>`;
  }).join('');
  return `<div class="internal-page lm-lesson-page">${head}
- <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>${safe(title)}</h1><p>${level} · გაკვეთილი ${lessonNumber}/${germanLessonCount(level)} · ${data.words.length} ახალი სიტყვა</p></div></div>
+ <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><h1>${safe(title)}</h1><span class="lm-strip-meta" aria-label="დონე ${level}, გაკვეთილი ${lessonNumber} / ${germanLessonCount(level)}"><b>${level}</b>${lessonNumber}/${germanLessonCount(level)}</span></div>
  <nav class="lm-step-tabs" role="tablist" aria-label="გაკვეთილის ნაბიჯები">${tabs}</nav>
  ${panels}
  </div>`;

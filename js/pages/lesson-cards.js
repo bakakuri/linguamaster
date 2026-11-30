@@ -146,7 +146,10 @@ export function lessonCardAction(root,level,num,words,action,d,onError){
   default:return '';
  }
  const render=()=>{
+  // Hold the old height while the new card mounts so the page does not jump.
+  deck.style.minHeight=deck.offsetHeight+'px';
   deck.innerHTML=cardMarkup(st,words);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{deck.style.minHeight='';}));
   const moved=action!=='lesson-card-favorite';
   if(moved){
    const card=deck.querySelector('.lm-wcard,.lm-deck-done');

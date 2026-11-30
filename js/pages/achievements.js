@@ -26,7 +26,11 @@ export function achievementSnapshot(){
   {id:'quiz',awardIcon:'practice-target',title:'ტესტის გამარჯვებული',desc:'დაასრულე 5 ქვიზი',current:remote.quizzes,target:5},
   {id:'words',awardIcon:'books',title:'50 ახალი სიტყვა',desc:'დაიმახსოვრე 50 სიტყვა',current:learned,target:50},
   {id:'a1',awardIcon:'level-a1',title:'A1 დონის დასრულება',desc:`დაასრულე A1 დონის ${lessonCount('A1')} გაკვეთილი`,current:Number(remote.lessons.A1)||0,target:lessonCount('A1')},
-  {id:'pro',awardIcon:'medal',title:'პირველი მედალი',desc:'დაიმახსოვრე 5 სიტყვა',current:learned,target:5}
+  {id:'pro',awardIcon:'medal',title:'პირველი მედალი',desc:'დაიმახსოვრე 5 სიტყვა',current:learned,target:5},
+  {id:'accurate',awardIcon:'check',title:'50 სწორი პასუხი',desc:'უპასუხე სწორად 50 კითხვას სავარჯიშოებსა და გაკვეთილებში',current:(remote.exercisesRight||0)+(remote.answersRight||0),target:50},
+  {id:'ten-lessons',awardIcon:'lesson-master',title:'10 გაკვეთილი',desc:'დაასრულე ათი გაკვეთილი',current:lessonUnits,target:10},
+  {id:'mastered',awardIcon:'star',title:'100 ნასწავლი სიტყვა',desc:'მონიშნე 100 სიტყვა ნასწავლად',current:remote.mastered||0,target:100},
+  {id:'month',awardIcon:'fire',title:'30 დღის სერია',desc:'ისწავლე 30 დღე ზედიზედ',current:streak,target:30}
  ];
  items.forEach(x=>{x.percent=Math.min(100,Math.round(x.current/x.target*100));x.unlocked=x.current>=x.target});
  return {p,lessonUnits,learned,streak,done,xp,items,earned:items.filter(x=>x.unlocked).length,ready:remote.ready};

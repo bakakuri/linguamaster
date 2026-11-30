@@ -4,6 +4,7 @@ import {renderListening} from './study-listening.js';
 import {renderSpeaking} from './study-speaking.js';
 import {renderQuizCenter} from './study-quiz.js';
 import {renderGrammarCenter} from './study-grammar.js';
+import {renderGrammarLibrary} from './grammar-library.js';
 import {renderSettingsCenter} from './study-settings.js';
 import {renderExercises} from './exercises.js';
 import {renderDictionary} from './dictionary.js';
@@ -28,6 +29,7 @@ export function renderModule(id,flip=false,quizAnswer='',opts={}){
  if(id==='words')return renderDictionary();
  if(id==='profile')return renderProfile();
  if(id==='chat')return renderChat();
+ if(id==='grammar'&&selectedLanguage()==='de')return renderGrammarLibrary();
  if(id==='games')return `<div class="internal-page exercise-page">${internalBanner('games',opts)}${renderExercises()}</div>`;
  if(id==='trophy')return `<div class="internal-page achievements-page">${internalBanner('trophy',opts)}${renderAchievements()}</div>`;
  if(id==='progress')return `<div class="internal-page progress-page">${internalBanner('progress',opts)}${renderProgress()}</div>`;

@@ -6,6 +6,7 @@ import {mountDictionary,dictionaryAction} from './pages/dictionary.js';
 import {mountProfile,profileAction,profileSubmit,profilePhoto} from './pages/profile.js';
 import {mountChat,chatAction,chatSubmit,startUnreadWatch,refreshUnread} from './pages/chat.js';
 import {mountLeaderboard} from './pages/leaderboard.js';
+import {grammarLibraryAction,loadGrammarExtra} from './pages/grammar-library.js';
 import {avatarMarkup} from './core/people.js';
 import {mistakePracticeAction} from './pages/mistake-practice.js';
 import {productionAction,productionDraft,productionRubric} from './pages/lesson-production.js';
@@ -134,6 +135,7 @@ function afterMount(section){
  if(section==='home')mountLeaderboard(app).catch(()=>{});
  if(section==='profile')mountProfile(app,{toast}).catch(e=>console.warn('Profile:',e.message));
  if(section==='chat')mountChat(app).catch(e=>console.warn('Chat:',e.message));
+ if(section==='grammar')loadGrammarExtra().then(n=>{if(n)grammarLibraryAction(app,'grammar-refresh',{});}).catch(()=>{});
  else refreshUnread();
 }
 function swapDashboardContent(section){
@@ -407,6 +409,7 @@ app.addEventListener('click',async event=>{
  if(d.action?.startsWith('dict-')){dictionaryAction(app,d.action,d);return;}
  if(d.action?.startsWith('profile-')){profileAction(app,d.action,d,{toast});return;}
  if(d.action?.startsWith('chat-')){chatAction(app,d.action,d,{toast});return;}
+ if(d.action?.startsWith('grammar-')&&grammarLibraryAction(app,d.action,d,{toast}))return;
  if(d.action?.startsWith('vocab-')){const res=vocabAction(d.action,d.category,app);if(res.message)toast(res.message);return;}
  if(d.action?.startsWith('lesson-card-')){const m=lessonCardAction(app,lessonLevel,lessonNumber,lessonWords(lessonLevel,lessonNumber),d.action,d,e=>toast(e.message||'სინქრონიზაცია ვერ მოხერხდა'));if(m)toast(m);return;}
  if(d.action==='lesson-step'){showLessonStep(app,lessonLevel,lessonNumber,d.step);return;}

@@ -58,6 +58,10 @@ function mistakeAnalytics(){
   <details><summary>ბოლო ${recent.length} შეცდომის ნახვა</summary>${recent.length?`<div class="v171-error-history">${recent.map(x=>`<div><b>${escape(x.level)} · ${escape(x.item_kind==='grammar'?'გრამატიკა':'ლექსიკა')}</b><span>${escape(x.item_key)}</span><small>${escape(String(x.occurred_at).slice(0,16).replace('T',' '))} UTC</small></div>`).join('')}</div>`:'<p>შეცდომების ისტორია ჯერ არ არის.</p>'}</details>
  </section>`;
 }
+function accRow(label,right,wrong){
+ const t=right+wrong,p=t?Math.round(right/t*100):0;
+ return `<div class="pg-acc"><div class="pg-acc-top"><span>${label}</span><b>${t?p+'%':'—'}</b></div><div class="pg-acc-bar"><i style="width:${p}%"></i></div><small><span class="ok">✓ ${right}</span> · <span class="bad">✕ ${wrong}</span></small></div>`;
+}
 export function renderProgress(){
  const s=summary(),p=s.overall,r=lastRange,remote=progressSnapshot(),game=gameSnapshot(remoteUser()?.id,selectedLanguage());
  return `<section class="progress-dashboard" aria-label="რეალური სწავლის პროგრესის პანელი">
@@ -69,6 +73,13 @@ export function renderProgress(){
   ${statsCard('fire',s.streak+' დღე','სწავლის სერია')}
   ${statsCard('trophy',s.awards,'მიღწევა')}
   </div></div>
+ </section>
+ <section class="pg-panel pg-accuracy" aria-labelledby="pg-acc-heading"><h2 id="pg-acc-heading">${pgIcon('practice-target')} სწორი და შეცდომა</h2>
+  <div class="pg-acc-grid">
+   ${accRow('სავარჯიშოები',remote.exercisesRight,remote.exercisesWrong)}
+   ${accRow('გაკვეთილის კითხვები',remote.answersRight,remote.answersWrong)}
+  </div>
+  <div class="pg-words3"><div class="ok"><b>${remote.mastered}</b><small>ნასწავლი სიტყვა</small></div><div class="mid"><b>${remote.repeat}</b><small>გასამეორებელი</small></div><div class="bad"><b>${remote.hard}</b><small>რთული</small></div></div>
  </section>
  <section class="pg-panel pg-trend-panel" aria-labelledby="pg-trend-heading"><h2 id="pg-trend-heading">${pgIcon('chart')} პროგრესის დინამიკა</h2><div class="pg-trend-area"><canvas id="pg-trend-canvas" role="img" aria-label="აქტივობის დაგროვება შერჩეულ პერიოდში"></canvas><div class="pg-trend-tooltip" aria-hidden="true">0%</div></div><p class="pg-demolabel" id="pg-trend-description">შერჩეული პერიოდის რეალური სასწავლო აქტივობა, არა CEFR დონის შეფასება.</p></section>
  <div class="pg-dual-grid"><section class="pg-panel pg-levels" aria-labelledby="pg-levels-heading"><h2 id="pg-levels-heading">${pgIcon('practice-target')} დონეების პროგრესი</h2>${levels.map(([level,color])=>levelRow(level,color,levelProgress(level,remote))).join('')}<small class="pg-mini-note">პროგრესი გამოითვლება ყველა რეალური გაკვეთილიდან (სულ ${totalLessonCount}).</small></section>

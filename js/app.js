@@ -457,7 +457,7 @@ app.addEventListener('click',async event=>{
    break;
   }
   case 'flip-card':flipCard();break;
-  case 'next-word':toast('სიტყვების სრული ბაზა დაემატება JSON-ის დაკავშირების შემდეგ');break;
+  case 'next-word':toast('ამ ენის სიტყვები მალე დაემატება');break;
   case 'speak-example':speak('phrase');break;
   case 'lesson-speak':{const r=speakPractice(d.term||'',{lang:'de',slow:d.rate==='slow'});if(!r.ok)toast(r.message);break;}
   case 'speak-word':speak('word');break;

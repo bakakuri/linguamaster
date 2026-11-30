@@ -14,9 +14,9 @@ const modes=[
  {id:'speaking',label:'საუბარი',description:'გამოთქმის პრაქტიკა',icon:'speaking',theme:'pink'},
  {id:'writing',label:'კითხვა და წერა',description:'წერითი სავარჯიშოები',icon:'writing',theme:'mint'},
  {id:'games',label:'თამაშები',description:'წყვილების პოვნა',icon:'games',theme:'lemon'},
- {id:'fill',label:'გამოტოვებული სიტყვა',description:'ჩაწერე სწორი ფორმა',icon:'grammar',theme:'cyan'},
- {id:'order',label:'წინადადების აწყობა',description:'დაალაგე სიტყვები',icon:'writing',theme:'peach'},
- {id:'correct',label:'შეცდომების გასწორება',description:'იპოვე გრამატიკული შეცდომა',icon:'grammar',theme:'mint'}
+ {id:'fill',label:'გამოტოვებული სიტყვა',description:'ჩაწერე სწორი ფორმა',icon:'../study/notepad',theme:'cyan'},
+ {id:'order',label:'წინადადების აწყობა',description:'დაალაგე სიტყვები',icon:'../study/dumbbell',theme:'peach'},
+ {id:'correct',label:'შეცდომების გასწორება',description:'იპოვე გრამატიკული შეცდომა',icon:'../study/correct',theme:'mint'}
 ];
 const grammarBank={
  de:[['Ich ___ Deutsch.','lerne',['lernt','lernen','lerne','lernst'],'Ich-სთან ზმნა lernen იღებს ფორმას lerne.'],['Er ___ in Berlin.','wohnt',['wohnen','wohnst','wohnt','wohne'],'er-სთან wohnen იღებს ფორმას wohnt.'],['Wir ___ aus Georgien.','kommen',['komme','kommt','kommst','kommen'],'wir-სთან kommen ფორმაა kommen.']],

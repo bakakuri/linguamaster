@@ -19,5 +19,5 @@ export function authPage(mode='login',email=''){
  ${reset?`<p class="auth-description">${recovering?'შეიყვანე ახალი პაროლი.':'ელფოსტაზე გამოგიგზავნით პაროლის აღდგენის ბმულს.'}</p>`:''}
  <form id="auth-form" data-mode="${mode}">${fields}<p class="auth-message" role="alert" id="auth-message"></p><button class="gold-button auth-submit" type="submit">${btn} <span class="arrow" aria-hidden="true">➜</span></button></form>
  <div class="auth-links">${mode==='login'?'<button class="plain-link" data-go="reset">პაროლის აღდგენა?</button><div class="auth-or">ან</div><button class="plain-link" data-go="register">რეგისტრაცია</button>':`<button class="plain-link" data-go="login">უკან შესვლაზე</button>`}</div>
- <p class="auth-demo-note">ანგარიში დაცულია Supabase Auth-ით. შესაძლოა საჭირო იყოს ელფოსტის დადასტურება.</p></section><div class="auth-corner-leaves"></div></main>`;
+ <p class="auth-demo-note">შესაძლოა საჭირო იყოს ელფოსტის დადასტურება.</p></section><div class="auth-corner-leaves"></div></main>`;
 }

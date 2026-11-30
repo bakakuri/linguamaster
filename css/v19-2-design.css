@@ -51,6 +51,22 @@
 }
 .vocab-topic{scroll-snap-align:start}
 
+/* ---------- lesson page: four steps instead of one six-screen scroll ---------- */
+.lm-step-tabs{position:sticky;top:78px;z-index:20;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:12px 0;padding:6px;border-radius:var(--r-md);background:#fffdf6f0;border:1px solid #f0e2c2;box-shadow:0 4px 14px #7a5a2a14;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);scroll-margin-top:76px}
+.lm-step-tab{display:flex;align-items:center;justify-content:center;gap:6px;min-height:var(--tap);min-width:0;padding:4px 6px;border-radius:var(--r-sm);font-size:var(--t-xs);font-weight:850;color:#6b5a4c;background:transparent}
+.lm-step-tab b{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:#efe6d6;font-size:var(--t-xs)}
+.lm-step-tab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lm-step-tab.is-past b{background:#c6ebc9;color:#1f6b2a}
+.lm-step-tab.is-active{background:#ffe88a;color:#3a1b0d}
+.lm-step-tab.is-active b{background:#3a1b0d;color:#ffe88a}
+.lm-step-panel[hidden]{display:none!important}
+.lm-step-panel{display:grid;gap:14px}
+.lm-step-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:4px}
+.lm-step-next{min-height:var(--tap);padding:0 18px;font-size:var(--t-sm)!important}
+.lm-step-prev{min-height:var(--tap);padding:0 14px;border-radius:var(--r-md);background:#fffaf0;border:1px solid #f1e2bf;font-weight:800;font-size:var(--t-sm);color:#5c4632}
+@media(max-width:760px){.lm-step-tabs{top:62px;scroll-margin-top:66px}}
+@media(max-width:420px){.lm-step-tab{flex-direction:column;gap:2px;padding:4px 2px}.lm-step-next{flex:1}}
+
 /* ---------- bottom bar: hidden on wide screens ---------- */
 .bottom-nav,.nav-backdrop,.lesson-show-all{display:none}
 

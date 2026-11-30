@@ -186,19 +186,42 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  const data=sourceLesson(level,lessonNumber);
  if(!data?.words.length)return `<div class="internal-page lm-lesson-page">${head}<section class="lm-lesson-block"><p>გაკვეთილის მასალა ვერ მოიძებნა.</p></section></div>`;
  const quiz=quizData(data.words);
- return `<div class="internal-page lm-lesson-page">${head}
- <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>${safe(title)}</h1><p>${level} · გაკვეთილი ${lessonNumber}/${germanLessonCount(level)} · ${data.words.length} ახალი სიტყვა</p></div></div>
- <section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words">${wordList(data.words)}</div></section>
+ const grammar=grammarMarkup(level,lessonNumber);
+ const practice=[dialogueMarkup(level,lessonNumber),advancedTopicMarkup(level,lessonNumber),productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))].filter(x=>x&&x.trim()).join('\n');
+ const steps=[
+  {id:'words',label:'სიტყვები',body:`<section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words">${wordList(data.words)}</div></section>
  <details class="lm-lesson-block v167-pronunciation-guide"><summary>🔊 გერმანული გამოთქმის მოკლე სახელმძღვანელო — IPA და ქართული მიახლოება</summary>
  <div class="v167-guide-items">${germanPronunciationGuide.map(r=>`<div class="v167-guide-item"><strong>${safe(r.pattern)}</strong><span>${safe(r.sound)}</span><span lang="de">${safe(r.example)}</span><small>${safe(r.hint)}</small><button type="button" data-action="lesson-speak" data-term="${safe(r.example)}" aria-label="${safe(r.example)} სიტყვის მოსმენა">🔊</button></div>`).join('')}</div>
- </details>
- ${grammarMarkup(level,lessonNumber)}
- ${dialogueMarkup(level,lessonNumber)}
- ${advancedTopicMarkup(level,lessonNumber)}
- ${productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))}
- <section class="lm-lesson-block lm-lesson-quiz" id="lesson-knowledge-check">${quizMarkup(level,lessonNumber,quiz)}</section>
- <button type="button" class="lm-lesson-back" data-section="lessons">← გაკვეთილების ჩამონათვალი</button>
+ </details>`},
+  grammar&&grammar.trim()?{id:'grammar',label:'გრამატიკა',body:grammar}:null,
+  practice?{id:'practice',label:'პრაქტიკა',body:practice}:null,
+  {id:'check',label:'შემოწმება',body:`<section class="lm-lesson-block lm-lesson-quiz" id="lesson-knowledge-check">${quizMarkup(level,lessonNumber,quiz)}</section>`}
+ ].filter(Boolean);
+ const key=`${level}:${lessonNumber}`;
+ const active=Math.max(0,steps.findIndex(x=>x.id===lessonSteps.get(key)));
+ const tabs=steps.map((x,i)=>`<button type="button" role="tab" class="lm-step-tab${i===active?' is-active':''}${i<active?' is-past':''}" data-action="lesson-step" data-step="${x.id}" aria-selected="${i===active}" aria-controls="lm-step-${x.id}"><b>${i+1}</b><span>${x.label}</span></button>`).join('');
+ const panels=steps.map((x,i)=>{
+  const next=steps[i+1],prev=steps[i-1];
+  const nav=`<div class="lm-step-nav">${prev?`<button type="button" class="lm-step-prev" data-action="lesson-step" data-step="${prev.id}">← ${prev.label}</button>`:'<span></span>'}${next?`<button type="button" class="gold-button lm-step-next" data-action="lesson-step" data-step="${next.id}">შემდეგი: ${next.label} →</button>`:`<button type="button" class="lm-step-prev" data-section="lessons">← გაკვეთილების ჩამონათვალი</button>`}</div>`;
+  return `<div class="lm-step-panel" id="lm-step-${x.id}" role="tabpanel" data-step-panel="${x.id}"${i===active?'':' hidden'}>${x.body}${nav}</div>`;
+ }).join('');
+ return `<div class="internal-page lm-lesson-page">${head}
+ <div class="lm-lesson-strip"><img src="assets/study/books.png" alt=""/><div><h1>${safe(title)}</h1><p>${level} · გაკვეთილი ${lessonNumber}/${germanLessonCount(level)} · ${data.words.length} ახალი სიტყვა</p></div></div>
+ <nav class="lm-step-tabs" role="tablist" aria-label="გაკვეთილის ნაბიჯები">${tabs}</nav>
+ ${panels}
  </div>`;
+}
+// Which step of a lesson is open survives re-renders (sync, language switch) but not a reload.
+const lessonSteps=new Map();
+export function showLessonStep(root,level,num,step){
+ const panels=[...root.querySelectorAll('[data-step-panel]')];
+ const index=panels.findIndex(p=>p.dataset.stepPanel===step);
+ if(index<0)return;
+ lessonSteps.set(`${level}:${num}`,step);
+ panels.forEach((p,i)=>{p.hidden=i!==index;});
+ root.querySelectorAll('.lm-step-tab').forEach((t,i)=>{t.classList.toggle('is-active',i===index);t.classList.toggle('is-past',i<index);t.setAttribute('aria-selected',String(i===index));});
+ const tabs=root.querySelector('.lm-step-tabs');
+ tabs?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
 export function lessonPlayerAction(action,d,root,level,num){
  if(!hasGermanLevel(level))return {handled:false};

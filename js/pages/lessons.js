@@ -30,14 +30,15 @@ export function renderLessons({level='A1'}={}){
  }).join('');
  let firstLocked=-1;
  const lessonStates=lessonTitles.map((title,i)=>{
-  const state=completedLesson(i+1,level)?'done':(i===0||completedLesson(i,level)?'ongoing':'locked');
-  if(state==='locked'&&firstLocked<0)firstLocked=i;
-  const later=firstLocked>=0&&i>=firstLocked+6;
-  const clickable=state!=='locked';
+  // V19.2: all lessons open; the first unfinished one is marked as the current one.
+  const done=completedLesson(i+1,level);
+  if(!done&&firstLocked<0)firstLocked=i;
+  const state=done?'done':(i===firstLocked?'ongoing':'open');
+  const clickable=true;
   const lessonNumber=i+1;
   const bar=state==='done'?100:0;
   const details=current.code==='de'?germanLesson(level,lessonNumber)?.curriculum:null;
-  return `<div class="lesson-timeline-item ${state}${later?' more-later':''}">
+  return `<div class="lesson-timeline-item ${state}">
     <span class="timeline-dot" aria-hidden="true"></span>
     <button class="lesson-row ${state}" type="button" data-action="open-lesson" data-lesson="${lessonNumber}" data-locked="${clickable?'false':'true'}"
       aria-label="გაკვეთილი ${lessonNumber}: ${escapeHTML(title)}${clickable?'':' — დაბლოკილია'}">
@@ -47,12 +48,12 @@ export function renderLessons({level='A1'}={}){
         <span class="lesson-meta"><span>${img('lessons-open-book.png','','')} ლექსიკა: ${current.code==='de'?(germanLesson(level,i+1)?.wordIds?.length||15):demoWordCount(i)}</span><i></i><span>${img('listen.png','','')} აუდიო</span><i></i><span>${img('games.png','','')} ვარჯიში</span></span>
         ${state==='ongoing'?`<span class="lesson-inline-progress"><span><b style="width:${bar}%"></b></span><em>${bar}%</em></span>`:''}
       </span>
-      ${img(state==='done'?'lessons-status-complete.png':state==='ongoing'?'lessons-status-play.png':'lessons-status-locked.png','', 'lesson-status')}
+      ${img(state==='done'?'lessons-status-complete.png':'lessons-status-play.png','', 'lesson-status')}
     </button>
   </div>`;
  }).join('');
  const syllabusRows=lessonTitles.map((title,i)=>{
-  const locked=!completedLesson(i+1,level)&&i!==0&&!completedLesson(i,level);
+  const locked=false;
   const module=courseModules.find(m=>m.fromLesson===i+1);
   return `${module?`<div class="lm-v16-syllabus-module">${escapeHTML(module.title)}</div>`:''}<button type="button" class="syllabus-row" data-action="open-lesson" data-lesson="${i+1}" data-locked="${locked}" aria-label="გაკვეთილი ${i+1}: ${escapeHTML(title)}${locked?' — დაბლოკილია':''}">
   <span>${i+1}</span><b>${escapeHTML(title)}</b>${locked?'🔒':'›'}</button>`;
@@ -79,9 +80,8 @@ export function renderLessons({level='A1'}={}){
      <span>${completeCount}/${total}</span></div>
   </section>
   <section class="lesson-list" role="region" tabindex="0" aria-label="გაკვეთილების სია — ${lessonTitles.length} გაკვეთილი, დამოუკიდებელი სქროლი">${lessonStates}</section>
-  ${firstLocked>=0&&lessonTitles.length>firstLocked+6?`<button class="lesson-show-all" type="button" data-action="lessons-show-all">ყველა გაკვეთილის ჩვენება (${lessonTitles.length})</button>`:''}
-  <div class="lesson-actions"><button class="gold-button lesson-first-button" type="button" data-action="open-lesson" data-lesson="1" data-locked="false">
-     პირველი გაკვეთილი <span aria-hidden="true">➜</span></button>
+  <div class="lesson-actions"><button class="gold-button lesson-first-button" type="button" data-action="open-lesson" data-lesson="${Math.max(0,firstLocked)+1}" data-locked="false">
+     ${firstLocked>0?`გააგრძელე: გაკვეთილი ${firstLocked+1}`:'პირველი გაკვეთილი'} <span aria-hidden="true">➜</span></button>
      <button class="lesson-syllabus-button" type="button" data-action="syllabus">${img('lessons-calendar.png','','')}<span>სილაბუსი</span></button>
   </div>
   <section class="lesson-tools-section"><h2><span aria-hidden="true">✦</span> სასწავლო ფუნქციები</h2>

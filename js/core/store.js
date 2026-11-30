@@ -40,10 +40,8 @@ export function setLanguage(code){
 export function progress(){return lessonProgress}
 export function completedLesson(number,level='A1'){return (completedByLevel.get(level)||new Set()).has(String(number))}
 export function levelCompletedCount(level='A1'){return completedByLevel.get(level)?.size||0}
-export function levelUnlocked(level){
- const levels=['A1','A2','B1','B2','C1','C2'];const index=levels.indexOf(level);
- return index===0||index>0&&levelCompletedCount(levels[index-1])>=lessonCount(levels[index-1]);
-}
+// V19.2: every level and every lesson is open; progress is shown, never enforced.
+export function levelUnlocked(level){return ['A1','A2','B1','B2','C1','C2'].includes(level);}
 export async function reloadProgress(){
  const account=currentUser()?.id;
  if(!account){lessonProgress=0;completedByLevel=new Map();return 0}

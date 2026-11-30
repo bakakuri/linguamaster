@@ -2851,3 +2851,12 @@ button{position:relative}
 .gl-done{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px;border-radius:16px;background:linear-gradient(90deg,#fff3b0,#fffaf0)}
 .gl-done b{font-size:var(--t-xl);color:#6c22d6}
 .gl-pager{display:flex;justify-content:space-between;align-items:center}
+.dict-top{position:sticky;top:58px;z-index:3;display:grid;gap:6px;padding:10px 12px;background:#fffdf8;border-bottom:1px solid #f1e2bf}
+.dict-search{display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:99px;border:2px solid #f0d98c;background:#fff;transition:border-color .2s,box-shadow .2s}
+.dict-search:focus-within{border-color:#a865ff;box-shadow:0 0 0 4px #a865ff22}
+.dict-search svg{width:20px;height:20px;color:#a08a74;flex:none}
+.dict-search input{flex:1;min-width:0;min-height:44px;border:0;outline:0;background:transparent;font:inherit;font-size:var(--t-md)}
+.dict-info{font-size:var(--t-xs);font-weight:800;color:#8a7464;padding:0 4px}
+.dict-num{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.dict-lv{font-style:normal;padding:0 5px;border-radius:6px;background:#fff1b8;color:#7a5200;font-size:10px;font-weight:900;line-height:16px}
+@media(min-width:761px){.dict-top{top:76px}}

@@ -2,7 +2,7 @@ import {updateOutboxStatus,pendingOperations,flushOutbox} from './core/supabase.
 import {ensureGermanLevel,setGermanLevel,germanLevel} from './data/german-course.js';
 import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft,showLessonStep,lessonWords} from './pages/lesson-player.js';
 import {lessonCardAction} from './pages/lesson-cards.js';
-import {mountDictionary,dictionaryAction} from './pages/dictionary.js';
+import {mountDictionary,dictionaryAction,dictionarySearch} from './pages/dictionary.js';
 import {mountProfile,profileAction,profileSubmit,profilePhoto} from './pages/profile.js';
 import {mountChat,chatAction,chatSubmit,startUnreadWatch,refreshUnread} from './pages/chat.js';
 import {mountLeaderboard} from './pages/leaderboard.js';
@@ -61,7 +61,7 @@ let levelSelectionSequence=0;
 let vocabularyLoadSequence=0;
 const moduleOptions=()=>({level:lessonLevel,lessonNumber});
 let fitCardFrame=0;
-window.addEventListener('resize',()=>{cancelAnimationFrame(fitCardFrame);fitCardFrame=requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});});
+window.addEventListener('resize',()=>{cancelAnimationFrame(fitCardFrame);fitCardFrame=requestAnimationFrame(()=>fitVocabularyCard(app));});
 
 function page(){
  // A malformed URL fragment is untrusted input; never crash the entire app.
@@ -457,7 +457,6 @@ app.addEventListener('click',async event=>{
    break;
   }
   case 'menu-close':setDrawer(false);break;
-  case 'lessons-show-all':app.querySelector('.lesson-list')?.classList.add('show-all');button.remove();break;
   case 'notifications':toast('ახალი შეტყობინებები ჯერ არ არის');break;
   case 'syllabus':{
    const modal=app.querySelector('#lessons-syllabus');
@@ -551,6 +550,7 @@ app.addEventListener('input',event=>{
  }
  if(event.target.id?.startsWith('a2-blank-')){rememberGrammarDraft(lessonLevel,lessonNumber,Number(event.target.id.slice(9)),event.target.value);return;}
  if(event.target.id==='vocab-theme-search'){filterVocabularyThemes(event.target.value,app);return;}
+ if(event.target.id==='dict-search'){dictionarySearch(app,event.target.value);return;}
  if(event.target.id!=='home-search')return;
  const value=event.target.value.toLowerCase().trim();
  const output=app.querySelector('#search-results');

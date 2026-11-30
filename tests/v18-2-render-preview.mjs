@@ -23,7 +23,7 @@ const mod=new vm.SourceTextModule(src,{context});await mod.link(spec=>{if(!fakeM
 let output=mod.namespace.renderLearningCoach();
 const root={querySelector(selector){if(selector!=='.coach-root')return null;return {set outerHTML(html){output=html}};}};
 await mod.namespace.initLearningCoach(root);
-const css=await fs.readFile(new URL('../css/v18-2-learning-hub.css',import.meta.url),'utf8');
+const css=await fs.readFile(new URL('../css/app.css',import.meta.url),'utf8');
 const html=`<!doctype html><html lang="ka" data-motion="full"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:#fff9ed;font:16px system-ui,sans-serif}.dashboard-frame{display:flex;gap:6px}.fake-sidebar{width:70px;min-width:70px;background:#ffde56;border-radius:16px;margin-top:8px;min-height:700px}.dashboard-content{min-width:0;flex:1}.coach-root *{box-sizing:border-box}</style><style>${css}</style></head><body><div class="dashboard-frame"><div class="fake-sidebar"></div><div class="dashboard-content">${output}</div></div></body></html>`;
 // V19.1: preview is written to the system temp folder, never next to the repository.
 const {tmpdir}=await import('node:os');const {join}=await import('node:path');

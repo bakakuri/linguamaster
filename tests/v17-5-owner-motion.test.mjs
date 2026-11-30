@@ -34,11 +34,11 @@ currentRole='';assert(page.namespace.renderAdmin().includes('წვდომა 
 console.log('PASS owner/editor/unauthorized navigation and 7 admin sections');
 const cfg=await fs.readFile(new URL('../js/core/site-control-v175.js',import.meta.url),'utf8');
 for(const x of ['brand_name','tagline','announcement','accent','motion','features','applySiteConfig','saveSiteConfig'])assert(cfg.includes(x));
-const css=await fs.readFile(new URL('../css/v17-5-motion.css',import.meta.url),'utf8');
+const css=await fs.readFile(new URL('../css/app.css',import.meta.url),'utf8');
 for(const key of ['prefers-reduced-motion','motion-pending','motion-visible','motion-tap','v175Float','v175Rise','v175Glow'])assert(css.includes(key));
 const sw=await fs.readFile(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
-for(const key of ['./css/v17-5-admin.css','./css/v17-5-motion.css','./js/core/site-control-v175.js'])assert(sw.includes(key));
+for(const key of ['./css/app.css','./js/core/site-control-v175.js'])assert(sw.includes(key));
 const sql=await fs.readFile(new URL('../supabase/006_v17_5_owner_console.sql',import.meta.url),'utf8');
 for(const key of ['ENABLE ROW LEVEL SECURITY','lm_admin_set_role_v175','lm_admin_metrics_v175','lm_admin_users_v175','lm_admin_audit','private.lm_audit_v175','Cannot change your own owner role','lm_site_settings'])assert(sql.includes(key));
 assert(!sql.includes('DROP TABLE public.lm_profiles'));

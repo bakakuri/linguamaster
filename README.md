@@ -14,7 +14,8 @@
 | `index.html`, `sw.js`, `manifest.json` | აპის გარსი, Service Worker, PWA |
 | `js/config.js` | Supabase-ის URL და publishable key, **მხოლოდ აქ** |
 | `js/core/` | სინქრონიზაცია, ავტორიზაცია, ოფლაინ რიგი, SRS |
-| `js/pages/`, `css/` | გვერდები და სტილები |
+| `js/pages/` | გვერდები |
+| `css/app.css` | ყველა სტილი ერთ ფაილში (ახალი წესები — ბოლო სექციაში) |
 | `data/`, `assets/` | სასწავლო მასალა (JSON) და სურათები |
 | `supabase/` | SQL მიგრაციები და Edge Functions |
 | `tests/` | ავტომატური ტესტები (`npm test`) |

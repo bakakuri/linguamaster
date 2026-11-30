@@ -27,5 +27,5 @@ assert(app.includes("section==='studio-course'"));
 const admin=fs.readFileSync(new URL('../js/pages/admin-v171.js',import.meta.url),'utf8');
 assert(admin.includes('renderStudioPane()'));assert(admin.includes('studioInit(root)'));
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
-for(const filename of ['v18-8-admin-studio.css','admin-studio-v188.js','studio-learning-v188.js','studio-service-v188.js','studio-data-v188.js','support-v188.js'])assert(sw.includes(filename),filename);
+for(const filename of ['css/app.css','admin-studio-v188.js','studio-learning-v188.js','studio-service-v188.js','studio-data-v188.js','support-v188.js'])assert(sw.includes(filename),filename);
 console.log('PASS V18.8 lesson/exercise validation, matching, media MIME and imports, theme bounds, RLS schema and app integration');

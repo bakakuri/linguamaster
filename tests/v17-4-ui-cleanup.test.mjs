@@ -45,7 +45,7 @@ for(const [level,[wordCount,lessonCount]] of Object.entries(expected)){
 assert.equal(totalWords,6938);
 assert.equal(totalLessons,467);
 const vocabSource=fs.readFileSync('js/pages/vocabulary.js','utf8');
-const css=fs.readFileSync('css/v17-4-clean-content.css','utf8');
+const css=fs.readFileSync('css/app.css','utf8');
 assert.ok(vocabSource.includes('data-action="vocab-category"'));
 assert.match(css,/grid-auto-flow:column/);
 assert.match(css,/grid-template-rows:repeat\(2,/);
@@ -53,5 +53,5 @@ assert.match(css,/overflow-x:auto/);
 assert.match(css,/touch-action:pan-x/);
 const sw=fs.readFileSync('sw.js','utf8');
 assert.match(sw,/const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
-assert.match(sw,/css\/v17-4-clean-content\.css/);
+assert.match(sw,/css\/app\.css/);
 console.log(`PASS ALL: ${totalWords} words, ${totalLessons} lessons, preserved quiz/audio/SRS and two-row topic scroller`);

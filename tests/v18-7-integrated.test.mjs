@@ -27,7 +27,9 @@ assert.throws(()=>normalizePhonemeResult({NBest:[{PronunciationAssessment:{Accur
 console.log('PASS validated 16kHz PCM WAV, normalized provider phoneme response, no invented score');
 const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
 assert.match(sw,/const CACHE='linguaos-v\d{3}[a-z0-9-]*'/);
-for(const s of ['mock-exams-v187.js','phoneme-assessment-v186.js','v18-7-exams.css'])assert(sw.includes(s));
+for(const s of ['mock-exams-v187.js','phoneme-assessment-v186.js','css/app.css'])assert(sw.includes(s));
+// V19.2 merged all stylesheets into css/app.css; the exam styles live in their own section there.
+assert((await import('node:fs')).readFileSync(new URL('../css/app.css',import.meta.url),'utf8').includes('===== v18-7-exams ====='));
 assert(!sw.includes('sb_secret_'));
 const offline=fs.readFileSync(new URL('../js/core/offline-learning-v180.js',import.meta.url),'utf8');
 assert(offline.includes('exam-[ABC][12]'));assert(offline.includes('validOwner'));

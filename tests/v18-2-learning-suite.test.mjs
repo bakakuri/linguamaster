@@ -44,7 +44,7 @@ console.log('PASS AES-GCM encrypted export/import, wrong-password resistance, no
 const root=new URL('../',import.meta.url);const app=await fs.readFile(new URL('js/app.js',root),'utf8');
 const sw=await fs.readFile(new URL('sw.js',root),'utf8');const index=await fs.readFile(new URL('index.html',root),'utf8');
 for(const s of ['learningCoachAction','learningCoachUpload','initLearningCoach'])assert(app.includes(s));
-assert(index.includes('v18-2-learning-hub.css'));
+assert(index.includes('css/app.css'));
 for(const s of ['adaptive-learning-v176.js','offline-learning-v180.js','speech-acoustics-v179.js','secure-backup-v181.js','learning-coach-v182.js'])assert(sw.includes(s));
 assert(!sw.includes('supabase.co'));assert(sw.includes("if(request.method!=='GET')return"));
 console.log('PASS app event routing, offline worker assets, no API-response caching');

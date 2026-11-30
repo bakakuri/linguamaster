@@ -1,6 +1,7 @@
 import {updateOutboxStatus,pendingOperations,flushOutbox} from './core/supabase.js';
 import {ensureGermanLevel,setGermanLevel,germanLevel} from './data/german-course.js';
-import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft,showLessonStep} from './pages/lesson-player.js';
+import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft,showLessonStep,lessonWords} from './pages/lesson-player.js';
+import {lessonCardAction} from './pages/lesson-cards.js';
 import {mistakePracticeAction} from './pages/mistake-practice.js';
 import {productionAction,productionDraft,productionRubric} from './pages/lesson-production.js';
 import {advancedTopicAction} from './pages/lesson-topic-v15-1.js';
@@ -383,6 +384,7 @@ app.addEventListener('click',async event=>{
   return;
  }
  if(d.action?.startsWith('vocab-')){const res=vocabAction(d.action,d.category,app);if(res.message)toast(res.message);return;}
+ if(d.action?.startsWith('lesson-card-')){const m=lessonCardAction(app,lessonLevel,lessonNumber,lessonWords(lessonLevel,lessonNumber),d.action,d,e=>toast(e.message||'სინქრონიზაცია ვერ მოხერხდა'));if(m)toast(m);return;}
  if(d.action==='lesson-step'){showLessonStep(app,lessonLevel,lessonNumber,d.step);return;}
  if(['lesson-answer','lesson-retry','lesson-grammar-answer','lesson-grammar-retry','lesson-grammar-token','lesson-grammar-undo','lesson-grammar-check'].includes(d.action)){lessonPlayerAction(d.action,d,app,lessonLevel,lessonNumber);return;}
  if(d.action?.startsWith('exercise-')){const res=exerciseAction(d.action,d,app);if(res.message)toast(res.message);return;}

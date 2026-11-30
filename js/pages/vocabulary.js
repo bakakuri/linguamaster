@@ -393,6 +393,48 @@ export function vocabAction(action,category=null,root=document){
  return {handled:true,message};
 }
 
+// V19.2: word cards inside a lesson share the vocabulary state, so a word marked
+// "learned" or "hard" in a lesson shows up the same way on the vocabulary page.
+export function lessonWordFlags(lang,wordId){
+ const state=loadState(lang);
+ return {learned:state.known.includes(wordId),favorite:state.favorites.includes(wordId)};
+}
+export function gradeLessonWord(lang,wordId,grade,onError=()=>{}){
+ const state=loadState(lang);
+ const beforeKnown=[...state.known],beforeSrs=state.srs[wordId];
+ const metrics=scheduleSrs(state.srs[wordId]||{},grade);
+ state.srs[wordId]=metrics;
+ const today=dateKey();
+ if(state.lastDay!==today){
+  const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
+  state.streak=state.lastDay===yesterday.toLocaleDateString('sv-SE')?(state.streak||0)+1:1;
+  state.lastDay=today;
+ }
+ state.known=state.known.filter(id=>id!==wordId);
+ if(metrics.learned)state.known.push(wordId);
+ saveState(lang,state);
+ bumpRevision(lang);
+ if(!currentUser())return metrics;
+ saveSrsReview(lang,wordId,metrics).catch(error=>{
+  state.known=beforeKnown;if(beforeSrs)state.srs[wordId]=beforeSrs;else delete state.srs[wordId];
+  saveState(lang,state);onError(error);
+ });
+ return metrics;
+}
+export function toggleLessonFavorite(lang,wordId,onError=()=>{}){
+ const state=loadState(lang),before=[...state.favorites];
+ const on=!state.favorites.includes(wordId);
+ state.favorites=on?[...state.favorites,wordId]:state.favorites.filter(id=>id!==wordId);
+ saveState(lang,state);
+ bumpRevision(lang);
+ if(currentUser())saveWordProgress(lang,wordId,{favorite:on}).catch(error=>{state.favorites=before;saveState(lang,state);onError(error);});
+ return on;
+}
+function bumpRevision(lang){
+ const k=ownerLanguageKey(currentUser()?.id||'guest',lang);
+ localMutationRevision.set(k,(localMutationRevision.get(k)||0)+1);
+}
+
 export function filterVocabularyThemes(value,root=document){
  const page=root.querySelector('.vocab-page');if(!page)return;
  const query=String(value||'').trim().toLocaleLowerCase('ka');

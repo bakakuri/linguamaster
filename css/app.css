@@ -2345,3 +2345,78 @@ button{position:relative}
  .bnav-item span{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.dash-grid .sidebar{transition:none}}
+
+/* ===== v19-2 lesson word cards ===== */
+.lm-lesson-words{display:block!important;columns:auto!important}
+.lm-deck{display:grid;gap:12px;max-width:620px;margin:0 auto}
+.lm-deck-head{display:flex;justify-content:space-between;align-items:center;font-size:var(--t-sm);font-weight:800;color:#5c4632}
+.lm-deck-counts{display:flex;gap:10px}
+.lm-deck .ok{color:#1c7a3c}.lm-deck .bad{color:#c0261c}
+.lm-deck-bar{height:8px;border-radius:99px;background:#f1e6cf;overflow:hidden}
+.lm-deck-bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#3cc24a,#1f9a35);transition:width .3s ease}
+
+.lm-wcard{position:relative;border-radius:var(--r-lg);background:linear-gradient(160deg,#fffdf6,#fff3cf);border:3px solid #ffd45a;box-shadow:0 10px 24px #b07a1a26,inset 0 2px 0 #fff;overflow:hidden}
+.lm-wcard.is-learned{border-color:#5fcf6b}
+.lm-wcard-face{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;min-height:200px;padding:28px 18px;background:transparent;border:0;text-align:center;cursor:pointer;color:#3a1b0d}
+.lm-wcard-term{font-size:var(--t-2xl);font-weight:900;line-height:1.15;letter-spacing:.2px}
+.lm-wcard-phon{font-size:var(--t-sm);color:#6b5545}
+.lm-wcard-translation{font-size:var(--t-lg);font-weight:850;color:#7a2fd0;animation:lmFlipIn .25s ease}
+.lm-wcard-hint{font-size:var(--t-xs);color:#8a7464}
+.lm-wcard-fav{position:absolute;top:10px;right:12px;width:28px;height:28px}
+.lm-wcard-badge{position:absolute;top:12px;left:12px;padding:3px 10px;border-radius:99px;background:#dff6e2;color:#1c6a3c;font-size:var(--t-xs);font-weight:850}
+.lm-wcard-panel{position:relative;margin:0 14px 14px;padding:12px 52px 12px 14px;border-radius:var(--r-md);background:#fff;border:1px solid #f0e2c2;font-size:var(--t-sm);line-height:1.5}
+.lm-wcard-panel p{margin:0}.lm-wcard-panel p+p{color:#6b5545;margin-top:4px}
+.lm-mini-speak{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:var(--tap);height:var(--tap);border-radius:50%;border:0;color:#fff;background:linear-gradient(180deg,#a466ff,#7b2ee0);padding:10px}
+@keyframes lmFlipIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* glossy pills (ვისწავლე / რთული / გამეორება / გამოთქმა) */
+.lm-deck-main{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lm-pill{--c1:#ffe46b;--c2:#ffbf0f;--edge:#f3b400;--ink:#3a1b0d;position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:6px 16px 6px 8px;border-radius:999px;border:3px solid #ffcf3d;
+ background:linear-gradient(180deg,var(--c1),var(--c2));color:var(--ink);font-weight:900;font-size:var(--t-md);
+ box-shadow:0 5px 0 var(--edge),0 8px 16px #0000002a,inset 0 2px 0 #ffffff80;text-shadow:0 1px 0 #00000014;transition:transform .08s ease,box-shadow .08s ease;overflow:hidden}
+.lm-pill:before{content:"";position:absolute;left:6%;right:6%;top:2px;height:45%;border-radius:999px;background:linear-gradient(180deg,#ffffff70,#ffffff00);pointer-events:none}
+.lm-pill:active{transform:translateY(4px);box-shadow:0 1px 0 var(--edge),0 3px 8px #0000002a,inset 0 2px 0 #ffffff80}
+.lm-pill img,.lm-pill svg{width:38px;height:38px;flex:none;position:relative}
+.lm-pill span{position:relative;white-space:nowrap}
+.lm-pill-green{--c1:#3fd23f;--c2:#0f8a1e;--edge:#0b6a17;--ink:#fff}
+.lm-pill-red{--c1:#ff4a3d;--c2:#c8120c;--edge:#8f0c08;--ink:#fff}
+.lm-pill-purple{--c1:#a865ff;--c2:#6c22d6;--edge:#4c159c;--ink:#fff}
+.lm-pill-yellow svg{color:#7a35e0}
+.lm-pill-purple svg{color:#fff}
+.lm-pill-green,.lm-pill-red,.lm-pill-purple{text-shadow:0 1px 2px #0000004d}
+.lm-pill-soft{--c1:#fffaf0;--c2:#ffefc9;--edge:#ecd08c}
+.lm-pill-soft svg{color:#7a35e0;width:28px;height:28px}
+
+/* row: ‹ მაგალითი გრამატიკა ფავორიტი › */
+.lm-deck-row{display:grid;grid-template-columns:auto 1fr 1fr 1fr auto;gap:8px;align-items:center}
+.lm-round{width:48px;height:48px;border-radius:50%;border:3px solid #ffd45a;background:radial-gradient(circle at 35% 30%,#ffe46b,#ffb400 70%);color:#fff;padding:8px;box-shadow:0 4px 0 #d99800,0 6px 12px #0000002a}
+.lm-round svg{width:100%;height:100%;filter:drop-shadow(0 1px 1px #0003)}
+.lm-round:disabled{opacity:.4;box-shadow:none}
+.lm-chip{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:var(--tap);padding:4px 10px 4px 6px;border-radius:999px;border:2px solid #f6d27a;background:linear-gradient(180deg,#fffdf6,#fff1cf);color:#3a1b0d;font-weight:850;font-size:var(--t-sm);box-shadow:0 2px 6px #b07a1a1f}
+.lm-chip img,.lm-chip svg{width:28px;height:28px;flex:none;object-fit:contain}
+.lm-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lm-chip.is-on{background:linear-gradient(180deg,#fff3b0,#ffd95a);border-color:#f0b400}
+.lm-chip[aria-pressed=false] svg{--star-fill:#fff3c4}
+.lm-chip:disabled{opacity:.45}
+
+.lm-deck-done{display:grid;justify-items:center;gap:8px;padding:22px 16px;border-radius:var(--r-lg);background:linear-gradient(160deg,#fffdf6,#fff3cf);border:3px solid #ffd45a;text-align:center}
+.lm-deck-done h3{margin:0;font-size:var(--t-xl)}
+.lm-deck-done p{margin:0;font-size:var(--t-sm)}
+.lm-deck-hardlist{color:#7a4a10;font-weight:800}
+.lm-deck-done-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:6px}
+.lm-deck-list{max-width:620px;margin:12px auto 0;font-size:var(--t-sm)}
+.lm-deck-list summary{cursor:pointer;min-height:var(--tap);display:flex;align-items:center;font-weight:800;color:#5c4632}
+.lm-deck-list ol{margin:4px 0 0;padding-left:22px;columns:2;column-gap:24px}
+.lm-deck-list li{break-inside:avoid;margin:3px 0}
+
+@media(max-width:430px){
+ .lm-pill{min-height:52px;font-size:var(--t-sm);gap:6px;padding:5px 12px 5px 6px}
+ .lm-pill img,.lm-pill svg{width:32px;height:32px}
+ .lm-deck-row{grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;gap:5px}
+ .lm-round{width:44px;height:44px}
+ .lm-chip{flex-direction:column;gap:1px;padding:4px 2px;border-radius:var(--r-md);min-height:54px;font-size:var(--t-xs)}
+ .lm-chip img,.lm-chip svg{width:24px;height:24px}
+ .lm-wcard-term{font-size:var(--t-xl)}
+ .lm-deck-list ol{columns:1}
+}
+@media(prefers-reduced-motion:reduce){.lm-pill,.lm-deck-bar i,.lm-wcard-translation{transition:none;animation:none}}

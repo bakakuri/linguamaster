@@ -7,11 +7,11 @@ import {advancedGrammar} from '../data/lesson-grammar-advanced.js';
 import {productionMarkup} from './lesson-production.js';
 import {advancedTopicMarkup} from './lesson-topic-v15-1.js';
 import {recordLearningAttempt} from '../core/learning-mistakes.js';
-import {exampleQuality} from '../core/example-quality-v16-4.js';
 import {germanPronunciationGuide} from '../data/pronunciation-guide-v16-7.js';
 import {a1Dialogue} from '../data/lesson-dialogues.js';
 import {a1Grammar} from '../data/lesson-grammar-a1.js';
 import {a2Grammar} from '../data/lesson-grammar-a2.js';
+import {lessonCardsMarkup} from './lesson-cards.js';
 // The first block introduces new grammar; later lessons explicitly revisit it.
 // All 467 lessons retain their original vocabulary plan/IDs.
 const grammarSize={A1:20,A2:20,B1:25};
@@ -28,6 +28,7 @@ import {internalBanner} from './internal-banner.js';
 const safe=x=>escapeHTML(String(x??''));
 const questions=new Map();
 const key=(level,num)=>(currentUser()?.id||'guest')+':'+selectedLanguage()+':'+level+':'+num;
+export function lessonWords(level,num){return sourceLesson(level,num)?.words||[];}
 function sourceLesson(level,num){
  const plan=germanLesson(level,num);if(!plan)return null;
  const words=new Map(germanVocabulary(level).map(x=>[x.id,x]));
@@ -128,18 +129,6 @@ function grammarMarkup(level,num){
  ${grammarQuizMarkup(level,num,unit)}
  </section>`;
 }
-function wordList(words){return words.map((w,i)=>{
- const exampleState=exampleQuality(w);
- return `<details class="lm-lesson-word" ${i===0?'open':''}>
- <summary><span class="lm-lesson-index">${String(i+1).padStart(2,'0')}</span><strong>${safe(w.term)}</strong><small>${safe(w.translation)}</small></summary>
- <div class="lm-word-inner">${w.phonetic||w.phoneticKa?`<p>${w.phonetic?`<b>IPA:</b> ${safe(w.phonetic)}`:''} ${w.phoneticKa?`<span>· ქართული მიახლოება: ${safe(w.phoneticKa)}</span>`:''}</p>`:''}
- ${exampleState.usable?`<p lang="de">${safe(w.example)}</p><p>${safe(w.exampleKa)}</p>`:''}
- ${exampleState.usable&&w.examplePhonetic?`<small>${/[ა-ჰ]/.test(w.examplePhonetic)?'წინადადების ქართული ფონეტიკური მიახლოება':'წინადადების IPA (წყაროში მოცემული)'}: ${safe(w.examplePhonetic)}</small>`:''}
- ${w.grammarTip?`<small>📘 ${safe(w.grammarTip)}</small>`:''}
- <div class="lm-lesson-tts-actions"><button type="button" data-action="lesson-speak" data-term="${safe(w.term)}" aria-label="${safe(w.term)} სიტყვის მოსმენა">🔊 სიტყვა</button><button type="button" data-action="lesson-speak" data-rate="slow" data-term="${safe(w.term)}" aria-label="სიტყვის ნელა მოსმენა">🔊 0.7× სიტყვა</button>
- ${exampleState.usable?`<button type="button" data-action="lesson-speak" data-term="${safe(w.example)}" aria-label="მაგალითის მოსმენა">▶ წინადადება</button><button type="button" data-action="lesson-speak" data-rate="slow" data-term="${safe(w.example)}" aria-label="წინადადების ნელა მოსმენა">▶ 0.7× წინადადება</button>`:''}
- </div></div></details>`;
- }).join('');}
 function dialogueMarkup(level,num){
  const d=a1Dialogue(level,num);
  if(!d)return '';
@@ -189,7 +178,7 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  const grammar=grammarMarkup(level,lessonNumber);
  const practice=[dialogueMarkup(level,lessonNumber),advancedTopicMarkup(level,lessonNumber),productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))].filter(x=>x&&x.trim()).join('\n');
  const steps=[
-  {id:'words',label:'სიტყვები',body:`<section class="lm-lesson-block"><h2>📘 სიტყვები და მაგალითები</h2><p>გახსენი თითოეული სიტყვა ქართული თარგმანის, ფონეტიკისა და მაგალითისთვის.</p><div class="lm-lesson-words">${wordList(data.words)}</div></section>
+  {id:'words',label:'სიტყვები',body:`<section class="lm-lesson-block"><h2>📘 სიტყვების ბარათები</h2><p>შეეხე ბარათს თარგმანისთვის. ნასწავლი სიტყვა ლექსიკის გვერდზეც აღინიშნება.</p><div class="lm-lesson-words">${lessonCardsMarkup(level,lessonNumber,data.words)}</div></section>
  <details class="lm-lesson-block v167-pronunciation-guide"><summary>🔊 გერმანული გამოთქმის მოკლე სახელმძღვანელო — IPA და ქართული მიახლოება</summary>
  <div class="v167-guide-items">${germanPronunciationGuide.map(r=>`<div class="v167-guide-item"><strong>${safe(r.pattern)}</strong><span>${safe(r.sound)}</span><span lang="de">${safe(r.example)}</span><small>${safe(r.hint)}</small><button type="button" data-action="lesson-speak" data-term="${safe(r.example)}" aria-label="${safe(r.example)} სიტყვის მოსმენა">🔊</button></div>`).join('')}</div>
  </details>`},

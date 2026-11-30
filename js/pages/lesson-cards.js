@@ -59,8 +59,6 @@ function cardMarkup(st,words){
  const i=st.queue[st.pos],w=words[i];
  const flags=lessonWordFlags(lang,w.id);
  const ex=exampleQuality(w).usable;
- const panel=st.panel==='example'&&ex?`<div class="lm-wcard-panel"><p lang="de">${safe(w.example)}</p><p>${safe(w.exampleKa)}</p><button type="button" class="lm-mini-speak" data-action="lesson-speak" data-term="${safe(w.example)}" aria-label="მაგალითის მოსმენა">${svg.speaker}</button></div>`
-  :st.panel==='grammar'&&w.grammarTip?`<div class="lm-wcard-panel"><p>📘 ${safe(w.grammarTip)}</p></div>`:'';
  return `${head}
  <article class="lm-wcard${st.flipped?' is-flipped':''}${flags.learned?' is-learned':''}" data-card="${safe(w.id)}">
   <button type="button" class="lm-flip" data-action="lesson-card-flip" aria-pressed="${st.flipped}" aria-label="ბარათის გადაბრუნება">
@@ -68,11 +66,14 @@ function cardMarkup(st,words){
     <span class="lm-face lm-front">
      <span class="lm-wcard-term" lang="de">${safe(w.term)}</span>
      ${w.phonetic||w.phoneticKa?`<span class="lm-wcard-phon">${w.phonetic?safe(w.phonetic):''}${w.phonetic&&w.phoneticKa?' · ':''}${w.phoneticKa?safe(w.phoneticKa):''}</span>`:''}
-     <span class="lm-wcard-hint"><i aria-hidden="true">👆</i> შეეხე, რომ გადაბრუნდეს</span>
+     ${ex?`<span class="lm-wcard-example" lang="de">${safe(w.example)}</span>${w.examplePhonetic?`<span class="lm-wcard-example-phon">${safe(w.examplePhonetic)}</span>`:''}`:''}
+     ${w.grammarTip?`<span class="lm-wcard-grammar">📘 ${safe(w.grammarTip)}</span>`:''}
+     <span class="lm-wcard-hint"><i aria-hidden="true">👆</i> შეეხე თარგმანისთვის</span>
     </span>
     <span class="lm-face lm-back">
      <span class="lm-wcard-translation">${safe(w.translation)}</span>
      <span class="lm-wcard-term-small" lang="de">${safe(w.term)}</span>
+     ${ex?`<span class="lm-wcard-example-ka">${safe(w.exampleKa)}</span>`:''}
     </span>
    </span>
   </button>
@@ -81,16 +82,13 @@ function cardMarkup(st,words){
   <span class="lm-corner lm-corner-bl lm-tag lm-tag-level">${safe(w.level||'')}</span>
   <span class="lm-corner lm-corner-br lm-tag">${safe(categoryLabel(w))}</span>
  </article>
- ${panel}
  <div class="lm-deck-main">
-  <button type="button" class="lm-pill lm-pill-green" data-action="lesson-card-grade" data-grade="2"><img src="assets/study/correct.png" alt=""><span>ვისწავლე</span></button>
   <button type="button" class="lm-pill lm-pill-red" data-action="lesson-card-grade" data-grade="0"><img src="assets/study/wrong.png" alt=""><span>რთული</span></button>
-  <button type="button" class="lm-pill lm-pill-yellow lm-pill-wide" data-action="lesson-card-again">${svg.repeat}<span>გამეორება</span></button>
+  <button type="button" class="lm-pill lm-pill-yellow" data-action="lesson-card-again">${svg.repeat}<span>გამეორება</span></button>
+  <button type="button" class="lm-pill lm-pill-green" data-action="lesson-card-grade" data-grade="2"><img src="assets/study/correct.png" alt=""><span>ვისწავლე</span></button>
  </div>
  <div class="lm-deck-row">
   <button type="button" class="lm-round" data-action="lesson-card-prev" aria-label="წინა სიტყვა" ${st.pos===0?'disabled':''}>${svg.left}</button>
-  <button type="button" class="lm-chip${st.panel==='example'?' is-on':''}" data-action="lesson-card-panel" data-panel="example" aria-pressed="${st.panel==='example'}" ${ex?'':'disabled'}><img src="assets/lessons-open-book.png" alt=""><span>მაგალითი</span></button>
-  <button type="button" class="lm-chip${st.panel==='grammar'?' is-on':''}" data-action="lesson-card-panel" data-panel="grammar" aria-pressed="${st.panel==='grammar'}" ${w.grammarTip?'':'disabled'}><img src="assets/graduation.png" alt=""><span>გრამატიკა</span></button>
   <button type="button" class="lm-chip${flags.favorite?' is-on':''}" data-action="lesson-card-favorite" aria-pressed="${flags.favorite}">${svg.star}<span>ფავორიტი</span></button>
   <button type="button" class="lm-round" data-action="lesson-card-next" aria-label="შემდეგი სიტყვა">${svg.right}</button>
  </div>`;
@@ -122,7 +120,6 @@ export function lessonCardAction(root,level,num,words,action,d,onError){
   }
   case 'lesson-card-prev':if(st.pos>0){st.pos-=1;st.flipped=false;st.panel='';}break;
   case 'lesson-card-next':if(st.pos<st.queue.length)advance();break;
-  case 'lesson-card-panel':st.panel=st.panel===d.panel?'':d.panel;break;
   case 'lesson-card-again':
    if(!w)break;
    st.queue.push(current);advance();message='ეს სიტყვა ბოლოში კიდევ ერთხელ გამოჩნდება';
@@ -150,7 +147,7 @@ export function lessonCardAction(root,level,num,words,action,d,onError){
  }
  const render=()=>{
   deck.innerHTML=cardMarkup(st,words);
-  const moved=action!=='lesson-card-panel'&&action!=='lesson-card-favorite';
+  const moved=action!=='lesson-card-favorite';
   if(moved){
    const card=deck.querySelector('.lm-wcard,.lm-deck-done');
    card?.classList.add(action==='lesson-card-prev'?'enter-left':'enter-right');

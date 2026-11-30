@@ -178,7 +178,7 @@ export function renderLessonPlayer({level='A1',lessonNumber=1}={}){
  const grammar=grammarMarkup(level,lessonNumber);
  const practice=[dialogueMarkup(level,lessonNumber),advancedTopicMarkup(level,lessonNumber),productionMarkup(level,lessonNumber,lessonGrammar(level,lessonNumber))].filter(x=>x&&x.trim()).join('\n');
  const steps=[
-  {id:'words',label:'სიტყვები',body:`<section class="lm-lesson-block"><h2>📘 სიტყვების ბარათები</h2><p>შეეხე ბარათს თარგმანისთვის. ნასწავლი სიტყვა ლექსიკის გვერდზეც აღინიშნება.</p><div class="lm-lesson-words">${lessonCardsMarkup(level,lessonNumber,data.words)}</div></section>
+  {id:'words',label:'სიტყვები',body:`<section class="lm-lesson-block lm-cards-block" aria-label="სიტყვების ბარათები"><div class="lm-lesson-words">${lessonCardsMarkup(level,lessonNumber,data.words)}</div></section>
  <details class="lm-lesson-block v167-pronunciation-guide"><summary>🔊 გერმანული გამოთქმის მოკლე სახელმძღვანელო — IPA და ქართული მიახლოება</summary>
  <div class="v167-guide-items">${germanPronunciationGuide.map(r=>`<div class="v167-guide-item"><strong>${safe(r.pattern)}</strong><span>${safe(r.sound)}</span><span lang="de">${safe(r.example)}</span><small>${safe(r.hint)}</small><button type="button" data-action="lesson-speak" data-term="${safe(r.example)}" aria-label="${safe(r.example)} სიტყვის მოსმენა">🔊</button></div>`).join('')}</div>
  </details>`},

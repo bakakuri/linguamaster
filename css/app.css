@@ -2322,9 +2322,11 @@ button{position:relative}
  .bnav-dots i{width:5px;height:5px;border-radius:50%;background:currentColor}
 
  /* home: shortcut cards duplicate the bottom bar — keep them, but readable */
- .feature-grid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))!important;gap:8px!important}
- .feature-card{min-height:88px!important;padding:10px 4px!important}
- .feature-card img{height:40px!important}
+ /* home shortcuts: all five on one line, shrinking with the screen */
+ .feature-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px!important}
+ .feature-card{min-height:0!important;aspect-ratio:auto!important;padding:10px 2px 8px!important;gap:6px!important;border-radius:16px!important}
+ .feature-card img{height:clamp(26px,8.5vw,44px)!important;width:auto!important;max-width:80%!important}
+ .feature-card span,.feature-card{font-size:clamp(9px,calc((100vw - 64px) / 5 / 7),13px)!important;white-space:nowrap;letter-spacing:-.1px}
  /* level tabs: six across only fit the level code */
  .cefr-level:not(.is-current) small{display:none}
  .cefr-level small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -2556,4 +2558,26 @@ button{position:relative}
  .lm-flip-inner{transition:none}
  .lm-face:after,.lm-mic:before,.lm-wcard-hint i,.lm-pill:after,.lm-pill img,.lm-pill svg,.lm-deck-done img{animation:none!important}
  .lm-wcard[class*=enter-],.lm-wcard[class*=fly-]{animation:none!important}
+}
+
+/* ===== v19-2 card v3: example and grammar on the card, three compact buttons ===== */
+.lm-cards-block{padding-top:14px!important}
+.lm-face{gap:6px;padding:46px 16px 48px}
+.lm-wcard-example{margin-top:6px;font-size:var(--t-md);font-weight:800;color:#4a2a12;line-height:1.35}
+.lm-wcard-example-phon{font-size:var(--t-xs);color:#7a6455;line-height:1.35}
+.lm-wcard-example-ka{margin-top:4px;padding:8px 12px;border-radius:var(--r-sm);background:#ffffffb3;font-size:var(--t-sm);font-weight:700;color:#4a2a6a;line-height:1.4}
+.lm-wcard-grammar{margin-top:6px;padding:6px 10px;border-radius:10px;background:#efe3ff;border:1px solid #d9c2ff;color:#4b2a7a;font-size:var(--t-xs);font-weight:700;line-height:1.4;text-align:left}
+.lm-wcard-hint{margin-top:2px}
+.lm-flip-inner{min-height:250px}
+.lm-deck-main{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+.lm-pill{min-height:46px;gap:6px;padding:4px 12px 4px 6px;font-size:var(--t-sm);border-width:2px;box-shadow:0 4px 0 var(--edge),0 6px 12px #00000026,inset 0 2px 0 #ffffff80}
+.lm-pill img,.lm-pill svg{width:28px;height:28px}
+.lm-pill:active{transform:translateY(3px)}
+.lm-deck-row{grid-template-columns:auto minmax(0,1fr) auto!important}
+.lm-deck-row .lm-chip{justify-self:center;width:min(100%,200px)}
+@media(max-width:430px){
+ .lm-pill{min-height:44px;gap:4px;padding:3px 8px 3px 4px;font-size:var(--t-xs)}
+ .lm-pill img,.lm-pill svg{width:22px;height:22px}
+ .lm-deck-row .lm-chip{flex-direction:row;min-height:var(--tap);font-size:var(--t-sm);gap:6px}
+ .lm-wcard-term{font-size:var(--t-2xl)}
 }

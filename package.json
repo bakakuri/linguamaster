@@ -1,6 +1,6 @@
 {
   "name": "linguaos",
-  "version": "19.1.0",
+  "version": "19.2.0",
   "private": true,
   "description": "LinguaOS — Georgian-language PWA for learning foreign languages (Vanilla JS + Supabase)",
   "type": "module",

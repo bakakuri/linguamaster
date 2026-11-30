@@ -5,5 +5,5 @@
 .study-settings .lm-conflict-item b{color:#382c23;font-size:13px}
 .study-settings .lm-conflict-item small{font-size:12px;color:#6e5343}
 .study-settings .lm-conflict-actions{display:flex;gap:8px;flex-wrap:wrap}
-.study-settings .lm-conflict-actions button{font-size:11px;min-height:44px;flex:1 1 135px;white-space:normal}
+.study-settings .lm-conflict-actions button{font-size:12px;min-height:44px;flex:1 1 135px;white-space:normal}
 .study-settings .lm-conflict-actions button:disabled{opacity:.5;cursor:wait}

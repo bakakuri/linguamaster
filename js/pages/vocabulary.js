@@ -241,7 +241,7 @@ export function renderVocabulary(){
     <p class="v174-topics-hint">გადაფურცლე გვერდით თემების სანახავად <span aria-hidden="true">↔</span></p>
     <div class="vocab-topics-grid" role="region" tabindex="0" aria-label="სიტყვების თემები — ორი რიგი, ჰორიზონტალური სქროლი">${categories}</div>
   </section>
-  <p class="vocab-demo-note">${lang==='de'?`გერმანული: ${words.length} ჩანაწერი ${germanLevel()} დონეზე. მასალა გადმოტანილია მოწოდებული JSON-დან; არაა ოფიციალურად სერტიფიცირებული სასწავლო სია.`:`${l.label} — ${words.length} სადემონსტრაციო სიტყვა; სრული მონაცემები ჯერ დაუკავშირებელია.`}</p>
+  <p class="vocab-demo-note">${lang==='de'?`გერმანული: ${words.length} ჩანაწერი ${germanLevel()} დონეზე.`:`${l.label} — ${words.length} სადემონსტრაციო სიტყვა; სრული მონაცემები ჯერ დაუკავშირებელია.`}</p>
  </div>`;
 }
 

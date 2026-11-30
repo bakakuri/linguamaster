@@ -28,7 +28,7 @@
 .sidebar{gap:2px;padding:4px 3px 7px;border-radius:27px}
 .nav-item{height:49px;min-height:49px;gap:0;padding:2px 1px;border-radius:17px;justify-content:center}
 .nav-item img{height:30px;max-width:41px;width:82%;object-fit:contain;transition:transform .25s ease,filter .25s ease}
-.nav-item span{font-size:clamp(8px,1.3vw,10px);line-height:1.15;white-space:normal;overflow-wrap:normal}
+.nav-item span{font-size:clamp(12px,1.3vw,10px);line-height:1.15;white-space:normal;overflow-wrap:normal}
 .nav-item.active{border-width:1px}
 .nav-item:hover img,.nav-item:focus-visible img{transform:translateY(-3px) scale(1.12);filter:drop-shadow(0 3px 3px #ffb32e75)}
 /* Remove unused language rows; lesson section now follows progress directly. */
@@ -112,7 +112,7 @@
 .touch-spring{animation:jumpUp .32s ease both!important}
 /* Use safe motion on small screens and protect text readability. */
 @media(min-width:760px){
- .sidebar{gap:3px}.nav-item{height:55px;min-height:55px}.nav-item img{height:33px;max-width:44px}.nav-item span{font-size:10px}
+ .sidebar{gap:3px}.nav-item{height:55px;min-height:55px}.nav-item img{height:33px;max-width:44px}.nav-item span{font-size:12px}
 }
 @media(max-width:430px){
  .dash-header{gap:4px;margin:0 2px 9px;min-height:51px}
@@ -123,14 +123,14 @@
  .dash-head-tools{gap:3px}
  .language-trigger{width:42px;min-height:41px;height:41px;padding:2px;gap:0}
  .language-trigger img{width:30px;height:30px}
- .language-caret{font-size:11px;margin-left:-3px}
+ .language-caret{font-size:12px;margin-left:-3px}
  .dash-head-tools .icon-round{width:35px;height:38px}
  .avatar{width:35px;height:35px}
  .dash-grid{grid-template-columns:65px minmax(0,1fr);gap:7px}
  .sidebar{gap:2px;padding:4px 2px 6px;border-radius:24px}
  .nav-item{height:45px;min-height:45px;border-radius:15px;padding:2px 1px;gap:0}
  .nav-item img{height:27px;max-width:35px}
- .nav-item span{font-size:8px;line-height:1.1}
+ .nav-item span{font-size:12px;line-height:1.1}
  .language-popover{right:-73px;top:calc(100% + 10px);width:190px;min-width:190px;padding:10px}
  .language-popover:before{right:88px}
 }

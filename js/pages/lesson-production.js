@@ -44,8 +44,8 @@ export function productionMarkup(level,number,unit){
  <div class="lm-prod-buttons"><button type="button" data-action="lesson-prod-writing-check">შეამოწმე სტრუქტურა</button><button type="button" data-action="lesson-prod-writing-save">შეინახე შესრულება</button></div>
  <div class="lm-v152-server-eval">
  <p><b>🌐 ტექსტის სტრუქტურა და გრამატიკის წესები</b></p>
- <p>ტექსტი მხოლოდ თანხმობით გაიგზავნება Supabase Edge Function-ში. ტექსტი ბაზაში არ ინახება; სერვერი ამოწმებს სტრუქტურას და გავრცელებული შეცდომების შეზღუდულ სიას; ეს არ არის გრამატიკის სრული შემოწმება ან CEFR-ის შეფასება. ლიმიტი — 30 მოთხოვნა / 24 საათში.</p>
- <label class="lm-v152-consent"><input type="checkbox" id="lm-writing-server-consent" /> <span>თანახმა ვარ, ჩემი ტექსტი გადავცე Supabase-ს მხოლოდ ამ შემოწმებისთვის.</span></label>
+ <p>ტექსტი მხოლოდ თანხმობით გაიგზავნება LinguaOS-ის სერვერზე. ტექსტი ბაზაში არ ინახება; სერვერი ამოწმებს სტრუქტურას და გავრცელებული შეცდომების შეზღუდულ სიას; ეს არ არის გრამატიკის სრული შემოწმება ან CEFR-ის შეფასება. ლიმიტი — 30 მოთხოვნა / 24 საათში.</p>
+ <label class="lm-v152-consent"><input type="checkbox" id="lm-writing-server-consent" /> <span>თანახმა ვარ, ჩემი ტექსტი გადავცე სერვერს მხოლოდ ამ შემოწმებისთვის.</span></label>
  <button type="button" class="lm-v152-submit" data-action="lesson-prod-writing-server-check">შეამოწმე სერვერზე</button>
  <div class="lm-v152-server-output" role="status" aria-live="polite"></div></div>
  <div class="lm-prod-writing-output">${s.writingChecked?checkerMarkup(s.writing||'',level,'write'):''}</div>
@@ -65,7 +65,7 @@ export function productionMarkup(level,number,unit){
  </div></div>
  <div class="lm-prod-rubric"><h3>შეფასების რუბრიკა — თვითშემოწმება</h3><p>მონიშნე მხოლოდ მაშინ, თუ თავად გადაამოწმე:</p>
  ${[['coherence','აზრი ლოგიკურად ვითარდება'],['accuracy','გრამატიკული ფორმები სწორად გამოვიყენე'],['clarity','ტექსტი გასაგებია და მაგალითებით მტკიცდება']].map(([key,label])=>`<label class="lm-prod-rubric-row"><input type="checkbox" data-prod-rubric="${key}" ${s.rubric?.[key]?'checked':''}/><span>${safe(label)}</span></label>`).join('')}
- <p class="lm-prod-privacy">🔒 სრული ტექსტი რჩება ამ ბრაუზერის მიმდინარე სესიაში. Supabase-ში შენახვისას იგზავნება მხოლოდ სავარჯიშოს ტიპი, დონე და სტრუქტურული მეტრიკები — არა ტექსტი ან აუდიო. ამ შედეგით CEFR სერტიფიკატი არ გაიცემა.</p></div>
+ <p class="lm-prod-privacy">🔒 სრული ტექსტი რჩება ამ ბრაუზერის მიმდინარე სესიაში. ანგარიშში შენახვისას იგზავნება მხოლოდ სავარჯიშოს ტიპი, დონე და სტრუქტურული მეტრიკები — არა ტექსტი ან აუდიო. ამ შედეგით CEFR სერტიფიკატი არ გაიცემა.</p></div>
  </section>`;
 }
 let activeRecognizer=null;

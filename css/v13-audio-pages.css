@@ -7,16 +7,16 @@
 .is-speaking .listen-wave i{animation:listenBounce .7s ease-in-out infinite alternate;animation-delay:var(--wave-delay)}
 @keyframes listenBounce{to{transform:scaleY(.3)}}
 .listen-controls{display:flex;gap:6px;justify-content:center;margin-top:11px;flex-wrap:wrap}
-.listen-controls button,.speak-tools button{border-radius:999px;background:#faf1fc;padding:8px 10px;min-height:39px;font-size:11px;color:#4a3026;flex:1;white-space:nowrap}
+.listen-controls button,.speak-tools button{border-radius:999px;background:#faf1fc;padding:8px 10px;min-height:39px;font-size:12px;color:#4a3026;flex:1;white-space:nowrap}
 .listen-controls .chosen{background:#fff3ae;box-shadow:inset 0 -2px #e6b958}
-.study-action-status{font-size:11px;color:#765444;min-height:10px;margin:7px 2px 0;text-align:center}
-.listen-goal>b{font-size:13px}.listen-goal>small{font-size:10px;color:#847366}
+.study-action-status{font-size:12px;color:#765444;min-height:10px;margin:7px 2px 0;text-align:center}
+.listen-goal>b{font-size:13px}.listen-goal>small{font-size:12px;color:#847366}
 .study-practice{display:grid;gap:8px}.study-practice>p{font-size:12px}
 .study-practice input{border:1px solid #dbc59b;padding:11px;border-radius:12px;min-height:44px;width:100%;background:white;color:#35211a}
 .study-choice-row{display:grid;gap:8px}.study-choice-row button{padding:9px;background:#fff6e7;border-radius:12px;text-align:left}
 .speak-stage{display:flex;align-items:center;flex-direction:column;gap:5px;min-height:198px}
 .speak-stage h2{font-size:clamp(24px,4vw,34px);font-weight:950;margin:5px 0 0}
-.speak-stage p{font-size:11px;color:#837266;margin:0}
+.speak-stage p{font-size:12px;color:#837266;margin:0}
 .speak-rings{width:145px;height:127px;display:grid;place-items:center;position:relative;margin:3px auto}
 .speak-rings:before,.speak-rings:after{content:"";position:absolute;border:3px solid #ead2fa;border-radius:50%;inset:0 7px;pointer-events:none}
 .speak-rings:after{inset:15px 23px;border-color:#f0d6fb}
@@ -25,11 +25,11 @@
 .is-recording .speak-rings:before{animation:speakPulse 1s ease-in-out infinite alternate}
 .is-recording .speak-round{filter:drop-shadow(0 0 9px #a64be9)}
 @keyframes speakPulse{to{transform:scale(1.12);opacity:.35}}
-.study-speak-status{font-size:11px;color:#755b63}
+.study-speak-status{font-size:12px;color:#755b63}
 .speak-record{max-width:100%;margin-top:4px}
 .speak-record span{color:#8e2424}
 .speak-tools{display:flex;gap:7px;justify-content:center;margin-top:12px}
-.speak-result>small{font-size:10px;color:#87736a}.speak-result .study-card-title{margin-bottom:5px}
+.speak-result>small{font-size:12px;color:#87736a}.speak-result .study-card-title{margin-bottom:5px}
 .study-speech-result{font-size:12px;color:#786a5b;min-height:20px;margin:2px 0}
 .speak-result .study-score{background:#e4fff0;color:#26874e;font-weight:850}
-@media(max-width:460px){.listen-player{min-height:156px}.listen-wave{gap:3px}.listen-wave i{flex-basis:4px}.listen-controls{gap:4px}.listen-controls button,.speak-tools button{padding:7px 4px;font-size:9px}.speak-stage{min-height:192px}.speak-rings{height:117px}}
+@media(max-width:460px){.listen-player{min-height:156px}.listen-wave{gap:3px}.listen-wave i{flex-basis:4px}.listen-controls{gap:4px}.listen-controls button,.speak-tools button{padding:7px 4px;font-size:12px}.speak-stage{min-height:192px}.speak-rings{height:117px}}

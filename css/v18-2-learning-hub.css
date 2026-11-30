@@ -18,7 +18,7 @@
 .coach-options button.is-right{background:#dcf9d5;border-color:#77b868}.coach-answer{background:#fff4ce;border-radius:14px;padding:12px;margin:16px 0}
 .coach-tags{display:flex;flex-wrap:wrap;gap:8px}.coach-tags>span{padding:8px 12px;background:#fff1ba;border-radius:13px}.coach-big{font-size:3rem;color:#7c3c93}
 .coach-panel label:not(.coach-upload){display:block;font-weight:700}.coach-panel input[type="password"]{display:block;width:100%;max-width:360px;min-height:48px;margin-top:8px;background:white;border:1px solid #dabb6c;border-radius:12px;padding:10px;font-size:1rem}
-.coach-upload input{display:block;max-width:220px;width:100%;font-size:.77rem;font-weight:400;margin-top:5px}.coach-caution{border-left:4px solid #b67b23;padding:12px;background:#fff4d3}
+.coach-upload input{display:block;max-width:220px;width:100%;font-size:max(12px,.77em);font-weight:400;margin-top:5px}.coach-caution{border-left:4px solid #b67b23;padding:12px;background:#fff4d3}
 .coach-status{margin-top:15px;color:#4f5131;font-weight:650;min-height:24px}.coach-loading{padding:23px;background:#fffaf0;border-radius:16px}
 @media(min-width:800px){.coach-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.coach-panel{padding:26px}.coach-root{padding:24px 30px 55px}}
 @media(max-width:380px){.coach-root{padding-inline:6px}.coach-options{grid-template-columns:1fr}.coach-tabs button{padding:10px 11px;font-size:.85rem}}

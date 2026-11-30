@@ -21,18 +21,18 @@
 .lm-prod-checks strong{display:block;margin-bottom:7px}
 .lm-prod-checks p{margin:4px 0;font-size:12px}
 .lm-prod-checks .is-done{color:#2f8542}.lm-prod-checks .is-next{color:#9c6b1d}
-.lm-prod-checks small{color:#6e6460;display:block;margin-top:9px;font-size:11px;line-height:1.6}
+.lm-prod-checks small{color:#6e6460;display:block;margin-top:9px;font-size:12px;line-height:1.6}
 .lm-prod-success{color:#228042!important;background:#eaf7eb;padding:8px;border-radius:8px}
 .lm-prod-warning{color:#a14a33!important;background:#fff0e8;padding:8px;border-radius:8px}
-.lm-prod-mic-status{font-size:11px;color:#74634f;line-height:1.5;min-height:30px}
+.lm-prod-mic-status{font-size:12px;color:#74634f;line-height:1.5;min-height:30px}
 .lm-prod-rubric{border-radius:18px;padding:14px;background:linear-gradient(90deg,#f7eeff,#fff6df);border:1px solid #e5d6ee}
 .lm-prod-rubric h3{font-size:16px;margin:0 0 5px}.lm-prod-rubric>p{font-size:12px;margin:0 0 10px}
 .lm-prod-rubric-row{display:flex;align-items:center;gap:10px;padding:9px;background:#fffafc;border:1px solid #eee3dd;border-radius:10px;margin:6px 0;min-height:42px;box-sizing:border-box;cursor:pointer}
 .lm-prod-rubric-row input{width:20px;height:20px;accent-color:#8b56ce;flex:none}
 .lm-prod-rubric-row span{color:#503c4a;font-size:13px;line-height:1.45}
-.lm-prod-privacy{font-size:11px!important;color:#745d76;line-height:1.6!important;margin:12px 0 0!important}
+.lm-prod-privacy{font-size:12px!important;color:#745d76;line-height:1.6!important;margin:12px 0 0!important}
 @media(max-width:820px){.lm-prod-grid{grid-template-columns:1fr;gap:11px}}
-@media(max-width:460px){.lm-lesson-production{padding:11px!important}.lm-prod-title img{width:43px;height:43px}.lm-prod-title h2{font-size:19px}.lm-prod-part{padding:11px;border-radius:15px}.lm-prod-text{min-height:118px}.lm-prod-buttons button{font-size:11px}}
+@media(max-width:460px){.lm-lesson-production{padding:11px!important}.lm-prod-title img{width:43px;height:43px}.lm-prod-title h2{font-size:19px}.lm-prod-part{padding:11px;border-radius:15px}.lm-prod-text{min-height:118px}.lm-prod-buttons button{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.lm-prod-buttons button{transition:none!important}}
 
 /* V15.2: Consent-first server-side writing structure check, scoped to lesson body. */
@@ -45,4 +45,4 @@
 .lm-v152-server-output{font-size:12px;line-height:1.5;min-height:16px;overflow-wrap:anywhere;color:#54344c}
 .lm-v152-eval-result{padding:10px;border-radius:12px;background:#fff;border:1px solid #e6dcf4}
 .lm-v152-eval-result p{margin:5px 0!important;font-size:12px!important}
-.lm-v152-eval-result small{color:#7e5267;font-size:11px}
+.lm-v152-eval-result small{color:#7e5267;font-size:12px}

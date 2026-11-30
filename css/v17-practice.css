@@ -3,7 +3,7 @@
 .v170-daily h2{font-size:clamp(17px,2.4vw,22px);margin:0;color:#352a20}.v170-daily p{font-size:13px;color:#655348;margin:4px 0 0}
 .v170-daily-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
 .v170-daily-numbers>span{min-width:0;display:grid;gap:4px;justify-items:center;padding:11px 6px;border-radius:14px;background:#fff;border:1px solid #f3e4c6}
-.v170-daily-numbers strong{font-size:21px;color:#54318a}.v170-daily-numbers small{font-size:11px;text-align:center;color:#655347}
+.v170-daily-numbers strong{font-size:21px;color:#54318a}.v170-daily-numbers small{font-size:12px;text-align:center;color:#655347}
 .v170-daily-actions{display:flex;gap:9px;flex-wrap:wrap}.v170-daily-actions button,.v170-speech-modes button{min-height:44px;border-radius:13px;padding:9px 13px;background:#f5df9c;color:#3a302b;font-size:13px;font-weight:800;border:1px solid #e0bd5f;cursor:pointer}
 .v170-daily-actions button:first-child{background:#eedcff;border-color:#d8b5fa}
 .v170-daily-actions button:last-child{background:#fff;border-color:#e8d6c5}

@@ -24,5 +24,5 @@
 .lm-assessment-meter{height:13px;border-radius:99px;overflow:hidden;background:#e6e0d5}.lm-assessment-meter span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#f9bb13,#59c66b);transition:width 300ms ease}
 .lm-assessment-breakdown{display:flex;flex-wrap:wrap;gap:7px}.lm-assessment-breakdown span{background:#fff;border:1px solid #f0e2c9;border-radius:9px;padding:7px 9px;color:#493225;font-size:12px}
 .lm-assessment-summary small{font-size:12px;line-height:1.5;color:#67513e}
-@media(max-width:460px){.lm-grammar-a2 .lm-grammar-question{padding:10px;border-radius:14px}.lm-assessment-summary{padding:10px}.lm-assessment-breakdown span{font-size:11px}}
+@media(max-width:460px){.lm-grammar-a2 .lm-grammar-question{padding:10px;border-radius:14px}.lm-assessment-summary{padding:10px}.lm-assessment-breakdown span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.lm-assessment-meter span{transition:none}}

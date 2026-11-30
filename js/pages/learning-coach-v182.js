@@ -50,20 +50,20 @@ function speechMarkup(){return `<section class="coach-panel"><h3>🎙️ აკ�
  <div class="coach-actions"><button data-action="coach-record-start" ${isRecording()?'disabled':''}>🎙️ დაიწყე</button><button data-action="coach-record-stop" ${!isRecording()?'disabled':''}>⏹ შეაჩერე</button><button data-section="speak">სიტყვების ამოცნობის სტუდია</button></div>
  ${state.acoustic?`<div class="coach-grid coach-stats"><article><strong>${state.acoustic.duration}s</strong><span>ხანგრძლივობა</span></article><article><strong>${state.acoustic.voicedRatio}%</strong><span>ხმის აქტივობა</span></article><article><strong>${state.acoustic.pauses}</strong><span>პაუზები</span></article><article><strong>${state.acoustic.clipping}%</strong><span>მაღალი დონე</span></article></div><p>${h(state.acoustic.feedback)}</p>`:''}
  <p class="coach-caution">ეს აკუსტიკური მაჩვენებლებია და <b>არ არის ფონემური გამოთქმის, აქცენტის ან CEFR-ის ქულა</b>. რეალური ფონემური შეფასებისთვის აუცილებელია სპეციალიზებული ხმის ამოცნობის სერვისი და დამოწმებული რეფერენსი.</p></section>${providerMarkup()}`;}
-function providerMarkup(){const r=state.providerResult;return `<section class="coach-panel"><h3>🔬 ფონემური შეფასების სერვისი</h3><p>ეს ფუნქცია მხოლოდ სპეციალური სერვისის გააქტიურების შემდეგ მუშაობს. არჩევითი ხმის ჩანაწერი დაიგზავნება Azure Speech-ში Supabase Edge Function-ის გავლით.</p>
+function providerMarkup(){const r=state.providerResult;return `<section class="coach-panel"><h3>🔬 ფონემური შეფასების სერვისი</h3><p>ეს ფუნქცია მხოლოდ სპეციალური სერვისის გააქტიურების შემდეგ მუშაობს. არჩევითი ხმის ჩანაწერი დაიგზავნება Azure Speech-ში LinguaOS-ის სერვერის გავლით.</p>
  <label>გერმანული საცდელი ფრაზა<input id="coach-phoneme-reference" maxlength="160" value="${h(state.providerReference||'Guten Morgen. Wie geht es Ihnen?')}" lang="de" /></label>
  <label><input type="checkbox" id="coach-phoneme-consent"> ვეთანხმები ამ ჩაწერის გარე Speech სერვისში გაგზავნას.</label>
  <div class="coach-actions"><button data-action="coach-provider-start" ${state.providerRecording?'disabled':''}>🔴 ჩაწერა</button><button data-action="coach-provider-stop" ${!state.providerRecording?'disabled':''}>⏹ შეფასება</button></div>
  ${r?`<p><strong>ფონემური სიზუსტე (პროვაიდერი): ${r.accuracy}%</strong></p><div class="coach-tags">${r.words.map(w=>`<span>${h(w.word)}: ${w.score}%</span>`).join('')}</div><p>${h(r.notice)}</p>`:''}
  <p class="coach-caution">ღირებულება და კონფიდენციალურობა დამოკიდებულია გარე პროვაიდერზე. შეფასება არ უდრის ოფიციალურ CEFR გამოცდას.</p></section>`;}
-function offlineMarkup(){return `<section class="coach-panel"><h3>📦 ოფლაინ მასალა</h3><p>სასწავლო მონაცემები მხოლოდ ამ მოწყობილობაზე შეინახება. SRS ცვლილებების გასაგზავნად გამოიყენება უკვე არსებული IndexedDB სინქრონიზაციის რიგი.</p>
+function offlineMarkup(){return `<section class="coach-panel"><h3>📦 ოფლაინ მასალა</h3><p>სასწავლო მონაცემები მხოლოდ ამ მოწყობილობაზე შეინახება. SRS ცვლილებების გასაგზავნად გამოიყენება უკვე არსებული სინქრონიზაციის რიგი.</p>
  <div class="coach-actions"><button data-action="coach-download-level">გადმოწერე ${h(state.level)} დონე</button><button data-action="coach-sync">გაგზავნე ცვლილებები</button><button data-action="coach-offline-status">მდგომარეობა</button></div>
  <p>${state.downloadTotal?`${state.downloads}/${state.downloadTotal} რესურსი ჩამოიტვირთა`:''}</p>
- ${state.offline?`<p>კავშირი: ${state.offline.online?'ონლაინ':'ოფლაინ'} · IndexedDB: ${state.offline.hasIndexedDB?'კი':'არა'} · გამოყენებულია: ${Math.round(state.offline.usage/1048576)} MB</p>`:''}</section>
- <section class="coach-panel"><h3>🔐 დაშიფრული სასწავლო Backup</h3><p>გეგმის, საკუთარი შეცდომების და ტესტის შედეგის ექსპორტი AES-GCM დაშიფვრით. არ შეიცავს Supabase პაროლს, ტოკენს ან მიკროფონის აუდიოს; სერვერის მთლიანი ბაზის Backup არ არის.</p>
+ ${state.offline?`<p>კავშირი: ${state.offline.online?'ონლაინ':'ოფლაინ'} · ოფლაინ საცავი: ${state.offline.hasIndexedDB?'კი':'არა'} · გამოყენებულია: ${Math.round(state.offline.usage/1048576)} MB</p>`:''}</section>
+ <section class="coach-panel"><h3>🔐 დაშიფრული სასწავლო Backup</h3><p>გეგმის, საკუთარი შეცდომების და ტესტის შედეგის ექსპორტი დაშიფრული სახით. არ შეიცავს ანგარიშის პაროლს, ტოკენს ან მიკროფონის აუდიოს; სერვერის მთლიანი ბაზის Backup არ არის.</p>
  <label>სარეზერვო პაროლი (12+ სიმბოლო)<input id="coach-backup-pass" type="password" autocomplete="new-password" minlength="12" placeholder="გამოიყენე უნიკალური პაროლი"/></label>
  <div class="coach-actions"><button data-action="coach-backup-export">🔒 შენახვა</button><label class="coach-upload">🔓 აღდგენა <input id="coach-backup-upload" type="file" accept="application/json,.json" aria-label="სასწავლო სარეზერვო ფაილის არჩევა"/></label></div><small>პაროლი არ შეინახება. გაუფრთხილდი ფაილს: მისი დაკარგვის ან პაროლის დავიწყებისას აღდგენა შეუძლებელია.</small></section>`;}
-function workspace(){resetContext();return `<div class="internal-page coach-root"><header class="coach-heading"><div><span>✨ LinguaOS V18.7</span><h1>პერსონალური სასწავლო ცენტრი</h1><p>ადაპტური სწავლება · თვითშეფასება · ოფლაინ</p></div><b>${h(state.level)}</b></header>
+function workspace(){resetContext();return `<div class="internal-page coach-root"><header class="coach-heading"><div><span>✨ LinguaOS</span><h1>პერსონალური სასწავლო ცენტრი</h1><p>ადაპტური სწავლება · თვითშეფასება · ოფლაინ</p></div><b>${h(state.level)}</b></header>
  <nav class="coach-tabs" aria-label="სასწავლო ცენტრის განყოფილებები">${tabs.map(([id,label])=>`<button data-action="coach-tab" data-tab="${id}" ${state.tab===id?'aria-current="page"':''}>${label}</button>`).join('')}</nav>
  ${state.busy?'<p class="coach-loading" role="status">სასწავლო მონაცემები მუშავდება…</p>':!state.ready?'<p class="coach-loading" role="status">სასწავლო გეგმა იტვირთება…</p>':state.tab==='daily'?dailyMarkup():state.tab==='practice'?quizMarkup():state.tab==='placement'?placementMarkup():state.tab==='speech'?speechMarkup():state.tab==='mock'?mockExamMarkup(currentUser()?.id,germanLevel()):offlineMarkup()}
  ${feedback()}</div>`}
@@ -100,7 +100,7 @@ export async function learningCoachUpload(file,root){const owner=currentUser()?.
  if(currentUser()?.id!==owner||result.owner!==owner||result.language!==language)throw Error('სარეზერვო ფაილი სხვა ანგარიშს ან ენას ეკუთვნის');
  if(result.plan){if(result.plan.level!==germanLevel())throw Error('Backup-ის დონე განსხვავდება არჩეული დონისგან');await saveLearning(owner,language,`plan-${result.plan.level}`,result.plan);}
  if(result.placement)await saveLearning(owner,language,'placement',result.placement);
- state.message='შენახული გეგმა აღდგენილია მხოლოდ ამ მოწყობილობაზე. Supabase და SRS მონაცემები არ შეცვლილა.';
+ state.message='შენახული გეგმა აღდგენილია მხოლოდ ამ მოწყობილობაზე. ანგარიშის მონაცემები არ შეცვლილა.';
  state.plan=result.plan||state.plan;state.cards=allCardsFrom(state.plan);state.ready=true;paint(root);
 }
 export async function learningCoachAction(action,d,root){const pane=root.querySelector('.coach-root');if(!pane||!action.startsWith('coach-'))return false;
@@ -152,7 +152,7 @@ export async function learningCoachAction(action,d,root){const pane=root.querySe
  }
  if(action==='coach-download-level'){
   state.message='ფაილები იტვირთება…';state.downloads=0;state.downloadTotal=4;paint(root);
-  try{await offlineLevel(level,(a,b)=>{state.downloads=a;state.downloadTotal=b;paint(root)});state.message='დონის ძირითადი JSON-ფაილები ოფლაინ შეინახა. ასახვისთვის პირველი ონლაინ შესვლა კვლავ საჭიროა.'}
+  try{await offlineLevel(level,(a,b)=>{state.downloads=a;state.downloadTotal=b;paint(root)});state.message='დონის ძირითადი მასალა ოფლაინ შეინახა. ასახვისთვის პირველი ონლაინ შესვლა კვლავ საჭიროა.'}
   catch(e){state.message='ოფლაინ ჩამოტვირთვა ვერ დასრულდა: '+e.message}paint(root);return true;
  }
  if(action==='coach-offline-status'){state.offline=await offlineReport();paint(root);return true}

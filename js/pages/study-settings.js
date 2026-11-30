@@ -7,21 +7,21 @@ const defaults={level:'A1',reminders:false,autoAudio:true,animations:true,sounds
 const get=()=>read('settings',{...defaults,level:remoteProfile()?.current_level||'A1'});
 const languages=[['de','გერმანული'],['en','ინგლისური'],['es','ესპანური'],['fr','ფრანგული'],['it','იტალიური']];
 function toggle(label,sub,name,checked){return `<button type="button" class="settings-row" role="switch" aria-checked="${checked}" data-action="study-settings-toggle" data-setting="${name}"><span><b>${h(label)}</b><small>${h(sub)}</small></span><span class="settings-switch ${checked?'on':''}" aria-hidden="true"><i></i></span></button>`}
-function workspace(){const s=get();return `${heading('პარამეტრები','მოირგე LinguaOS შენს სურვილზე','settings')}
+function workspace(){const s=get();return `
  ${card(`<h3>ენა და სწავლა</h3><label class="settings-select-row"><span>სასწავლო ენა</span><select id="study-settings-language" aria-label="სასწავლო ენა">${languages.map(([code,name])=>`<option value="${code}" ${studyLang()===code?'selected':''}>${name}</option>`).join('')}</select></label>
  <label class="settings-select-row"><span>დღიური მიზანი (მოქმედება)</span><select id="study-settings-daily-goal" aria-label="დღიური აქტივობის მიზანი">${[5,10,15,20,30].map(v=>`<option value="${v}" ${Number(remoteProfile()?.daily_goal||15)===v?'selected':''}>${v}</option>`).join('')}</select></label>
- <div class="settings-select-row"><span>ინტერფეისის ენა</span><span class="settings-static">ქართული <small>ამჟამად ხელმისაწვდომი</small></span></div>
  <label class="settings-select-row"><span>სასწავლო დონე</span><select id="study-settings-level" aria-label="სასწავლო დონე">${['A1','A2','B1','B2','C1','C2'].map(v=>`<option ${s.level===v?'selected':''}>${v}</option>`).join('')}</select></label>`,'settings-section')}
- ${card(`<h3>შეტყობინებები და ხმა</h3>${toggle('ყოველდღიური შეხსენება','დემო პარამეტრი · არა push შეტყობინება','reminders',s.reminders)}${toggle('ავტომატური აუდიო','შემდეგ ფრაზაზე გადასვლისას','autoAudio',s.autoAudio)}${toggle('ანიმაციები','მოძრაობები სასწავლო გვერდებზე','animations',s.animations)}${toggle('ხმოვანი ეფექტები','დემო პარამეტრი','sounds',s.sounds)}<p class="study-note">შეხსენებები და ეფექტები ამ დემოში მხოლოდ პარამეტრებად ინახება; სისტემური push შეტყობინებები და ხმოვანი ეფექტების ბიბლიოთეკა ჯერ არ არის დაკავშირებული.</p>`,'settings-section')}
- ${card(`<h3>გარეგნობა და ანგარიში</h3><div class="settings-row"><span><b>თემა</b><small>ამ გვერდის ფონური ფერი</small></span><button type="button" class="settings-pill" data-action="study-settings-theme">${s.theme==='warm'?'ღია · ყვითელი':'თეთრი'} ›</button></div><div class="settings-row"><span><b>პირადი მონაცემები</b><small>ანგარიშის სესია და სასწავლო დემო</small></span><button type="button" class="settings-pill" data-action="study-settings-details">ნახვა ›</button></div><div class="settings-row"><span><b>სწავლის დემო-მონაცემების გასუფთავება</b><small>შლის ამ ენის საცდელ სტატუსებს</small></span><button type="button" class="settings-pill danger" data-action="study-settings-reset">${s.confirm?'დაადასტურე':'გასუფთავება'}</button></div><div class="settings-info" role="status">${s.confirm?'გასუფთავებისთვის კიდევ ერთხელ დააჭირე. მხოლოდ ახალი სასწავლო გვერდების სესიის მონაცემები წაიშლება.':''}</div><button type="button" class="settings-logout" data-action="logout">ანგარიშიდან გასვლა</button>`,'settings-section')}
+ ${card(`<h3>ხმა და მოძრაობა</h3>${toggle('ავტომატური აუდიო','შემდეგ ფრაზაზე გადასვლისას','autoAudio',s.autoAudio)}${toggle('ანიმაციები','მოძრაობები სასწავლო გვერდებზე','animations',s.animations)}`,'settings-section')}
+ ${card(`<h3>გარეგნობა და ანგარიში</h3><div class="settings-row"><span><b>თემა</b><small>ამ გვერდის ფონური ფერი</small></span><button type="button" class="settings-pill" data-action="study-settings-theme">${s.theme==='warm'?'ღია · ყვითელი':'თეთრი'} ›</button></div><div class="settings-row"><span><b>პირადი მონაცემები</b><small>ანგარიშის სესია და სასწავლო მონაცემები</small></span><button type="button" class="settings-pill" data-action="study-settings-details">ნახვა ›</button></div><div class="settings-row"><span><b>სასწავლო სტატუსების გასუფთავება</b><small>შლის ამ ენის საცდელ სტატუსებს</small></span><button type="button" class="settings-pill danger" data-action="study-settings-reset">${s.confirm?'დაადასტურე':'გასუფთავება'}</button></div><div class="settings-info" role="status">${s.confirm?'გასუფთავებისთვის კიდევ ერთხელ დააჭირე. მხოლოდ ახალი სასწავლო გვერდების სესიის მონაცემები წაიშლება.':''}</div><button type="button" class="settings-logout" data-action="logout">ანგარიშიდან გასვლა</button>`,'settings-section')}
+ <details class="settings-advanced"><summary>სინქრონიზაცია და დიაგნოსტიკა</summary>
  ${card(`<h3>📱 მოწყობილობისა და სინქრონიზაციის დიაგნოსტიკა</h3>
- <p class="lm-diag-help">რეალურად ამოწმებს Supabase-ს, ავტორიზებულ სატესტო ჩაწერა/წაკითხვა/წაშლას, ადგილობრივ მონაცემებს, ოფლაინ ფაილებსა და გასაგზავნ რიგს. ანგარიშის პაროლი ან ტოკენები ანგარიშში არ შედის.</p>
+ <p class="lm-diag-help">რეალურად ამოწმებს სერვერთან კავშირს, ავტორიზებულ სატესტო ჩაწერა/წაკითხვა/წაშლას, ადგილობრივ მონაცემებს, ოფლაინ ფაილებსა და გასაგზავნ რიგს. ანგარიშის პაროლი ან ტოკენები ანგარიშში არ შედის.</p>
  <div class="lm-diag-actions"><button type="button" class="settings-pill lm-diag-start" data-action="study-settings-diagnostics">შემოწმების დაწყება</button>
  <button type="button" class="settings-pill" data-action="study-settings-sync-now">სინქრონიზაცია ახლავე</button>
  <button type="button" class="settings-pill" data-action="study-settings-diagnostics-copy">ანგარიშის კოპირება</button></div>
  <p class="lm-diag-status" role="status" aria-live="polite">ტესტი ჯერ არ ჩატარებულა.</p><div class="lm-diag-results"></div>
  <textarea class="lm-diag-report" readonly hidden aria-label="დიაგნოსტიკის ანგარიში"></textarea>
- <p class="study-note">მეორე მოწყობილობაზე იმავე ანგარიშით შედი. პირველ მოწყობილობაზე მონიშნე სიტყვა, გაუშვი „სინქრონიზაცია ახლავე“ და მეორეზე გახსენი ლექსიკა თავიდან. Android-ის მიკროფონის ნებართვასა და ორი ფიზიკური მოწყობილობის სრულ სცენარს ეს დიაგნოსტიკა ავტომატურად ვერ ადასტურებს.</p>`,'settings-section')}
+`,'settings-section')}
  ${card(`<h3>🔄 რჩეულების სინქრონიზაციის კონფლიქტები</h3>
  <p class="study-note">თუ მეორე მოწყობილობამ იგივე სიტყვა შეცვალა, ოფლაინ ცვლილება ჩუმად აღარ გადაფარავს მას. თვითონ აირჩიე, რომელი ვერსია შენარჩუნდეს.</p>
  <button type="button" class="settings-pill" data-action="study-settings-conflicts-refresh">კონფლიქტების შემოწმება</button>
@@ -31,7 +31,7 @@ function workspace(){const s=get();return `${heading('პარამეტრ�
  <p class="study-note">თუ სერვერმა ცვლილება ვერ მიიღო (მაგ. ტელეფონის არასწორი საათის ან ბაზის ცვლილების გამო), ის აქ გადადის და დანარჩენი ცვლილებები ჩვეულებრივ იგზავნება. შეგიძლია ხელახლა სცადო ან წაშალო.</p>
  <button type="button" class="settings-pill" data-action="study-settings-failed-refresh">უარყოფილი ჩანაწერების შემოწმება</button>
  <p class="lm-failed-status" role="status">ჯერ არ შემოწმებულა.</p>
- <div class="lm-failed-list"></div>`,'settings-section')}`;
+ <div class="lm-failed-list"></div>`,'settings-section')}</details>`;
 }
 function describeOperation(row){
  const b=row.body||{};

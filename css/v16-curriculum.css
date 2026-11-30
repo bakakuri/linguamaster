@@ -7,7 +7,7 @@
 .lm-v16-module-heading{padding:12px 14px;border-radius:14px;background:#fff6cd;border:1px solid #f1dfa5;margin:14px 2px 8px;display:flex;flex-direction:column;gap:4px;color:#40361f}
 .lm-v16-module-heading strong{font-size:.93rem}.lm-v16-module-heading small{font-size:.8rem;color:#665c49}
 .lm-v16-syllabus-module{font-weight:800;color:#514018;background:#fff3c6;border-radius:10px;padding:10px;margin-top:14px}
-.lm-v16-lesson-goal{display:block;margin-top:5px;font-size:.78rem;line-height:1.45;color:#6b5b36;overflow-wrap:anywhere}
+.lm-v16-lesson-goal{display:block;margin-top:5px;font-size:max(12px,.78em);line-height:1.45;color:#6b5b36;overflow-wrap:anywhere}
 .lm-v16-objectives{background:linear-gradient(145deg,#fffcee,#fff);border:1px solid #efdea4;border-radius:18px}
 .lm-v16-objectives p{line-height:1.6}.lm-v16-practice{margin-top:10px}.lm-v16-objectives small{display:block;color:#5e5a4e;line-height:1.5}
 @media(max-width:440px){.lm-v16-course-overview{padding:15px 13px}.lm-v16-module-heading{padding:10px 11px}.lm-v16-course-heading span{font-size:1rem}}

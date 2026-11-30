@@ -3,8 +3,8 @@
 .v162-word-provenance,.v162-sound-hints {display:block; line-height:1.5; margin-top:.3rem; padding:.45rem .65rem; border-radius:.65rem; background:rgba(255,204,39,.11); color:#4c390c}
 .v162-sound-hints {background:rgba(255,242,185,.55)}
 @media (max-width:420px) {
-  .v162-ka-reading {font-size:.75em}
-  .v162-word-provenance,.v162-sound-hints {font-size:.78rem; line-height:1.42}
+  .v162-ka-reading {font-size:max(12px,.75em)}
+  .v162-word-provenance,.v162-sound-hints {font-size:max(12px,.78em); line-height:1.42}
 }
 @media (prefers-reduced-motion: reduce) {
  .v162-word-provenance,.v162-sound-hints {transition:none;animation:none}

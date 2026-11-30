@@ -23,14 +23,14 @@
 }
 .vocab-page .vocab-card-face .vocab-word-title.is-long{font-size:clamp(19px,3.9vw,29px)!important;}
 .vocab-page .vocab-card-face .vocab-word-title.is-very-long{font-size:clamp(17px,3.2vw,24px)!important;}
-.vocab-page .vocab-card-face .vocab-pronunciation{font-size:clamp(11px,1.8vw,15px)!important;line-height:1.32!important;overflow-wrap:anywhere;max-width:100%;}
+.vocab-page .vocab-card-face .vocab-pronunciation{font-size:clamp(12px,1.8vw,15px)!important;line-height:1.32!important;overflow-wrap:anywhere;max-width:100%;}
 .vocab-page .vocab-card-face .vocab-foreign-example,
 .vocab-page .vocab-card-face .vocab-ka-example{font-size:clamp(12px,2.1vw,17px)!important;line-height:1.35!important;max-width:100%;}
-.vocab-page .vocab-card-face .vocab-foreign-example.is-long{font-size:clamp(11px,1.8vw,15px)!important;}
-.vocab-page .vocab-card-face .vocab-example-phonetic{font-size:clamp(10px,1.55vw,13px)!important;line-height:1.3!important;max-width:100%;}
-.vocab-page .vocab-card-face .vocab-example-phonetic.is-long{font-size:clamp(9px,1.4vw,12px)!important;}
-.vocab-page .vocab-card-face .v167-pronunciation-status{font-size:clamp(9px,1.5vw,11px)!important;line-height:1.35!important;max-width:100%;padding:4px 6px;}
-.vocab-page .vocab-card-face .vocab-card-meta{font-size:clamp(10px,1.4vw,13px)!important;min-width:0;}
+.vocab-page .vocab-card-face .vocab-foreign-example.is-long{font-size:clamp(12px,1.8vw,15px)!important;}
+.vocab-page .vocab-card-face .vocab-example-phonetic{font-size:clamp(12px,1.55vw,13px)!important;line-height:1.3!important;max-width:100%;}
+.vocab-page .vocab-card-face .vocab-example-phonetic.is-long{font-size:clamp(12px,1.4vw,12px)!important;}
+.vocab-page .vocab-card-face .v167-pronunciation-status{font-size:clamp(12px,1.5vw,11px)!important;line-height:1.35!important;max-width:100%;padding:4px 6px;}
+.vocab-page .vocab-card-face .vocab-card-meta{font-size:clamp(12px,1.4vw,13px)!important;min-width:0;}
 .v173-load-notice{background:#fff7d8;color:#49320d;border:1px solid #e7c564;border-radius:14px;padding:12px 14px;line-height:1.5;font-weight:700;}
 .v173-load-notice button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;margin:4px 0 0;background:#ffe27f;color:#382500;border-radius:11px;border:1px solid #bb8f00;}
 @media(max-width:760px){
@@ -43,13 +43,13 @@
  .vocab-page .vocab-card-face .vocab-word-title{font-size:clamp(21px,5.5vw,27px)!important;line-height:1.14!important;}
  .vocab-page .vocab-card-face .vocab-word-title.is-long{font-size:clamp(18px,4.9vw,23px)!important;}
  .vocab-page .vocab-card-face .vocab-word-title.is-very-long{font-size:clamp(16px,4.2vw,20px)!important;}
- .vocab-page .vocab-card-face .vocab-pronunciation{font-size:11px!important;line-height:1.3!important;}
+ .vocab-page .vocab-card-face .vocab-pronunciation{font-size:12px!important;line-height:1.3!important;}
  .vocab-page .vocab-card-face .vocab-foreign-example,
  .vocab-page .vocab-card-face .vocab-ka-example{font-size:12px!important;line-height:1.34!important;}
- .vocab-page .vocab-card-face .vocab-foreign-example.is-long{font-size:11px!important;}
- .vocab-page .vocab-card-face .vocab-example-phonetic{font-size:10px!important;}
- .vocab-page .vocab-card-face .vocab-example-phonetic.is-long{font-size:9.5px!important;}
- .vocab-page .vocab-card-face .v167-pronunciation-status{font-size:9.5px!important;}
+ .vocab-page .vocab-card-face .vocab-foreign-example.is-long{font-size:12px!important;}
+ .vocab-page .vocab-card-face .vocab-example-phonetic{font-size:12px!important;}
+ .vocab-page .vocab-card-face .vocab-example-phonetic.is-long{font-size:12px!important;}
+ .vocab-page .vocab-card-face .v167-pronunciation-status{font-size:12px!important;}
  .vocab-page .vocab-card-face .vocab-card-foot{min-height:33px;height:auto;}
 }
 @media(prefers-reduced-motion:reduce){.vocab-page .vocab-study .vocab-flashcard{transition:none;}}

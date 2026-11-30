@@ -42,5 +42,5 @@
  .dash-head-tools{gap:2px}
  .dash-grid{grid-template-columns:52px minmax(0,1fr);gap:5px}
  .sidebar{padding:4px 1px 6px}
- .sidebar .nav-item span{font-size:7.4px}
+ .sidebar .nav-item span{font-size:12px}
 }

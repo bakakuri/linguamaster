@@ -13,4 +13,4 @@
 .study-settings .lm-diag-report[hidden]{display:none!important}
 @media(max-width:360px){.study-settings .lm-diag-actions{gap:6px}.study-settings .lm-diag-actions button{font-size:12px;padding:7px 10px}}
 
-.lm-lesson-page .lm-source-note{display:block;padding:5px 8px;border-left:3px solid #dbb959;border-radius:5px;background:#fff6d9;color:#6d542b;font-size:11px;line-height:1.5;margin-top:6px}
+.lm-lesson-page .lm-source-note{display:block;padding:5px 8px;border-left:3px solid #dbb959;border-radius:5px;background:#fff6d9;color:#6d542b;font-size:12px;line-height:1.5;margin-top:6px}

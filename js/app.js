@@ -85,8 +85,29 @@ function toast(message){
 function actualSection(section){
  return (features.some(f=>f.id===section)&&isFeatureEnabled(section))||section==='home'||section==='lesson-detail'||section==='studio-course'||section==='support'||(section==='admin'&&isAdmin())?section:'home';
 }
+const compactNavQuery=matchMedia('(max-width:760px)');
+function isCompactNav(){return compactNavQuery.matches;}
+// On phones the sidebar is a drawer opened from the header or the bottom bar's "more" button.
+function setDrawer(open){
+ const grid=app.querySelector('.dash-grid');
+ if(!grid)return;
+ grid.classList.toggle('drawer-open',open);
+ document.documentElement.classList.toggle('drawer-lock',open);
+ for(const b of app.querySelectorAll('[data-action="menu"]'))b.setAttribute('aria-expanded',String(open));
+ if(open)app.querySelector('.sidebar .nav-item.active, .sidebar .nav-item')?.focus({preventScroll:true});
+}
+compactNavQuery.addEventListener?.('change',()=>setDrawer(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&app.querySelector('.dash-grid.drawer-open'))setDrawer(false);});
 function highlightNavigation(section){
  const selected=['lesson-detail','studio-course'].includes(section)?'lessons':section;
+ setDrawer(false);
+ let inBar=false;
+ for(const button of app.querySelectorAll('.bottom-nav .bnav-item[data-section]')){
+  const active=button.dataset.section===selected;inBar||=active;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-current',active?'page':'false');
+ }
+ app.querySelector('.bottom-nav .bnav-more')?.classList.toggle('active',!inBar);
  for(const button of app.querySelectorAll('.sidebar .nav-item')){
   const active=button.dataset.section===selected;
   const newlySelected=active&&!button.classList.contains('active');
@@ -398,11 +419,15 @@ app.addEventListener('click',async event=>{
    break;
   }
   case 'menu':{
+   const grid=app.querySelector('.dash-grid');
+   if(isCompactNav()){setDrawer(!grid?.classList.contains('drawer-open'));break;}
    sidebarHidden=!sidebarHidden;
-   app.querySelector('.dash-grid')?.classList.toggle('nav-hidden',sidebarHidden);
+   grid?.classList.toggle('nav-hidden',sidebarHidden);
    button.setAttribute('aria-expanded',String(!sidebarHidden));
    break;
   }
+  case 'menu-close':setDrawer(false);break;
+  case 'lessons-show-all':app.querySelector('.lesson-list')?.classList.add('show-all');button.remove();break;
   case 'notifications':toast('ახალი შეტყობინებები ჯერ არ არის');break;
   case 'syllabus':{
    const modal=app.querySelector('#lessons-syllabus');

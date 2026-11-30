@@ -23,7 +23,7 @@ function workspace(){
  ${card(`<div class="study-card-title"><h3>ტექსტური თანხვედრა</h3><span class="study-score">${s.attempts?s.best+'%':'ჯერ არა'}</span></div><p class="study-speech-result">${h(s.last||'მეტყველების ამოცნობის შემდეგ აქ გამოჩნდება შედარება.')}</p><div class="study-meter green"><i style="width:${s.best||0}%"></i></div><small>ეს არის მხოლოდ სიტყვების ტექსტური თანხვედრა; არ ზომავს აქცენტს, ფონემებს, ტემბრს ან გამოთქმის ხარისხს.</small>`,'speak-result')}
  <div class="lm-v153-speech-panel"><label for="lm-v153-speech-text">✍️ ალტერნატივა: ჩაწერე შენ მიერ წარმოთქმული ან ამოცნობილი ტექსტი</label><textarea id="lm-v153-speech-text" lang="${studyLang()}" rows="2" maxlength="1200" placeholder="${h(term)}"></textarea>
  <button type="button" data-action="study-speak-compare-text">შეადარე ტექსტს</button><div class="lm-v153-speech-diff" role="status" aria-live="polite"></div></div>
- <p class="study-note">მიკროფონი მხოლოდ ღილაკით ირთვება. ბრაუზერმა შესაძლოა აუდიო თავის ამოცნობის სერვისს გაუგზავნოს; LinguaOS აუდიოს არ ინახავს და საკუთარ Supabase-ში არ გზავნის. შედეგი არ არის პროფესიული გამოთქმის შეფასება.</p>`;
+ <p class="study-note">მიკროფონი მხოლოდ ღილაკით ირთვება. ბრაუზერმა შესაძლოა აუდიო თავის ამოცნობის სერვისს გაუგზავნოს; LinguaOS აუდიოს არ ინახავს და საკუთარ სერვერზე არ გზავნის. შედეგი არ არის პროფესიული გამოთქმის შეფასება.</p>`;
 }
 export function renderSpeaking(){return `<div class="study-pane study-speaking ${motionClass()}">${workspace()}</div>`}
 function displayReport(pane,report,spoken,record=true){

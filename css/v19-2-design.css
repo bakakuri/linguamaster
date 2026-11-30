@@ -1,0 +1,118 @@
+/* V19.2 design pass — loaded last.
+   1) one type floor (12px) and 44px tap targets
+   2) words wrap between words, never mid-word
+   3) phones: bottom bar + slide-in drawer instead of the 58px sidebar
+   4) horizontal rows show that they scroll */
+
+:root{
+ --t-xs:12px;--t-sm:14px;--t-md:16px;--t-lg:20px;--t-xl:24px;--t-2xl:32px;
+ --tap:44px;
+ --r-sm:12px;--r-md:18px;--r-lg:26px;
+ --bottom-nav-h:64px;
+}
+
+/* ---------- 2. word wrapping: no "გაკვეთილე/ბი" ---------- */
+#app :is(h1,h2,h3,h4,p,span,b,strong,small,button,a,label,li,td,th){
+ overflow-wrap:break-word!important;word-break:normal!important;hyphens:manual!important;
+}
+
+/* ---------- 1. type floor ---------- */
+.feature-card,.feature-card span{font-size:var(--t-xs)!important;line-height:1.25}
+.nav-item,.nav-item span{font-size:var(--t-xs)!important}
+.section-heading small,.section-heading button{font-size:var(--t-xs)!important}
+.small-note,.study-note,.pg-mini-note,.lm-diag-help{font-size:var(--t-xs)!important;line-height:1.5}
+.daily-copy p,.hero-copy p{font-size:var(--t-xs)!important}
+#app small{font-size:max(12px,.8em)}
+.language-caret{font-size:var(--t-xs)!important}
+.auth-demo-note{font-size:var(--t-xs)!important}
+
+/* ---------- 1. tap targets ---------- */
+.icon-round,.dash-head-tools .icon-round,.avatar{width:var(--tap)!important;height:var(--tap)!important;min-width:var(--tap)}
+.carousel-arrow{width:var(--tap)!important;height:var(--tap)!important}
+.vocab-speaker,.vocab-favorite,.vocab-side-arrow{min-width:var(--tap)!important;min-height:var(--tap)!important}
+.vocab-all-themes,.awards-show-all{min-height:var(--tap)!important}
+.course-dots{gap:0}
+.course-dots .dot{width:24px!important;height:24px!important;min-width:24px;background:transparent!important;position:relative}
+.course-dots .dot:after{content:"";position:absolute;inset:8px;border-radius:50%;background:#c9c3d4}
+.course-dots .dot.active:after{background:#ffc600;inset:7px}
+#app input:not([type=checkbox]):not([type=radio]):not([type=range]),#app select{min-height:var(--tap)}
+
+/* ---------- settings: technical blocks folded away ---------- */
+.settings-advanced{margin-top:14px}
+.settings-advanced>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:var(--tap);padding:10px 16px;border-radius:var(--r-md);background:#fffaf0;border:1px solid #f1e2bf;font-weight:850;font-size:var(--t-sm);color:#5c4632}
+.settings-advanced>summary::-webkit-details-marker{display:none}
+.settings-advanced>summary:after{content:"›";font-size:20px;transition:transform .2s}
+.settings-advanced[open]>summary:after{transform:rotate(90deg)}
+.settings-advanced[open]>summary{margin-bottom:10px}
+
+/* ---------- 4. horizontal rows hint that they scroll ---------- */
+.vocab-page .vocab-topics-grid,.coach-tabs,.v188-tabs,.v175-admin-tabs{
+ scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);padding-right:24px
+}
+.vocab-topic{scroll-snap-align:start}
+
+/* ---------- bottom bar: hidden on wide screens ---------- */
+.bottom-nav,.nav-backdrop,.lesson-show-all{display:none}
+
+/* wide screens: the sidebar column fits a 12px label like "ადმინისტრაცია" */
+@media(min-width:761px){
+ .dash-grid:not(.nav-hidden){grid-template-columns:116px minmax(0,1fr)!important}
+ .sidebar .nav-item span{white-space:nowrap}
+}
+
+/* ---------- 3. phones ---------- */
+@media(max-width:760px){
+ .dashboard-screen{padding-bottom:calc(var(--bottom-nav-h) + 24px + env(safe-area-inset-bottom))!important}
+ .dash-grid,.dash-grid.nav-hidden{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+
+ /* sidebar becomes a drawer */
+ .dash-grid .sidebar,.dash-grid.nav-hidden .sidebar{
+  display:flex!important;position:fixed!important;z-index:300!important;top:0!important;left:0!important;bottom:0!important;height:100dvh!important;max-height:none!important;margin:0!important;
+  width:min(290px,84vw);border-radius:0 var(--r-lg) var(--r-lg) 0!important;padding:calc(14px + env(safe-area-inset-top)) 10px 18px!important;
+  overflow-y:auto;gap:4px!important;transform:translateX(-105%);transition:transform .25s ease;visibility:hidden
+ }
+ .dash-grid.drawer-open .sidebar{transform:none;visibility:visible}
+ .sidebar .nav-item{flex-direction:row!important;justify-content:flex-start!important;gap:12px!important;min-height:48px!important;height:auto!important;padding:6px 12px!important;border-radius:var(--r-md)!important;text-align:left}
+ .sidebar .nav-item img{width:30px!important;height:30px!important;max-width:30px!important;flex:none}
+ .sidebar .nav-item span,.sidebar .nav-item{font-size:var(--t-md)!important;line-height:1.2}
+ .sidebar .nav-item:not(.active):hover{transform:none}
+ .dash-grid.drawer-open .nav-backdrop{display:block;position:fixed;inset:0;z-index:299;background:#2a170b55;border:0;padding:0}
+ html.drawer-lock,html.drawer-lock body{overflow:hidden}
+
+ .bottom-nav{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:70;left:0;right:0;bottom:0;
+  height:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom));padding:6px 4px env(safe-area-inset-bottom);
+  background:#fffdf6f2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #f0e2c2;box-shadow:0 -4px 16px #7a5a2a1a
+ }
+ .bnav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:var(--tap);border-radius:var(--r-sm);font-size:var(--t-xs);font-weight:800;color:#6b5a4c;line-height:1.1}
+ .bnav-item img{width:26px;height:26px;object-fit:contain;filter:saturate(.55);opacity:.85}
+ .bnav-item span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;font-size:var(--t-xs)}
+ .bnav-item.active{color:#3a1b0d;background:#ffe88a}
+ .bnav-item.active img{filter:none;opacity:1}
+ .bnav-dots{display:flex;gap:3px;height:26px;align-items:center}
+ .bnav-dots i{width:5px;height:5px;border-radius:50%;background:currentColor}
+
+ /* home: shortcut cards duplicate the bottom bar — keep them, but readable */
+ .feature-grid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))!important;gap:8px!important}
+ .feature-card{min-height:88px!important;padding:10px 4px!important}
+ .feature-card img{height:40px!important}
+ /* level tabs: six across only fit the level code */
+ .cefr-level:not(.is-current) small{display:none}
+ .cefr-level small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+ /* lessons: one page scroll, not a 2.5-row box inside the page */
+ .lessons-page .lesson-list{height:auto!important;max-height:none!important;overflow:visible!important}
+ .lessons-page .lesson-timeline-item{flex:none!important;height:auto!important}
+ .lessons-page .lesson-row{height:auto!important;max-height:none!important;overflow:visible!important;padding:10px 8px!important}
+ .lessons-page .lesson-row-copy>strong{font-size:var(--t-sm)!important;-webkit-line-clamp:3!important}
+ .lessons-page .lesson-meta{flex-wrap:wrap!important;row-gap:2px}
+ .lessons-page .lesson-list:not(.show-all) .more-later{display:none!important}
+ .lesson-show-all{display:flex;align-items:center;justify-content:center;width:100%;min-height:var(--tap);margin:6px 0 10px;border-radius:var(--r-md);border:1px dashed #e7c25a;background:#fffaf0;font-weight:850;font-size:var(--t-sm);color:#5c4632}
+ /* exercises: icons were half the screen */
+ .exercise-category{min-height:0!important;aspect-ratio:auto!important;padding:12px 6px!important;justify-content:flex-start!important}
+ .exercise-category-art{height:76px!important;min-height:0!important;flex:none!important}
+ #toast{bottom:calc(var(--bottom-nav-h) + 16px + env(safe-area-inset-bottom))!important}
+}
+@media(max-width:350px){
+ .bnav-item span{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.dash-grid .sidebar{transition:none}}

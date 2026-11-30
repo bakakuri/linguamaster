@@ -6,13 +6,21 @@ import {gameSnapshot} from '../core/gamification-v171.js';
 import {isAdmin} from '../core/admin-api-v171.js';
 import {isFeatureEnabled} from '../core/site-control-v175.js';
 const item=(f,current,index)=>`<button style="--stagger:${index}" class="nav-item ${f.id===current?'active':''}" aria-current="${f.id===current?'page':'false'}" data-section="${f.id}" title="${f.label}">${img((f.icon||f.id)+'.png','')}<span>${f.label}</span></button>`;
+const BOTTOM=['home','lessons','words','games'];
+function bottomNav(section,menu){
+ const current=['lesson-detail','studio-course'].includes(section)?'lessons':section;
+ const items=BOTTOM.map(id=>menu.find(x=>x.id===id)).filter(Boolean);
+ const inMore=!items.some(x=>x.id===current);
+ return `<nav class="bottom-nav" aria-label="სწრაფი მენიუ">${items.map(f=>`<button type="button" class="bnav-item ${f.id===current?'active':''}" data-section="${f.id}" aria-current="${f.id===current?'page':'false'}">${img((f.icon||f.id)+'.png','')}<span>${f.id==='lessons'?'კურსი':f.label}</span></button>`).join('')}<button type="button" class="bnav-item bnav-more ${inMore?'active':''}" data-action="menu" aria-label="ყველა განყოფილება" aria-expanded="false"><span class="bnav-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>მეტი</span></button></nav>`;
+}
 export function dashboardShell(section='home',hidden=false){
  const menu=[{id:'home',label:'მთავარი',icon:'home'},...(isFeatureEnabled('lessons')?[{id:'lessons',label:'გაკვეთილები',icon:'graduation-tight'}]:[]),...features.filter(x=>!['lessons','goal'].includes(x.id)&&isFeatureEnabled(x.id)),...(isAdmin()?[{id:'admin',label:'ადმინისტრაცია',icon:'settings'}]:[])];
  return `<main class="screen dashboard-screen"><div class="dashboard-frame"><header class="dash-header">
  <button class="icon-round" data-action="menu" aria-label="მენიუს ჩვენება ან დამალვა" aria-expanded="${!hidden}"><span class="hamburger"><i></i><i></i><i></i></span></button>
  ${logo()}<div class="dash-head-tools"><div class="language-switcher"><button class="language-trigger" type="button" data-action="language-menu" aria-label="სასწავლო ენის არჩევა — ${(languages.find(x=>x.code===selectedLanguage())||languages[0]).label}" aria-expanded="false" aria-haspopup="true">${img(selectedLanguage()+'.png','არჩეული ენის დროშა')}<span class="language-caret" aria-hidden="true">⌄</span></button><div class="language-popover" id="language-popover" role="menu" aria-label="აირჩიე სასწავლო ენა" hidden><span class="language-popover-label">სასწავლო ენა</span>${languages.map(x=>`<button class="language-choice ${x.code===selectedLanguage()?'is-selected':''}" type="button" role="menuitemradio" aria-checked="${x.code===selectedLanguage()}" data-lang="${x.code}">${img(x.code+'.png','')}<span>${x.label}</span><span class="choice-check" aria-hidden="true">${x.code===selectedLanguage()?'✓':''}</span></button>`).join('')}</div></div><button class="icon-round" data-action="notifications" aria-label="შეტყობინებები"><span class="bell-symbol">${img('bell.png','')}<i class="bell-dot"></i></span></button><button class="avatar" data-section="settings" aria-label="პროფილი და პარამეტრები"></button></div>
  </header><div class="dash-grid ${hidden?'nav-hidden':''}"><nav class="sidebar" aria-label="ძირითადი მენიუ">${menu.map((f,i)=>item(f,section,i)).join('')}</nav>
- <div class="dashboard-content" id="dashboard-content">${section==='home'?homeDashboard():''}</div></div></div></main>`;
+ <div class="dashboard-content" id="dashboard-content">${section==='home'?homeDashboard():''}</div><button class="nav-backdrop" type="button" data-action="menu-close" aria-label="მენიუს დახურვა" tabindex="-1"></button></div>
+ ${bottomNav(section,menu)}</div></main>`;
 }
 export function homeDashboard(){const g=gameSnapshot(remoteUser()?.id,selectedLanguage());const lang=languages.find(x=>x.code===selectedLanguage())||languages[0],day=localDay(),today=progressSnapshot().days.find(x=>x.date===day)?.count||0,goal=remoteProfile()?.daily_goal||15,p=Math.min(100,Math.round(today/goal*100));return `
  <section class="dash-hero" data-hero-lang="${lang.code}">${img(`hero-city-${lang.code}.jpg`,`${lang.label} — ქალაქის ფონი`,'hero-city-photo')}${img('girl.png','LinguaOS პერსონაჟი ყვითელი ყურსასმენებით','girl-art')}

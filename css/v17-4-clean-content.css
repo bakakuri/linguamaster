@@ -23,8 +23,8 @@
   padding:9px 5px!important;border-radius:17px;
 }
 .vocab-page .vocab-topics-grid .vocab-topic img{width:48px;height:46px;object-fit:contain;}
-.vocab-page .vocab-topics-grid .vocab-topic strong{font-size:clamp(11px,2vw,14px);line-height:1.2;overflow-wrap:anywhere;}
-.vocab-page .vocab-topics-grid .vocab-topic small{font-size:11px;}
+.vocab-page .vocab-topics-grid .vocab-topic strong{font-size:clamp(12px,2vw,14px);line-height:1.2;overflow-wrap:anywhere;}
+.vocab-page .vocab-topics-grid .vocab-topic small{font-size:12px;}
 .v174-topics-hint{margin:0 4px;color:#705b3a;font-size:12px;font-weight:650;}
 @media(max-width:460px){
  .vocab-page .vocab-topics-grid{grid-auto-columns:clamp(128px,43vw,158px)!important;grid-template-rows:repeat(2,minmax(109px,auto))!important;}

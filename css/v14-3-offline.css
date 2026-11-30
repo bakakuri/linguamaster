@@ -2,7 +2,7 @@
 .vocab-page .lm-sync-state{
  display:block; width:max-content;max-width:100%;margin:8px 0 8px;padding:6px 11px;
  color:#295c32;border:1px solid #c5eac5;background:#f3fff0;border-radius:100px;
- font-weight:750;font-size:clamp(10px,1.75vw,12px);line-height:1.45;
+ font-weight:750;font-size:clamp(12px,1.75vw,12px);line-height:1.45;
  box-shadow:0 2px 6px #7b6b5c0d;
 }
 .vocab-page .lm-sync-state.has-pending{

@@ -113,6 +113,7 @@ const escape=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').rep
  const demo=[{id:'w1',term:'Hallo',translation:'გამარჯობა',phonetic:'/ha-lo/'},{id:'w2',term:'Tschüss',translation:'ნახვამდის',phonetic:'/tʃʏs/'},{id:'w3',term:'Danke',translation:'მადლობა',phonetic:'/daŋkə/'},{id:'w4',term:'Bitte',translation:'გთხოვთ',phonetic:'/bɪtə/'}];
  const workspace={innerHTML:''};const root={querySelector:s=>s==='.exercise-panel'?{}:s==='.exercise-workspace'?workspace:null};
  const {api}=await loadModule('../js/pages/exercises.js',{
+  '../core/progress-sync.js':{progressSnapshot:()=>({modes:{},modesRight:{},exercisesRight:0,exercisesWrong:0}),invalidateProgress:()=>{}},
   '../core/supabase.js':{logStudyEvent:async()=>{}},
   '../core/data.js':{escapeHTML:escape,languages:[{code:'de',label:'გერმანული'},{code:'en',label:'ინგლისური'}]},
   '../core/store.js':{selectedLanguage:()=>lang,currentUser:()=>({email:'test@example.invalid'})},
@@ -126,10 +127,10 @@ const escape=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').rep
  api.exerciseAction('exercise-record',{},root);
  api.exerciseAction('exercise-next',{},root);
  recognition.onresult({results:[[{transcript:'Hallo'}]]});
- assert.match(api.renderExercises(),/ქულა: <strong>0<\/strong>/);
+ assert.match(api.renderExercises(),/class="ex-counts"><b class="ok">✓ 0<\/b>/);
  lang='en';
  const afterChange=api.renderExercises();
- assert.match(afterChange,/exercise-grid/);assert.doesNotMatch(afterChange,/ქულა: <strong>0<\/strong>/);
+ assert.match(afterChange,/exercise-grid/);assert.doesNotMatch(afterChange,/class="ex-counts"/);
  console.log('PASS speech callback: stale recognition cannot score a later question');
  console.log('PASS exercise language switch: mode and scores reset for the new language');
 }

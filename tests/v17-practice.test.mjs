@@ -110,6 +110,7 @@ console.log('PASS 12-word daily SRS queue advances and preserves stable word ide
 const work={innerHTML:''};let userInput='';
 const exRoot={querySelector:s=>s==='.exercise-panel'?{}:s==='.exercise-workspace'?work:s==='#v170-answer'?{value:userInput}:null};
 const exApi=await module('../js/pages/exercises.js',{
+  '../core/progress-sync.js':{progressSnapshot:()=>({modes:{},modesRight:{},exercisesRight:0,exercisesWrong:0}),invalidateProgress:()=>{}},
  '../core/supabase.js':{logStudyEvent:async()=>{}},
  '../core/data.js':{escapeHTML:escape,languages:[{code:'de',label:'გერმანული'}]},
  '../core/store.js':{selectedLanguage:()=> 'de',currentUser:()=>({email:'test@invalid.local'})},

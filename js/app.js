@@ -2,6 +2,7 @@ import {updateOutboxStatus,pendingOperations,flushOutbox} from './core/supabase.
 import {ensureGermanLevel,setGermanLevel,germanLevel} from './data/german-course.js';
 import {lessonPlayerAction,canCompleteLesson,rememberGrammarDraft,showLessonStep,lessonWords} from './pages/lesson-player.js';
 import {lessonCardAction} from './pages/lesson-cards.js';
+import {mountDictionary,dictionaryAction} from './pages/dictionary.js';
 import {mistakePracticeAction} from './pages/mistake-practice.js';
 import {productionAction,productionDraft,productionRubric} from './pages/lesson-production.js';
 import {advancedTopicAction} from './pages/lesson-topic-v15-1.js';
@@ -55,7 +56,7 @@ let levelSelectionSequence=0;
 let vocabularyLoadSequence=0;
 const moduleOptions=()=>({level:lessonLevel,lessonNumber});
 let fitCardFrame=0;
-window.addEventListener('resize',()=>{cancelAnimationFrame(fitCardFrame);fitCardFrame=requestAnimationFrame(()=>fitVocabularyCard(app));});
+window.addEventListener('resize',()=>{cancelAnimationFrame(fitCardFrame);fitCardFrame=requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});});
 
 function page(){
  // A malformed URL fragment is untrusted input; never crash the entire app.
@@ -146,7 +147,7 @@ function swapDashboardContent(section){
  if(section==='studio-course')initStudioLearning(container).catch(()=>{});
  if(section==='support')refreshSupport(container).catch(()=>{});
  if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
- if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
+ if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
  if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
  if(previous!==section)closeLanguageMenu();
 }
@@ -172,7 +173,7 @@ function renderRoute(){
    if(section==='studio-course')initStudioLearning(app).catch(()=>{});
    if(section==='support')refreshSupport(app).catch(()=>{});
    if(section==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
-   if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>fitVocabularyCard(app));restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
+   if(section==='words'){updateOutboxStatus();requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});restoreVocabularySnapshot(selectedLanguage(),app).catch(()=>{});}
    if(section==='progress'||section==='trophy'||section==='goal')syncProgress(selectedLanguage(),{force:true}).catch(e=>console.warn('Progress refresh:',e.message));
   }else if(activeSection!==section||(section==='studio-course'&&detail!==activeStudioId)){
    // Back/forward between two Studio courses keeps the same section but must repaint.
@@ -261,7 +262,7 @@ function changeLanguage(code,{closeMenu=true}={}){
  lessonLevel='A1';lessonNumber=1;
  Promise.all([syncVocabularyRemote(next.code,app),next.code==='de'?ensureGermanLevel(germanLevel()):Promise.resolve()]).then(()=>{
   if(activeSection==='words'&&selectedLanguage()===next.code){const content=app.querySelector('#dashboard-content');
-   if(content){content.innerHTML=renderModule('words',false,'',moduleOptions());requestAnimationFrame(()=>fitVocabularyCard(app));}}
+   if(content){content.innerHTML=renderModule('words',false,'',moduleOptions());requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});}}
  }).catch(e=>toast('სასწავლო ბაზის ჩატვირთვა ვერ მოხერხდა: '+e.message));
  syncLanguageHeader();
  if(app.querySelector('.dashboard-screen')){
@@ -271,7 +272,7 @@ function changeLanguage(code,{closeMenu=true}={}){
    flip=false;quizAnswer='';
    const content=app.querySelector('#dashboard-content');
    content.innerHTML=renderModule(activeSection,false,'',moduleOptions());
-   if(activeSection==='words')requestAnimationFrame(()=>fitVocabularyCard(app));
+   if(activeSection==='words')requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});
    animateSubsection(content.firstElementChild);
    if(activeSection==='progress')initProgressDashboard(content);
    if(activeSection==='coach')initLearningCoach(app).catch(e=>console.warn('Learning center:',e.message));
@@ -384,12 +385,13 @@ app.addEventListener('click',async event=>{
   try{await ensureGermanLevel(requested);
    if(account===currentUser()?.id&&selectedLanguage()==='de'&&activeSection==='words'&&germanLevel()===requested){
     app.querySelector('#dashboard-content').innerHTML=renderModule('words',false,'',moduleOptions());
-    requestAnimationFrame(()=>fitVocabularyCard(app));
+    requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});
    }
   }catch(e){toast('ლექსიკის ჩატვირთვა ვერ მოხერხდა: '+e.message)}
   finally{if(button.isConnected)button.disabled=false;}
   return;
  }
+ if(d.action?.startsWith('dict-')){dictionaryAction(app,d.action,d);return;}
  if(d.action?.startsWith('vocab-')){const res=vocabAction(d.action,d.category,app);if(res.message)toast(res.message);return;}
  if(d.action?.startsWith('lesson-card-')){const m=lessonCardAction(app,lessonLevel,lessonNumber,lessonWords(lessonLevel,lessonNumber),d.action,d,e=>toast(e.message||'სინქრონიზაცია ვერ მოხერხდა'));if(m)toast(m);return;}
  if(d.action==='lesson-step'){showLessonStep(app,lessonLevel,lessonNumber,d.step);return;}
@@ -503,7 +505,7 @@ app.addEventListener('change',async event=>{
    setGermanLevel(level);
    if(activeSection==='words'&&selectedLanguage()==='de'){
     const content=app.querySelector('#dashboard-content');content.innerHTML=renderModule('words',false,'',moduleOptions());
-    requestAnimationFrame(()=>fitVocabularyCard(app));
+    requestAnimationFrame(()=>{fitVocabularyCard(app);mountDictionary(app);});
     await syncVocabularyRemote('de',app);
    }
   }catch(e){toast('დონის ჩატვირთვა ვერ მოხერხდა: '+e.message);select.value=germanLevel();}

@@ -11,12 +11,13 @@ const captions={
  quiz:'შეამოწმე შენი ცოდნა',
  goal:'შეასრულე დღიური სასწავლო მიზანი',
  settings:'მართე ანგარიში და პარამეტრები',
- 'lesson-detail':'გააგრძელე სწავლა და შეამოწმე ცოდნა'
+ 'lesson-detail':'გააგრძელე სწავლა და შეამოწმე ცოდნა',
+ words:'ყველა სიტყვა A1-დან C2-მდე'
 };
 export function internalBanner(section,{lessonNumber=1}={}){
  const lang=languages.find(x=>x.code===selectedLanguage())||languages[0];
  const feature=features.find(x=>x.id===section);
- const title=section==='lesson-detail'?`გაკვეთილი ${Number(lessonNumber)||1}`:(feature?.label||'სწავლა');
+ const title=section==='lesson-detail'?`გაკვეთილი ${Number(lessonNumber)||1}`:section==='words'?'ლექსიკონი':(feature?.label||'სწავლა');
  const subtitle=captions[section]||'ისწავლე და ივარჯიშე ყოველ დღე';
  const icon=section==='lesson-detail'?'lessons.png':`${feature?.icon||'lessons'}.png`;
  return `<section class="lesson-banner internal-banner" aria-label="${escapeHTML(title)} — ბანერი">

@@ -52,19 +52,29 @@ export async function ensureGermanLevel(level=currentLevel){
  if(hasGermanLevel(level))return dictionaries.get(level);
  if(requests.has(level))return requests.get(level);
  const task=(async()=>{
-  const [terms,lessons,metadata]=await Promise.all([
-   fetch(`data/german/${level}.json`,{cache:'force-cache'}),
-   fetch(`data/german/lessons-${level}.json`,{cache:'force-cache'}),
-   curriculumRequest??=fetch('data/german/curriculum-v16.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('სილაბუსის ფაილი ვერ ჩაიტვირთა');return r.json()}).catch(e=>{curriculumRequest=null;throw e})
-  ]);
-  if(!terms.ok||!lessons.ok)throw Error('გერმანული კურსის ფაილები ვერ ჩაიტვირთა: '+level);
-  const [words,plan]=await Promise.all([terms.json(),lessons.json()]);
-  if(metadata?.version!=='16.0'||!metadata.levels?.[level]||metadata.levels[level].lessonCount!==plan.length)throw Error('სასწავლო სილაბუსი დაზიანებულია');
-  if(!Array.isArray(words)||!Array.isArray(plan)||plan.length!==lessonCount(level)||words.length<13)
-   throw Error('სასწავლო მონაცემები დაზიანებულია');
-  const ids=new Set(words.map(w=>w.id));
-  if(!plan.every((p,i)=>p.number===i+1&&p.wordIds?.length>=13&&p.wordIds?.length<=15&&p.wordIds.every(id=>ids.has(id))&&p.curriculum?.moduleId&&p.curriculum?.measurableObjective)||new Set(plan.flatMap(p=>p.wordIds)).size!==words.length)
-   throw Error('გაკვეთილებისა და ლექსიკის მონაცემები არ ემთხვევა');
+  // V19.2: never trust an old HTTP-cached copy blindly ('force-cache' could pair an
+  // old B1 word list from an earlier site version with a newer lesson plan).
+  // Revalidate, and if the pair still disagrees, fetch both fresh once more.
+  const load=async mode=>{
+   const [terms,lessons,metadata]=await Promise.all([
+    fetch(`data/german/${level}.json`,{cache:mode}),
+    fetch(`data/german/lessons-${level}.json`,{cache:mode}),
+    curriculumRequest??=fetch('data/german/curriculum-v16.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('სილაბუსის ფაილი ვერ ჩაიტვირთა');return r.json()}).catch(e=>{curriculumRequest=null;throw e})
+   ]);
+   if(!terms.ok||!lessons.ok)throw Error('გერმანული კურსის ფაილები ვერ ჩაიტვირთა: '+level);
+   const [words,plan]=await Promise.all([terms.json(),lessons.json()]);
+   if(metadata?.version!=='16.0'||!metadata.levels?.[level]||metadata.levels[level].lessonCount!==plan.length)throw Error('სასწავლო სილაბუსი დაზიანებულია');
+   if(!Array.isArray(words)||!Array.isArray(plan)||plan.length!==lessonCount(level)||words.length<13)
+    throw Error('სასწავლო მონაცემები დაზიანებულია');
+   const ids=new Set(words.map(w=>w.id));
+   if(!plan.every((p,i)=>p.number===i+1&&p.wordIds?.length>=13&&p.wordIds?.length<=15&&p.wordIds.every(id=>ids.has(id))&&p.curriculum?.moduleId&&p.curriculum?.measurableObjective)||new Set(plan.flatMap(p=>p.wordIds)).size!==words.length)
+    throw Error('გაკვეთილებისა და ლექსიკის მონაცემები არ ემთხვევა');
+   return {words,plan,metadata};
+  };
+  let loaded;
+  try{loaded=await load('no-cache');}
+  catch(e){curriculumRequest=null;loaded=await load('reload');}
+  const {words,plan,metadata}=loaded;
   if(!baseCurriculum){baseCurriculum=metadata;curriculumData={...metadata,levels:{...metadata.levels}};}
   baselineWords.set(level,words);baselinePlans.set(level,plan);
   dictionaries.set(level,words.map(row=>({...row})));

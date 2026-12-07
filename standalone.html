@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LinguaMaster — დამოუკიდებელი Preview</title>
+<link rel="stylesheet" href="/css/standalone.css"></head><body><main>
+<h1>LinguaMaster</h1><p>V20.0.1 · დამოუკიდებელი Backend-ის სატესტო გვერდი</p>
+<p>ეს არ არის ძირითადი საიტი. აქ არსებული სატესტო ანგარიში და პროგრესი ცალკე ინახება.</p>
+<form id="auth"><label>მოწვევის კოდი<input name="invite" type="password" required autocomplete="off"></label>
+<label>სახელი (რეგისტრაციისთვის)<input name="name" maxlength="80" autocomplete="name"></label>
+<label>ელფოსტა<input name="email" type="email" required autocomplete="username"></label>
+<label>პაროლი<input name="password" type="password" minlength="12" maxlength="128" required autocomplete="current-password"></label>
+<button name="action" value="login">შესვლა</button><button name="action" value="register">რეგისტრაცია</button></form>
+<section id="dashboard" hidden><h2 id="account"></h2><p id="progress"></p>
+<form id="lesson"><label>დონე<select name="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select></label>
+<label>გაკვეთილის ნომერი<input type="number" name="lesson" min="1" max="1000" required></label><button>სატესტო დასრულება</button></form>
+<button id="logout">გასვლა</button></section>
+<p id="status" role="status" aria-live="polite"></p></main><script type="module" src="/js/standalone-preview.js"></script></body></html>

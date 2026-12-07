@@ -246,11 +246,20 @@ async function request(path,{method='GET',body,token,headers={}}={}){
  const controller=new AbortController();
  const timeout=setTimeout(()=>controller.abort(),12000);
  try{
-  const response=await fetch(SUPABASE_URL+path,{
+  // V20: route only the two read-only learning summaries through Vercel.
+  // Local Termux/static development keeps its original direct Supabase transport.
+  const host=typeof location!=='undefined'?location.hostname:'';
+  const deployed=typeof location!=='undefined'&&location.protocol==='https:'&&
+   (host.endsWith('.vercel.app')||host==='linguamaster.site'||host==='www.linguamaster.site');
+  const op=path.match(/^\/rest\/v1\/rpc\/(lm_progress_summary|lm_daily_game_v171)$/)?.[1];
+  const serverRoute=deployed&&method==='POST'&&!!auth&&!!op;
+  const target=serverRoute?'/api/learning':SUPABASE_URL+path;
+  const payload=serverRoute?{operation:op,params:body}:body;
+  const response=await fetch(target,{
    method,signal:controller.signal,
    headers:{apikey:SUPABASE_PUBLISHABLE_KEY,...(auth?{Authorization:'Bearer '+auth}:{}),
     ...(body!==undefined?{'Content-Type':'application/json'}:{}),...headers},
-   ...(body!==undefined?{body:JSON.stringify(body)}:{})
+   ...(payload!==undefined?{body:JSON.stringify(payload)}:{})
   });
   const text=await response.text();
   let data=null;
